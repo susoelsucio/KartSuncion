@@ -4,7 +4,7 @@
 #
 # 1) compila el motor en modo Release (optimizado, sin información de depuración)
 # 2) junta en una carpeta: ejecutable, bibliotecas que pueden faltar, datos y recursos
-# 3) agrega el lanzador, el acceso directo opcional, LEEME, licencia, créditos y cambios
+# 3) agrega el lanzador (programa compilado), LEEME, licencia, créditos y cambios
 # 4) comprime y calcula la suma de verificación (sha256)
 # La versión sale del archivo VERSION.
 set -e
@@ -46,34 +46,9 @@ done
 echo "   bibliotecas incluidas: $(ls "$ARMADO/lib" | wc -l)"
 
 echo "== 3) Lanzador y documentos"
-cat > "$ARMADO/kartsuncion" <<'EOF'
-#!/usr/bin/env bash
-# KartSuncion - lanzador: usa los datos y bibliotecas de esta carpeta
-DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
-export LD_LIBRARY_PATH="$DIR/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
-export SUPERTUXKART_DATADIR="$DIR"
-export SUPERTUXKART_ASSETS_DIR="$DIR/assets"
-cd "$DIR"
-exec "$DIR/bin/kartsuncion-bin" "$@"
-EOF
-cat > "$ARMADO/crear_acceso_directo.sh" <<'EOF'
-#!/usr/bin/env bash
-# KartSuncion - agrega el juego al menú de aplicaciones (solo para tu usuario)
-DIR="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
-mkdir -p "$HOME/.local/share/applications"
-cat > "$HOME/.local/share/applications/kartsuncion.desktop" <<EOD
-[Desktop Entry]
-Type=Application
-Name=KartSuncion
-Comment=Juego de carreras: ¡sobreviví al tráfico de Asunción!
-Exec="$DIR/kartsuncion"
-Icon=$DIR/kartsuncion.png
-Terminal=false
-Categories=Game;ArcadeGame;
-EOD
-echo "Listo: KartSuncion ya aparece en el menú de aplicaciones (sección Juegos)."
-EOF
-chmod +x "$ARMADO/kartsuncion" "$ARMADO/crear_acceso_directo.sh"
+# programa compilado (no script): el explorador de archivos lo ejecuta con doble clic
+gcc -O2 -s -Wall -no-pie -ffile-prefix-map="$PWD/"= scripts/lanzador_linux.c -o "$ARMADO/kartsuncion"
+chmod 755 "$ARMADO/kartsuncion"
 cp stk-code/data/supertuxkart_256.png "$ARMADO/kartsuncion.png"
 cp LICENSE CREDITS.md CAMBIOS.md "$ARMADO/"
 cat > "$ARMADO/LEEME.txt" <<EOF
@@ -84,8 +59,9 @@ Juego de carreras libre y gratuito, basado en SuperTuxKart.
 
 CÓMO JUGAR
   1. Descomprimí esta carpeta donde quieras.
-  2. Hacé doble clic en "kartsuncion" (o desde una terminal: ./kartsuncion).
-  3. Opcional: ejecutá "crear_acceso_directo.sh" para tenerlo en el menú de aplicaciones.
+  2. Hacé doble clic en "kartsuncion".
+  3. Listo: desde la primera vez, KartSuncion también aparece en el menú de aplicaciones
+     (sección Juegos). Si movés la carpeta, abrilo una vez desde la carpeta nueva.
 
 No hace falta instalar nada ni tener internet.
 
@@ -99,6 +75,10 @@ REQUISITOS
 
 DÓNDE GUARDA TUS COSAS
   Configuración y récords: ~/.config/kartsuncion/
+  Acceso del menú: ~/.local/share/applications/kartsuncion.desktop
+
+PARA DESINSTALAR
+  Borrá esta carpeta y, si querés, los dos lugares de arriba.
 
 LICENCIAS
   Código: GNU GPL v3 (archivo LICENSE). Recursos propios: CC BY-SA 4.0.
