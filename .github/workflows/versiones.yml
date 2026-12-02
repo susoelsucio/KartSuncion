@@ -45,6 +45,7 @@ jobs:
           cd /opt
           wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/ispc-cross-1.26.0.tar.xz
           tar xf ispc-cross-1.26.0.tar.xz
+          sudo apt-get update -q && sudo apt-get install -y -q libllvm18   # lo necesita ispc
           cd /
           sudo wget -q https://github.com/mstorsjo/llvm-mingw/releases/download/20260616/llvm-mingw-20260616-msvcrt-ubuntu-22.04-x86_64.tar.xz
           sudo tar xf llvm-mingw-20260616-msvcrt-ubuntu-22.04-x86_64.tar.xz
@@ -78,6 +79,7 @@ jobs:
           tar xf cctools-14.1.tar.xz
           wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/ispc-cross-1.26.0.tar.xz
           tar xf ispc-cross-1.26.0.tar.xz
+          sudo apt-get update -q && sudo apt-get install -y -q libllvm18   # lo necesita ispc
           cd "$GITHUB_WORKSPACE/stk-code"
           wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/dependencies-macosx.tar.xz
           tar xf dependencies-macosx.tar.xz
