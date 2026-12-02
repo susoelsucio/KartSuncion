@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<items>
+  <bonus-box   model="gift-box.spm"        lowmodel="gift-box-low.spm"        glow="31 202 253"/>
+  <banana      model="gtasu_mango.spm"     lowmodel="gtasu_mango.spm"          glow="197 152 37"/>
+  <nitro-big   model="gtasu_chipa.spm"     lowmodel="gtasu_chipa.spm"          glow="230 160 40"/>
+  <nitro-small model="gtasu_terere_chico.spm" lowmodel="gtasu_terere_chico.spm" glow="0 70 158"/>
+  <!-- While a bubble gum technically 
+       isn't an item, it is internally 
+       handled as one, so list it here    -->
+  <bubblegum   model="gtasu_barrera_pmt.spm" lowmodel="gtasu_barrera_pmt.spm"       glow="246 150 209"/>
+  <bubblegum-nolok   model="bubblegum-nolok.spm" lowmodel="bubblegum-nolok-low.spm" glow="20 190 0"/>
+  <easter-egg  model="easter_egg.spm" glow="0 60 120" />
+</items>
+

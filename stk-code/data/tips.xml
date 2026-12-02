@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tips>
+    <tipset id="general">
+        <tip text="Si ves agua marrón corriendo por la calle, es un raudal. No te hagas el vivo."/>
+        <tip text="El tereré te da envión. Tomá con moderación... o no."/>
+        <tip text="La chipa caliente vale por dos tereré. ¡Chipa, chipa, chipa calienteee!"/>
+        <tip text="Los mangos en el piso hacen patinar. Es temporada, che."/>
+        <tip text="Las lomadas en Asunción no están pintadas. Ojo, que volás."/>
+        <tip text="El Colectivo es pesado: el raudal casi no lo mueve. El Mitã, en cambio..."/>
+        <tip text="Kapi'yva maneja mejor que muchos con licencia."/>
+        <tip text="¿Te caíste al río en la Costanera? Tranqui, en 3 segundos volvés a la calle."/>
+        <tip text="Las motos van por todos lados. Literalmente por todos lados."/>
+        <tip text="En el empedrado se tiembla y se frena. Así es la vida."/>
+        <tip text="La tormenta llega cuando menos lo esperás. Como en la vida real."/>
+        <tip text="Si un auto se asoma en la esquina sin mirar, no es un error del juego: es Asunción."/>
+        <tip text="El Banco Tatú está intervenido. Tu plata, ¿segura?"/>
+    </tipset>
+    <tipset id="race-powerup">
+        <tip text="Si ves agua marrón corriendo por la calle, es un raudal. No te hagas el vivo."/>
+        <tip text="El tereré te da envión. Tomá con moderación... o no."/>
+        <tip text="Los mangos en el piso hacen patinar. Es temporada, che."/>
+        <tip text="Las lomadas en Asunción no están pintadas. Ojo, que volás."/>
+        <tip text="El Colectivo es pesado: el raudal casi no lo mueve. El Mitã, en cambio..."/>
+        <tip text="Kapi'yva maneja mejor que muchos con licencia."/>
+        <tip text="¿Te caíste al río en la Costanera? Tranqui, en 3 segundos volvés a la calle."/>
+        <tip text="Las motos van por todos lados. Literalmente por todos lados."/>
+        <tip text="En el empedrado se tiembla y se frena. Así es la vida."/>
+        <tip text="La tormenta llega cuando menos lo esperás. Como en la vida real."/>
+        <tip text="Si un auto se asoma en la esquina sin mirar, no es un error del juego: es Asunción."/>
+        <tip text="El Banco Tatú está intervenido. Tu plata, ¿segura?"/>
+    </tipset>
+    <tipset id="time-trial">
+        <tip text="Si ves agua marrón corriendo por la calle, es un raudal. No te hagas el vivo."/>
+        <tip text="El tereré te da envión. Tomá con moderación... o no."/>
+        <tip text="Los mangos en el piso hacen patinar. Es temporada, che."/>
+        <tip text="Las lomadas en Asunción no están pintadas. Ojo, que volás."/>
+        <tip text="El Colectivo es pesado: el raudal casi no lo mueve. El Mitã, en cambio..."/>
+        <tip text="Kapi'yva maneja mejor que muchos con licencia."/>
+        <tip text="¿Te caíste al río en la Costanera? Tranqui, en 3 segundos volvés a la calle."/>
+        <tip text="Las motos van por todos lados. Literalmente por todos lados."/>
+        <tip text="En el empedrado se tiembla y se frena. Así es la vida."/>
+        <tip text="La tormenta llega cuando menos lo esperás. Como en la vida real."/>
+        <tip text="Si un auto se asoma en la esquina sin mirar, no es un error del juego: es Asunción."/>
+        <tip text="El Banco Tatú está intervenido. Tu plata, ¿segura?"/>
+    </tipset>
+    <tipset id="soccer">
+        <tip text="Si ves agua marrón corriendo por la calle, es un raudal. No te hagas el vivo."/>
+        <tip text="El tereré te da envión. Tomá con moderación... o no."/>
+        <tip text="Los mangos en el piso hacen patinar. Es temporada, che."/>
+        <tip text="Las lomadas en Asunción no están pintadas. Ojo, que volás."/>
+        <tip text="El Colectivo es pesado: el raudal casi no lo mueve. El Mitã, en cambio..."/>
+        <tip text="Kapi'yva maneja mejor que muchos con licencia."/>
+        <tip text="¿Te caíste al río en la Costanera? Tranqui, en 3 segundos volvés a la calle."/>
+        <tip text="Las motos van por todos lados. Literalmente por todos lados."/>
+        <tip text="En el empedrado se tiembla y se frena. Así es la vida."/>
+        <tip text="La tormenta llega cuando menos lo esperás. Como en la vida real."/>
+        <tip text="Si un auto se asoma en la esquina sin mirar, no es un error del juego: es Asunción."/>
+        <tip text="El Banco Tatú está intervenido. Tu plata, ¿segura?"/>
+    </tipset>
+</tips>

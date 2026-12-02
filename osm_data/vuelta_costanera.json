@@ -1,0 +1,722 @@
+{
+ "centro_latlon": [
+  -25.2835052,
+  -57.6296493
+ ],
+ "perimetro_m": 1925.7,
+ "puntos": [
+  {
+   "x": 663.96,
+   "y": 769.41,
+   "z": 4.0,
+   "lat": -25.2765447,
+   "lon": -57.623053,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 665.33,
+   "y": 782.42,
+   "z": 4.0,
+   "lat": -25.276427,
+   "lon": -57.6230394,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 609.5,
+   "y": 788.51,
+   "z": 3.0,
+   "lat": -25.2763719,
+   "lon": -57.623594,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 607.86,
+   "y": 773.09,
+   "z": 3.0,
+   "lat": -25.2765114,
+   "lon": -57.6236103,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 607.23,
+   "y": 767.1,
+   "z": 3.0,
+   "lat": -25.2765656,
+   "lon": -57.6236166,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 587.48,
+   "y": 769.26,
+   "z": 3.0,
+   "lat": -25.2765461,
+   "lon": -57.6238128,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 544.14,
+   "y": 774.0,
+   "z": 4.0,
+   "lat": -25.2765032,
+   "lon": -57.6242434,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 475.77,
+   "y": 781.47,
+   "z": 4.0,
+   "lat": -25.2764356,
+   "lon": -57.6249226,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 403.65,
+   "y": 789.24,
+   "z": 4.0,
+   "lat": -25.2763653,
+   "lon": -57.6256391,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 386.92,
+   "y": 790.91,
+   "z": 4.0,
+   "lat": -25.2763502,
+   "lon": -57.6258053,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 317.93,
+   "y": 798.33,
+   "z": 5.0,
+   "lat": -25.2762831,
+   "lon": -57.6264907,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 266.47,
+   "y": 804.69,
+   "z": 5.0,
+   "lat": -25.2762256,
+   "lon": -57.627002,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 243.02,
+   "y": 805.83,
+   "z": 5.0,
+   "lat": -25.2762153,
+   "lon": -57.6272349,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 221.73,
+   "y": 805.17,
+   "z": 5.0,
+   "lat": -25.2762212,
+   "lon": -57.6274465,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 202.58,
+   "y": 803.14,
+   "z": 0.0,
+   "lat": -25.2762396,
+   "lon": -57.6276367,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 179.11,
+   "y": 797.36,
+   "z": 0.0,
+   "lat": -25.2762919,
+   "lon": -57.6278699,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 171.12,
+   "y": 794.5,
+   "z": 0.0,
+   "lat": -25.2763178,
+   "lon": -57.6279493,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 139.66,
+   "y": 783.23,
+   "z": 0.0,
+   "lat": -25.2764197,
+   "lon": -57.6282618,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 130.91,
+   "y": 780.1,
+   "z": 0.0,
+   "lat": -25.276448,
+   "lon": -57.6283487,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 68.91,
+   "y": 756.97,
+   "z": 0.0,
+   "lat": -25.2766573,
+   "lon": -57.6289647,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 58.9,
+   "y": 753.24,
+   "z": 0.0,
+   "lat": -25.276691,
+   "lon": -57.6290641,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -17.68,
+   "y": 724.69,
+   "z": 0.0,
+   "lat": -25.2769493,
+   "lon": -57.6298249,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -90.98,
+   "y": 697.35,
+   "z": 0.0,
+   "lat": -25.2771966,
+   "lon": -57.6305532,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -126.41,
+   "y": 688.47,
+   "z": 0.0,
+   "lat": -25.277277,
+   "lon": -57.6309052,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -132.87,
+   "y": 687.68,
+   "z": 0.0,
+   "lat": -25.2772841,
+   "lon": -57.6309693,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -156.24,
+   "y": 685.22,
+   "z": 0.0,
+   "lat": -25.2773064,
+   "lon": -57.6312015,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -180.16,
+   "y": 685.23,
+   "z": 0.0,
+   "lat": -25.2773063,
+   "lon": -57.6314392,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -200.54,
+   "y": 685.25,
+   "z": 0.0,
+   "lat": -25.2773061,
+   "lon": -57.6316416,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -200.18,
+   "y": 676.65,
+   "z": 0.0,
+   "lat": -25.2773839,
+   "lon": -57.6316381,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -198.92,
+   "y": 644.79,
+   "z": 4.0,
+   "lat": -25.2776721,
+   "lon": -57.6316255,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -197.89,
+   "y": 626.26,
+   "z": 4.0,
+   "lat": -25.2778397,
+   "lon": -57.6316153,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -196.27,
+   "y": 622.24,
+   "z": 4.0,
+   "lat": -25.2778761,
+   "lon": -57.6315992,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -193.96,
+   "y": 619.82,
+   "z": 4.0,
+   "lat": -25.277898,
+   "lon": -57.6315763,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -189.65,
+   "y": 618.1,
+   "z": 4.0,
+   "lat": -25.2779136,
+   "lon": -57.6315334,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -177.5,
+   "y": 617.01,
+   "z": 4.0,
+   "lat": -25.2779234,
+   "lon": -57.6314127,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -149.97,
+   "y": 616.75,
+   "z": 4.0,
+   "lat": -25.2779258,
+   "lon": -57.6311392,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -139.03,
+   "y": 617.76,
+   "z": 4.0,
+   "lat": -25.2779166,
+   "lon": -57.6310305,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -122.98,
+   "y": 619.27,
+   "z": 4.0,
+   "lat": -25.277903,
+   "lon": -57.6308711,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -78.07,
+   "y": 632.1,
+   "z": 4.0,
+   "lat": -25.2777869,
+   "lon": -57.6304249,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -31.48,
+   "y": 656.92,
+   "z": 4.0,
+   "lat": -25.2775624,
+   "lon": -57.629962,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 6.14,
+   "y": 672.49,
+   "z": 0.0,
+   "lat": -25.2774215,
+   "lon": -57.6295883,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 23.39,
+   "y": 679.63,
+   "z": 0.0,
+   "lat": -25.2773569,
+   "lon": -57.6294169,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 99.93,
+   "y": 707.79,
+   "z": 0.0,
+   "lat": -25.2771022,
+   "lon": -57.6286565,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 122.72,
+   "y": 716.49,
+   "z": 0.0,
+   "lat": -25.2770235,
+   "lon": -57.6284301,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 187.55,
+   "y": 740.01,
+   "z": 3.0,
+   "lat": -25.2768107,
+   "lon": -57.627786,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 213.02,
+   "y": 745.09,
+   "z": 3.0,
+   "lat": -25.2767647,
+   "lon": -57.627533,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 239.03,
+   "y": 746.95,
+   "z": 4.0,
+   "lat": -25.2767479,
+   "lon": -57.6272746,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 259.42,
+   "y": 745.17,
+   "z": 4.0,
+   "lat": -25.276764,
+   "lon": -57.627072,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 350.47,
+   "y": 734.54,
+   "z": 4.0,
+   "lat": -25.2768602,
+   "lon": -57.6261674,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 379.24,
+   "y": 731.23,
+   "z": 4.0,
+   "lat": -25.2768901,
+   "lon": -57.6258816,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 397.46,
+   "y": 729.38,
+   "z": 4.0,
+   "lat": -25.2769069,
+   "lon": -57.6257006,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 426.7,
+   "y": 726.42,
+   "z": 4.0,
+   "lat": -25.2769336,
+   "lon": -57.6254101,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 456.95,
+   "y": 723.45,
+   "z": 4.0,
+   "lat": -25.2769605,
+   "lon": -57.6251096,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 527.74,
+   "y": 716.23,
+   "z": 4.0,
+   "lat": -25.2770258,
+   "lon": -57.6244063,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 597.6,
+   "y": 709.27,
+   "z": 4.0,
+   "lat": -25.2770888,
+   "lon": -57.6237123,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 620.52,
+   "y": 708.45,
+   "z": 4.0,
+   "lat": -25.2770962,
+   "lon": -57.6234846,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 638.7,
+   "y": 709.62,
+   "z": 5.0,
+   "lat": -25.2770856,
+   "lon": -57.6233039,
+   "calle": "Parque Lineal",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 659.32,
+   "y": 710.96,
+   "z": 5.0,
+   "lat": -25.2770735,
+   "lon": -57.6230991,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 660.46,
+   "y": 726.41,
+   "z": 5.0,
+   "lat": -25.2769337,
+   "lon": -57.6230878,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 660.9,
+   "y": 732.53,
+   "z": 5.0,
+   "lat": -25.2768784,
+   "lon": -57.6230834,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 662.34,
+   "y": 752.07,
+   "z": 5.0,
+   "lat": -25.2767016,
+   "lon": -57.6230691,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 663.07,
+   "y": 761.0,
+   "z": 4.0,
+   "lat": -25.2766208,
+   "lon": -57.6230618,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt"
+  }
+ ],
+ "cruces": [
+  {
+   "i": 1,
+   "dx": 0.9941,
+   "dy": -0.1084,
+   "largo": 30.0,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 4.0
+  },
+  {
+   "i": 2,
+   "dx": -0.9941,
+   "dy": 0.1083,
+   "largo": 30.0,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 4.0
+  },
+  {
+   "i": 4,
+   "dx": 0.9941,
+   "dy": -0.1086,
+   "largo": 30.0,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 4.0
+  },
+  {
+   "i": 27,
+   "dx": -0.9929,
+   "dy": 0.1191,
+   "largo": 20.1,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 0.0
+  },
+  {
+   "i": 29,
+   "dx": -0.3395,
+   "dy": 0.9406,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 0.0
+  },
+  {
+   "i": 40,
+   "dx": 0.3981,
+   "dy": -0.9173,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 4.0
+  },
+  {
+   "i": 57,
+   "dx": 0.9994,
+   "dy": -0.0338,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 5.0
+  },
+  {
+   "i": 61,
+   "dx": -0.9941,
+   "dy": 0.1086,
+   "largo": 30.0,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 3.0
+  },
+  {
+   "i": 61,
+   "dx": 0.9938,
+   "dy": -0.1112,
+   "largo": 30.0,
+   "calle": "Costanera José Asunción Flores",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 4.0
+  }
+ ],
+ "fuente": "© OpenStreetMap contributors (ODbL); elevación: Open-Meteo / Copernicus DEM"
+}

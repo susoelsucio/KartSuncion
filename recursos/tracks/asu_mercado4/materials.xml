@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<materials>
+  <material name="gtasu_lomada.png" lomada-salto="5.0" golpe-sonido="boing"/>
+  <material name="gtasu_m_lona_naranja.png" backface-culling="N"/>
+  <material name="gtasu_m_lona_azul.png" backface-culling="N"/>
+  <material name="gtasu_m_lona_verde.png" backface-culling="N"/>
+  <material name="gtasu_m_lona_cruda.png" backface-culling="N"/>
+  <material name="gtasu_m_chapa.png" backface-culling="N"/>
+  <material name="gtasu_m_arco.png" backface-culling="N"/>
+  <material name="gtasu_m_colg_ropa.png" shader="alphatest" backface-culling="N"/>
+  <material name="gtasu_m_colg_interior.png" shader="alphatest" backface-culling="N"/>
+  <material name="gtasu_m_colg_zapatos.png" shader="alphatest" backface-culling="N"/>
+  <material name="gtasu_m_colg_bolsas.png" shader="alphatest" backface-culling="N"/>
+  <material name="gtasu_m_banderines.png" shader="alphatest" backface-culling="N"/>
+  <material name="gtasu_m_foco.png" shader="additive" backface-culling="N"/>
+  <material name="gtasu_m_cartel_0.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_1.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_10.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_11.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_12.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_13.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_2.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_3.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_4.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_5.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_6.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_7.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_8.png" backface-culling="N"/>
+  <material name="gtasu_m_cartel_9.png" backface-culling="N"/>
+  <material name="gtasu_m_madera.png" backface-culling="N"/>
+  <material name="gtasu_m_mostrador_0.png" backface-culling="N"/>
+  <material name="gtasu_m_mostrador_1.png" backface-culling="N"/>
+  <material name="gtasu_m_mostrador_2.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_comida.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_electronica.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_frutas.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_hamacas.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_interior.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_juguetes.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_plasticos.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_ropa.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_yuyos.png" backface-culling="N"/>
+  <material name="gtasu_m_pared_zapatos.png" backface-culling="N"/>
+  <material name="gtasu_m_piso.png" backface-culling="N"/>
+</materials>

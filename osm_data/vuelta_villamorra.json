@@ -1,0 +1,412 @@
+{
+ "centro_latlon": [
+  -25.29623565,
+  -57.5709751
+ ],
+ "perimetro_m": 1275.7,
+ "puntos": [
+  {
+   "x": -964.48,
+   "y": 711.6,
+   "z": 7.0,
+   "lat": -25.2897982,
+   "lon": -57.580558,
+   "calle": "Doctor Moisés Santiago Bertoni",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -875.78,
+   "y": 667.77,
+   "z": 9.0,
+   "lat": -25.2901947,
+   "lon": -57.5796767,
+   "calle": "Gonzalo Bulnes",
+   "via": "residential",
+   "pavimento": "unhewn_cobblestone"
+  },
+  {
+   "x": -822.07,
+   "y": 752.31,
+   "z": 10.0,
+   "lat": -25.2894299,
+   "lon": -57.5791431,
+   "calle": "Mariscal Antonio José de Sucre",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -741.33,
+   "y": 714.7,
+   "z": 7.0,
+   "lat": -25.2897701,
+   "lon": -57.5783408,
+   "calle": "Teniente Basilio Malutín",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -737.0,
+   "y": 733.99,
+   "z": 7.0,
+   "lat": -25.2895956,
+   "lon": -57.5782978,
+   "calle": "Teniente Basilio Malutín",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -732.06,
+   "y": 766.07,
+   "z": 7.0,
+   "lat": -25.2893054,
+   "lon": -57.5782487,
+   "calle": "Teniente Basilio Malutín",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -705.37,
+   "y": 948.83,
+   "z": 3.0,
+   "lat": -25.2876521,
+   "lon": -57.5779836,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -714.93,
+   "y": 949.94,
+   "z": 3.0,
+   "lat": -25.287642,
+   "lon": -57.5780785,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -721.75,
+   "y": 950.74,
+   "z": 3.0,
+   "lat": -25.2876348,
+   "lon": -57.5781463,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -797.47,
+   "y": 959.99,
+   "z": 4.0,
+   "lat": -25.2875511,
+   "lon": -57.5788986,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -849.94,
+   "y": 966.06,
+   "z": 2.0,
+   "lat": -25.2874962,
+   "lon": -57.57942,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -869.31,
+   "y": 968.45,
+   "z": 2.0,
+   "lat": -25.2874746,
+   "lon": -57.5796124,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -895.97,
+   "y": 971.73,
+   "z": 2.0,
+   "lat": -25.2874449,
+   "lon": -57.5798773,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -933.86,
+   "y": 975.68,
+   "z": 2.0,
+   "lat": -25.2874092,
+   "lon": -57.5802538,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1027.65,
+   "y": 985.43,
+   "z": 0.0,
+   "lat": -25.287321,
+   "lon": -57.5811857,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1033.44,
+   "y": 985.89,
+   "z": 0.0,
+   "lat": -25.2873168,
+   "lon": -57.5812432,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1041.85,
+   "y": 986.61,
+   "z": 0.0,
+   "lat": -25.2873103,
+   "lon": -57.5813268,
+   "calle": "General Eugenio Garay",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1046.41,
+   "y": 976.95,
+   "z": 0.0,
+   "lat": -25.2873977,
+   "lon": -57.5813721,
+   "calle": "General Eugenio Garay",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1143.19,
+   "y": 799.34,
+   "z": 1.0,
+   "lat": -25.2890044,
+   "lon": -57.5823337,
+   "calle": "Doctor Moisés Santiago Bertoni",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1134.97,
+   "y": 795.32,
+   "z": 1.0,
+   "lat": -25.2890408,
+   "lon": -57.582252,
+   "calle": "Doctor Moisés Santiago Bertoni",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1124.3,
+   "y": 790.09,
+   "z": 1.0,
+   "lat": -25.2890881,
+   "lon": -57.582146,
+   "calle": "Doctor Moisés Santiago Bertoni",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -1055.8,
+   "y": 756.52,
+   "z": 4.0,
+   "lat": -25.2893918,
+   "lon": -57.5814654,
+   "calle": "Doctor Moisés Santiago Bertoni",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  }
+ ],
+ "cruces": [
+  {
+   "i": 0,
+   "dx": -0.4855,
+   "dy": -0.8742,
+   "largo": 30.0,
+   "calle": "Doctor Arturo Weiss",
+   "via": "residential",
+   "pavimento": "unhewn_cobblestone",
+   "z_fin": 4.0
+  },
+  {
+   "i": 0,
+   "dx": 0.4899,
+   "dy": 0.8718,
+   "largo": 30.0,
+   "calle": "Doctor Arturo Weiss",
+   "via": "residential",
+   "pavimento": "unhewn_cobblestone",
+   "z_fin": 8.0
+  },
+  {
+   "i": 1,
+   "dx": 0.9071,
+   "dy": -0.4209,
+   "largo": 30.0,
+   "calle": "Doctor Moisés Santiago Bertoni",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 9.0
+  },
+  {
+   "i": 1,
+   "dx": -0.4893,
+   "dy": -0.8721,
+   "largo": 30.0,
+   "calle": "Gonzalo Bulnes",
+   "via": "residential",
+   "pavimento": "unhewn_cobblestone",
+   "z_fin": 4.0
+  },
+  {
+   "i": 2,
+   "dx": 0.1177,
+   "dy": 0.9931,
+   "largo": 30.0,
+   "calle": "Gonzalo Bulnes",
+   "via": "residential",
+   "pavimento": "unhewn_cobblestone",
+   "z_fin": 4.0
+  },
+  {
+   "i": 2,
+   "dx": -0.89,
+   "dy": 0.456,
+   "largo": 30.0,
+   "calle": "Mariscal Antonio José de Sucre",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 8.0
+  },
+  {
+   "i": 3,
+   "dx": -0.3428,
+   "dy": -0.9394,
+   "largo": 30.0,
+   "calle": "Teniente Basilio Malutín",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 9.0
+  },
+  {
+   "i": 5,
+   "dx": 0.9589,
+   "dy": -0.2836,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 7.0
+  },
+  {
+   "i": 6,
+   "dx": 0.9253,
+   "dy": -0.3791,
+   "largo": 30.0,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt",
+   "z_fin": 5.0
+  },
+  {
+   "i": 6,
+   "dx": 0.1422,
+   "dy": 0.9898,
+   "largo": 30.0,
+   "calle": "Teniente Basilio Malutín",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 4.0
+  },
+  {
+   "i": 9,
+   "dx": -0.1177,
+   "dy": -0.9931,
+   "largo": 30.0,
+   "calle": "Gonzalo Bulnes",
+   "via": "residential",
+   "pavimento": "unhewn_cobblestone",
+   "z_fin": 10.0
+  },
+  {
+   "i": 12,
+   "dx": -0.1094,
+   "dy": -0.994,
+   "largo": 30.0,
+   "calle": "Doctor Arturo Weiss",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 8.0
+  },
+  {
+   "i": 16,
+   "dx": 0.1168,
+   "dy": 0.9932,
+   "largo": 30.0,
+   "calle": "General Eugenio Garay",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 0.0
+  },
+  {
+   "i": 16,
+   "dx": -0.9954,
+   "dy": 0.0962,
+   "largo": 30.0,
+   "calle": "Doctor Eusebio Lillo Robles",
+   "via": "secondary",
+   "pavimento": "asphalt",
+   "z_fin": -4.0
+  },
+  {
+   "i": 18,
+   "dx": -0.8994,
+   "dy": 0.4372,
+   "largo": 30.0,
+   "calle": "Doctor Moisés Santiago Bertoni",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": -3.0
+  },
+  {
+   "i": 18,
+   "dx": -0.5054,
+   "dy": -0.8629,
+   "largo": 30.0,
+   "calle": "General Eugenio Garay",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": -2.0
+  },
+  {
+   "i": 21,
+   "dx": 0.5183,
+   "dy": 0.8552,
+   "largo": 30.0,
+   "calle": "Comandante Sergio Salaskín",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 2.0
+  },
+  {
+   "i": 21,
+   "dx": -0.4862,
+   "dy": -0.8739,
+   "largo": 30.0,
+   "calle": "Comandante Sergio Salaskín",
+   "via": "residential",
+   "pavimento": "unhewn_cobblestone",
+   "z_fin": 1.0
+  }
+ ],
+ "fuente": "© OpenStreetMap contributors (ODbL); elevación: Open-Meteo / Copernicus DEM"
+}

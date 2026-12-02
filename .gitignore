@@ -1,0 +1,9 @@
+# Recursos de SuperTuxKart (los baja scripts/00_preparar_recursos.sh)
+stk-assets/
+# Compilación
+stk-code/cmake_build*/
+stk-code/build*/
+# Archivos generados al regenerar pistas
+blender/
+__pycache__/
+*.pyc

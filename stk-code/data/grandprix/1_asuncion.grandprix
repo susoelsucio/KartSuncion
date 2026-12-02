@@ -1,0 +1,10 @@
+<supertuxkart_grand_prix name="Gran Premio de Asunción">
+
+    <track id="asu_villamorra"   laps="3" reverse="false" />
+    <track id="asu_mcallopez"    laps="3" reverse="false" />
+    <track id="asu_eusebioayala" laps="3" reverse="false" />
+    <track id="asu_costanera"    laps="2" reverse="false" />
+    <track id="asu_mercado4"     laps="3" reverse="false" />
+    <track id="asu_villamorra_noche" laps="3" reverse="false" />
+
+</supertuxkart_grand_prix>

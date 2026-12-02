@@ -1,0 +1,11 @@
+/__pycache__
+/.vscode
+/tmp
+/.venv
+/.idea
+
+
+**/*.pyc
+
+tmp.py
+verify.py

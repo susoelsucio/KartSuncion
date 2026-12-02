@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene>
+  <track model="asu_mercado4_track.spm" x="0" y="0" z="0"/>
+  <sun  xyz="225.08 300.00 146.78" sun-specular="200 200 200" sun-diffuse="230 210 175" ambient="175 160 140"/>
+  <sky-box texture="generic_lightblue_skybox_top.png generic_lightblue_skybox_bottom.png generic_lightblue_skybox_east.png generic_lightblue_skybox_west.png generic_lightblue_skybox_south.png generic_lightblue_skybox_north.png" />
+  <camera far="600"/>
+  <checks>
+    <check-lap kind="lap" same-group="0" other-ids="1" />
+    <check-line kind="activate" other-ids="0" p1="136.56 0.00 186.88" p2="136.56 0.00 203.12"
+                same-group="1"/>
+  </checks>
+  <item id="item_0_-0.3" x="69.34" y="0.60" z="-12.14" />
+  <item id="item_0_+0.0" x="69.75" y="0.60" z="-8.97" />
+  <item id="item_0_+0.3" x="70.16" y="0.60" z="-5.80" />
+  <small-nitro id="nitro_0" x="87.90" y="0.60" z="-9.08" />
+  <item id="item_1_-0.3" x="139.64" y="0.60" z="-12.05" />
+  <item id="item_1_+0.0" x="139.26" y="0.60" z="-9.09" />
+  <item id="item_1_+0.3" x="138.88" y="0.60" z="-6.14" />
+  <small-nitro id="nitro_1" x="156.86" y="0.60" z="-4.65" />
+  <item id="item_2_+0.0" x="207.25" y="0.60" z="3.59" />
+  <big-nitro id="nitro_2" x="210.00" y="0.60" z="21.04" />
+  <item id="item_3_+0.0" x="176.26" y="0.60" z="45.30" />
+  <small-nitro id="nitro_3" x="165.12" y="0.60" z="57.45" />
+  <item id="item_4_-0.3" x="190.16" y="0.60" z="86.81" />
+  <item id="item_4_+0.0" x="190.16" y="0.60" z="90.00" />
+  <item id="item_4_+0.3" x="190.16" y="0.60" z="93.19" />
+  <small-nitro id="nitro_4" x="208.18" y="0.60" z="92.25" />
+  <item id="item_5_-0.3" x="242.92" y="0.60" z="115.90" />
+  <item id="item_5_+0.0" x="240.00" y="0.60" z="115.90" />
+  <item id="item_5_+0.3" x="237.08" y="0.60" z="115.90" />
+  <big-nitro id="nitro_5" x="240.00" y="0.60" z="133.91" />
+  <item id="item_6_-0.3" x="212.09" y="0.60" z="174.49" />
+  <item id="item_6_+0.0" x="210.38" y="0.60" z="172.21" />
+  <item id="item_6_+0.3" x="208.68" y="0.60" z="169.94" />
+  <small-nitro id="nitro_6" x="194.75" y="0.60" z="181.39" />
+  <item id="item_7_-0.3" x="147.57" y="0.60" z="198.13" />
+  <item id="item_7_+0.0" x="147.57" y="0.60" z="195.00" />
+  <item id="item_7_+0.3" x="147.57" y="0.60" z="191.87" />
+  <small-nitro id="nitro_7" x="129.55" y="0.60" z="197.19" />
+  <item id="item_8_+0.0" x="90.00" y="0.60" z="176.83" />
+  <big-nitro id="nitro_8" x="90.83" y="0.60" z="158.90" />
+  <item id="item_9_+0.0" x="134.38" y="0.60" z="140.37" />
+  <small-nitro id="nitro_9" x="135.00" y="0.60" z="122.41" />
+  <item id="item_10_-0.3" x="79.67" y="0.60" z="107.84" />
+  <item id="item_10_+0.0" x="79.67" y="0.60" z="105.00" />
+  <item id="item_10_+0.3" x="79.67" y="0.60" z="102.16" />
+  <small-nitro id="nitro_10" x="61.66" y="0.60" z="105.00" />
+  <item id="item_11_+0.0" x="45.00" y="0.60" z="146.06" />
+  <big-nitro id="nitro_11" x="39.76" y="0.60" z="162.44" />
+  <item id="item_12_+0.0" x="-6.10" y="0.60" z="152.81" />
+  <small-nitro id="nitro_12" x="-14.15" y="0.60" z="136.69" />
+  <item id="item_13_+0.0" x="-3.58" y="0.60" z="89.40" />
+  <small-nitro id="nitro_13" x="-5.25" y="0.60" z="72.37" />
+  <item id="item_14_-0.3" x="-12.85" y="0.60" z="19.30" />
+  <item id="item_14_+0.0" x="-10.29" y="0.60" z="20.58" />
+  <item id="item_14_+0.3" x="-7.72" y="0.60" z="21.86" />
+  <big-nitro id="nitro_14" x="-1.98" y="0.60" z="4.61" />
+  <banana id="mango_0" x="129.55" y="0.30" z="191.34" />
+  <banana id="mango_1" x="129.55" y="0.30" z="190.92" />
+  <banana id="mango_2" x="116.54" y="0.30" z="190.72" />
+  <default-start karts-per-row     ="2"
+                 forwards-distance ="1.50"
+                 sidewards-distance="3.00"
+                 upwards-distance  ="0.10"/>
+  <object id="deco_0" type="animation" xyz="53.80 1.80 0.44" hpr="0.0 188.1 0.0" scale="2.17 2.17 2.17" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_1" type="animation" xyz="63.77 1.80 -0.56" hpr="0.0 203.3 0.0" scale="2.08 2.08 2.08" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_2" type="animation" xyz="95.48 1.80 -5.07" hpr="0.0 17.0 0.0" scale="2.16 2.16 2.16" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_3" type="animation" xyz="101.37 1.80 -6.33" hpr="0.0 41.0 0.0" scale="2.31 2.31 2.31" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_4" type="animation" xyz="106.77 1.80 -7.19" hpr="0.0 318.1 0.0" scale="1.82 1.82 1.82" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_5" type="animation" xyz="115.51 1.80 -4.90" hpr="0.0 124.3 0.0" scale="1.63 1.63 1.63" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_6" type="animation" xyz="202.68 1.80 30.70" hpr="0.0 290.5 0.0" scale="2.09 2.09 2.09" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_7" type="animation" xyz="202.44 1.80 33.98" hpr="0.0 121.0 0.0" scale="2.49 2.49 2.49" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_8" type="animation" xyz="201.08 1.80 36.52" hpr="0.0 1.6 0.0" scale="2.00 2.00 2.00" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_9" type="animation" xyz="177.89 1.80 38.60" hpr="0.0 187.6 0.0" scale="1.79 1.79 1.79" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_10" type="animation" xyz="158.33 1.80 73.46" hpr="0.0 37.3 0.0" scale="2.39 2.39 2.39" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_11" type="animation" xyz="158.63 1.80 78.07" hpr="0.0 14.9 0.0" scale="2.35 2.35 2.35" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_12" type="animation" xyz="169.79 0.84 94.43" hpr="-2.9 308.7 13.8" scale="1.59 1.59 1.59" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_13" type="animation" xyz="171.20 0.74 94.88" hpr="2.2 230.4 13.3" scale="1.77 1.77 1.77" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_14" type="animation" xyz="173.81 0.83 95.89" hpr="-0.1 245.5 -4.3" scale="1.62 1.62 1.62" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_15" type="animation" xyz="176.40 0.89 96.39" hpr="-0.8 178.6 2.1" scale="1.52 1.52 1.52" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_16" type="animation" xyz="180.02 1.80 96.56" hpr="0.0 332.1 0.0" scale="2.05 2.05 2.05" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_17" type="animation" xyz="183.16 1.80 97.61" hpr="0.0 202.9 0.0" scale="2.07 2.07 2.07" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_18" type="animation" xyz="213.18 1.80 96.61" hpr="0.0 176.0 0.0" scale="2.06 2.06 2.06" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_19" type="animation" xyz="217.19 1.80 96.85" hpr="0.0 280.2 0.0" scale="2.05 2.05 2.05" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_20" type="animation" xyz="223.19 1.80 96.48" hpr="0.0 328.0 0.0" scale="2.04 2.04 2.04" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_21" type="animation" xyz="216.02 1.80 159.71" hpr="0.0 318.0 0.0" scale="2.01 2.01 2.01" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_22" type="animation" xyz="209.50 1.80 164.36" hpr="0.0 299.9 0.0" scale="2.51 2.51 2.51" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_23" type="animation" xyz="206.01 1.80 168.04" hpr="0.0 182.5 0.0" scale="2.40 2.40 2.40" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_24" type="animation" xyz="170.59 1.80 188.76" hpr="0.0 198.3 0.0" scale="1.82 1.82 1.82" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_25" type="animation" xyz="160.58 1.80 188.81" hpr="0.0 185.1 0.0" scale="1.99 1.99 1.99" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_26" type="animation" xyz="132.55 0.79 188.31" hpr="-6.7 189.4 4.5" scale="1.68 1.68 1.68" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_27" type="animation" xyz="130.55 0.76 188.75" hpr="-5.3 8.0 5.1" scale="1.74 1.74 1.74" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_28" type="animation" xyz="128.55 0.94 187.64" hpr="18.3 72.1 -14.0" scale="1.43 1.43 1.43" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_29" type="animation" xyz="125.55 0.80 187.58" hpr="-6.4 248.8 -0.6" scale="1.67 1.67 1.67" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_30" type="animation" xyz="114.54 0.85 188.38" hpr="-5.2 359.6 -10.2" scale="1.59 1.59 1.59" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_31" type="animation" xyz="112.53 0.76 188.57" hpr="1.4 265.7 18.8" scale="1.73 1.73 1.73" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_32" type="animation" xyz="109.53 0.84 187.71" hpr="-1.7 40.4 -17.2" scale="1.60 1.60 1.60" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_33" type="animation" xyz="107.53 0.77 188.59" hpr="13.1 89.9 -11.0" scale="1.72 1.72 1.72" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_34" type="animation" xyz="120.04 1.80 157.23" hpr="0.0 61.6 0.0" scale="2.13 2.13 2.13" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_35" type="animation" xyz="127.77 1.80 156.03" hpr="0.0 344.1 0.0" scale="2.12 2.12 2.12" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_36" type="animation" xyz="141.38 0.78 136.72" hpr="17.9 333.8 1.5" scale="1.70 1.70 1.70" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_37" type="animation" xyz="141.65 0.86 133.42" hpr="-12.9 299.2 -18.7" scale="1.56 1.56 1.56" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_38" type="animation" xyz="140.89 0.87 131.41" hpr="-12.7 272.9 9.8" scale="1.55 1.55 1.55" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_39" type="animation" xyz="141.55 0.79 128.41" hpr="-0.4 186.5 -16.7" scale="1.68 1.68 1.68" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_40" type="animation" xyz="137.56 1.80 105.98" hpr="0.0 18.0 0.0" scale="2.17 2.17 2.17" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_41" type="animation" xyz="135.54 1.80 103.42" hpr="0.0 54.7 0.0" scale="2.37 2.37 2.37" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_42" type="animation" xyz="130.31 1.80 99.82" hpr="0.0 37.9 0.0" scale="2.07 2.07 2.07" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_43" type="animation" xyz="124.65 1.80 99.28" hpr="0.0 38.5 0.0" scale="2.46 2.46 2.46" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_44" type="animation" xyz="116.71 1.80 98.25" hpr="0.0 318.1 0.0" scale="1.65 1.65 1.65" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_45" type="animation" xyz="107.70 1.80 97.79" hpr="0.0 49.8 0.0" scale="1.86 1.86 1.86" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_46" type="animation" xyz="98.69 1.80 97.92" hpr="0.0 15.5 0.0" scale="1.87 1.87 1.87" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_47" type="animation" xyz="69.66 0.87 99.08" hpr="-19.5 148.5 -3.4" scale="1.55 1.55 1.55" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_48" type="animation" xyz="66.66 0.71 99.19" hpr="-19.8 7.5 2.1" scale="1.82 1.82 1.82" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_49" type="animation" xyz="64.66 0.79 97.88" hpr="-8.0 297.8 -15.2" scale="1.69 1.69 1.69" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_50" type="animation" xyz="63.66 0.87 99.16" hpr="-9.7 141.3 16.2" scale="1.54 1.54 1.54" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_51" type="animation" xyz="38.37 1.80 142.06" hpr="0.0 247.5 0.0" scale="1.96 1.96 1.96" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_52" type="animation" xyz="38.79 1.80 147.06" hpr="0.0 350.4 0.0" scale="2.34 2.34 2.34" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_53" type="animation" xyz="38.72 1.80 149.91" hpr="0.0 51.3 0.0" scale="1.89 1.89 1.89" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_54" type="animation" xyz="36.43 0.74 156.95" hpr="-18.9 0.4 -0.8" scale="1.77 1.77 1.77" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_55" type="animation" xyz="35.82 0.82 157.60" hpr="18.5 324.4 8.5" scale="1.63 1.63 1.63" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_56" type="animation" xyz="34.32 0.87 157.99" hpr="-6.2 291.2 -18.8" scale="1.55 1.55 1.55" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_57" type="animation" xyz="33.69 0.82 158.17" hpr="-0.9 299.7 19.1" scale="1.64 1.64 1.64" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_58" type="animation" xyz="30.90 1.80 157.81" hpr="0.0 118.4 0.0" scale="1.76 1.76 1.76" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_59" type="animation" xyz="8.65 1.80 158.46" hpr="0.0 176.1 0.0" scale="1.91 1.91 1.91" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_60" type="animation" xyz="0.27 0.90 148.50" hpr="5.0 56.2 -12.4" scale="1.50 1.50 1.50" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_61" type="animation" xyz="-0.38 0.81 147.71" hpr="-9.1 323.5 10.5" scale="1.65 1.65 1.65" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_62" type="animation" xyz="-1.68 0.70 145.01" hpr="15.7 246.8 16.5" scale="1.83 1.83 1.83" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_63" type="animation" xyz="-3.20 0.92 143.53" hpr="-10.3 351.9 -2.3" scale="1.47 1.47 1.47" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_64" type="animation" xyz="-2.27 1.80 100.23" hpr="0.0 218.9 0.0" scale="2.02 2.02 2.02" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_65" type="animation" xyz="1.17 1.80 70.17" hpr="0.0 231.4 0.0" scale="2.35 2.35 2.35" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_66" type="animation" xyz="-1.38 1.80 65.85" hpr="0.0 107.8 0.0" scale="2.48 2.48 2.48" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_67" type="animation" xyz="-3.11 1.80 61.11" hpr="0.0 189.1 0.0" scale="2.07 2.07 2.07" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_68" type="animation" xyz="-5.28 1.80 57.73" hpr="0.0 176.5 0.0" scale="2.05 2.05 2.05" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_69" type="animation" xyz="-7.94 1.80 53.47" hpr="0.0 333.1 0.0" scale="1.66 1.66 1.66" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_70" type="animation" xyz="3.82 0.98 8.96" hpr="-12.9 357.6 19.4" scale="1.37 1.37 1.37" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_71" type="animation" xyz="3.87 0.93 8.29" hpr="14.3 93.6 -8.8" scale="1.45 1.45 1.45" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_72" type="animation" xyz="3.96 0.90 7.68" hpr="1.2 241.9 -7.7" scale="1.51 1.51 1.51" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_73" type="animation" xyz="4.83 0.94 7.12" hpr="-3.4 254.2 17.4" scale="1.44 1.44 1.44" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_74" type="animation" xyz="37.05 1.80 -12.12" hpr="0.0 28.5 0.0" scale="1.93 1.93 1.93" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_75" type="animation" xyz="41.01 1.80 -12.76" hpr="0.0 119.9 0.0" scale="2.00 2.00 2.00" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_76" type="animation" xyz="45.05 1.80 -12.71" hpr="0.0 171.2 0.0" scale="2.26 2.26 2.26" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_77" type="animation" xyz="50.07 1.80 -12.88" hpr="0.0 201.4 0.0" scale="1.88 1.88 1.88" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_78" type="animation" xyz="86.75 1.80 -17.99" hpr="0.0 210.6 0.0" scale="2.00 2.00 2.00" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_79" type="animation" xyz="137.21 1.80 -16.66" hpr="0.0 330.1 0.0" scale="1.77 1.77 1.77" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_80" type="animation" xyz="144.14 1.80 -15.63" hpr="0.0 215.7 0.0" scale="2.03 2.03 2.03" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_81" type="animation" xyz="149.11 1.80 -15.03" hpr="0.0 90.7 0.0" scale="2.37 2.37 2.37" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_82" type="animation" xyz="188.76 1.80 -9.47" hpr="0.0 327.7 0.0" scale="1.96 1.96 1.96" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_83" type="animation" xyz="190.26 1.80 51.90" hpr="0.0 50.5 0.0" scale="2.51 2.51 2.51" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_84" type="animation" xyz="186.25 1.80 52.28" hpr="0.0 276.5 0.0" scale="2.03 2.03 2.03" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_85" type="animation" xyz="174.17 0.85 81.45" hpr="4.9 75.3 6.5" scale="1.58 1.58 1.58" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_86" type="animation" xyz="174.50 0.70 82.38" hpr="-7.6 239.8 10.2" scale="1.84 1.84 1.84" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_87" type="animation" xyz="175.98 0.74 83.06" hpr="-17.6 144.6 -17.8" scale="1.77 1.77 1.77" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_88" type="animation" xyz="177.87 0.71 83.66" hpr="-17.7 52.8 -0.6" scale="1.81 1.81 1.81" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_89" type="animation" xyz="201.17 1.80 82.99" hpr="0.0 263.8 0.0" scale="2.08 2.08 2.08" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_90" type="animation" xyz="215.19 1.80 83.08" hpr="0.0 339.4 0.0" scale="2.29 2.29 2.29" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_91" type="animation" xyz="219.19 1.80 83.45" hpr="0.0 115.0 0.0" scale="2.18 2.18 2.18" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_92" type="animation" xyz="192.40 1.80 193.27" hpr="0.0 303.9 0.0" scale="2.52 2.52 2.52" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_93" type="animation" xyz="188.60 1.80 196.57" hpr="0.0 104.4 0.0" scale="2.32 2.32 2.32" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_94" type="animation" xyz="172.59 0.76 201.65" hpr="-14.2 19.2 5.7" scale="1.73 1.73 1.73" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_95" type="animation" xyz="170.59 0.75 202.17" hpr="-10.8 127.3 0.2" scale="1.75 1.75 1.75" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_96" type="animation" xyz="167.58 0.83 201.92" hpr="19.8 60.4 -15.0" scale="1.62 1.62 1.62" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_97" type="animation" xyz="164.58 0.95 202.11" hpr="-4.3 85.2 0.8" scale="1.42 1.42 1.42" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_98" type="animation" xyz="152.57 1.80 201.54" hpr="0.0 17.9 0.0" scale="1.94 1.94 1.94" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_99" type="animation" xyz="147.57 1.80 202.08" hpr="0.0 321.0 0.0" scale="1.99 1.99 1.99" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_100" type="animation" xyz="120.59 1.80 143.23" hpr="0.0 202.3 0.0" scale="2.10 2.10 2.10" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_101" type="animation" xyz="125.52 1.80 141.58" hpr="0.0 104.5 0.0" scale="2.18 2.18 2.18" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_102" type="animation" xyz="127.83 0.71 120.51" hpr="-15.0 332.2 -10.0" scale="1.81 1.81 1.81" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_103" type="animation" xyz="127.91 0.97 118.74" hpr="8.6 188.5 16.1" scale="1.39 1.39 1.39" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_104" type="animation" xyz="128.61 0.70 117.38" hpr="-1.3 167.2 14.4" scale="1.83 1.83 1.83" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_105" type="animation" xyz="127.59 0.87 115.62" hpr="11.2 90.8 11.0" scale="1.55 1.55 1.55" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_106" type="animation" xyz="101.69 1.80 111.65" hpr="0.0 112.4 0.0" scale="1.63 1.63 1.63" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_107" type="animation" xyz="95.69 1.80 111.27" hpr="0.0 87.3 0.0" scale="2.11 2.11 2.11" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_108" type="animation" xyz="91.68 1.80 111.96" hpr="0.0 290.4 0.0" scale="2.13 2.13 2.13" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_109" type="animation" xyz="62.66 0.95 112.17" hpr="-7.3 198.0 6.0" scale="1.42 1.42 1.42" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_110" type="animation" xyz="60.71 0.82 111.03" hpr="13.5 47.8 -18.1" scale="1.64 1.64 1.64" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_111" type="animation" xyz="59.85 0.71 111.17" hpr="8.7 260.1 -13.0" scale="1.82 1.82 1.82" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_112" type="animation" xyz="57.64 0.89 112.04" hpr="-5.9 280.1 -9.4" scale="1.51 1.51 1.51" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_113" type="animation" xyz="51.90 1.80 140.06" hpr="0.0 297.2 0.0" scale="2.14 2.14 2.14" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_114" type="animation" xyz="49.44 1.80 162.30" hpr="0.0 229.9 0.0" scale="1.74 1.74 1.74" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_115" type="animation" xyz="-11.42 1.80 157.71" hpr="0.0 140.7 0.0" scale="2.01 2.01 2.01" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_116" type="animation" xyz="-16.20 1.80 147.79" hpr="0.0 220.1 0.0" scale="1.96 1.96 1.96" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_117" type="animation" xyz="-26.63 0.90 122.54" hpr="16.4 164.5 -11.7" scale="1.50 1.50 1.50" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_118" type="animation" xyz="-26.26 0.70 121.10" hpr="-8.5 251.7 -15.2" scale="1.83 1.83 1.83" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_119" type="animation" xyz="-24.67 0.71 116.90" hpr="3.4 206.8 -1.7" scale="1.81 1.81 1.81" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_120" type="animation" xyz="-23.45 0.94 114.48" hpr="3.9 170.9 -4.3" scale="1.44 1.44 1.44" interaction="ghost" model="gtasu_mango.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_121" type="animation" xyz="-20.23 1.80 106.70" hpr="0.0 48.7 0.0" scale="2.23 2.23 2.23" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_122" type="animation" xyz="-18.06 1.80 103.31" hpr="0.0 127.9 0.0" scale="2.10 2.10 2.10" interaction="ghost" model="gtasu_terere_grande.spm" skeletal-animation="false">
+  </object>
+  <object id="deco_123" type="animation" xyz="-11.30 1.80 88.78" hpr="0.0 331.5 0.0" scale="1.95 1.95 1.95" interaction="ghost" model="gtasu_chipa.spm" skeletal-animation="false">
+  </object>
+  <object id="gtasu_m_colgantes" type="animation" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="gtasu_m_colgantes.spm" skeletal-animation="false">
+  </object>
+  <object id="comprador_0" type="animation" xyz="143.03 0.00 0.82" hpr="0.0 82.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_2.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 143.034"/>
+      <p c="97.709 143.034"/>
+      <p c="279.616 144.756"/>
+      <p c="279.866 144.756"/>
+      <p c="351.689 144.756"/>
+      <p c="533.597 143.034"/>
+      <p c="533.847 143.034"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.817"/>
+      <p c="97.709 0.817"/>
+      <p c="279.616 -12.572"/>
+      <p c="279.866 -12.572"/>
+      <p c="351.689 -12.572"/>
+      <p c="533.597 0.817"/>
+      <p c="533.847 0.817"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="97.709 0.000"/>
+      <p c="279.616 0.000"/>
+      <p c="279.866 0.000"/>
+      <p c="351.689 0.000"/>
+      <p c="533.597 0.000"/>
+      <p c="533.847 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 82.674"/>
+      <p c="97.709 82.674"/>
+      <p c="279.616 82.674"/>
+      <p c="279.866 -97.326"/>
+      <p c="351.689 -97.326"/>
+      <p c="533.597 -97.326"/>
+      <p c="533.847 82.674"/>
+    </curve>
+  </object>
+  <object id="comprador_1" type="animation" xyz="86.85 0.00 -1.55" hpr="0.0 97.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_3.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 86.851"/>
+      <p c="58.620 86.851"/>
+      <p c="262.776 85.080"/>
+      <p c="263.026 85.080"/>
+      <p c="302.757 85.080"/>
+      <p c="506.913 86.851"/>
+      <p c="507.163 86.851"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 -1.547"/>
+      <p c="58.620 -1.547"/>
+      <p c="262.776 -15.315"/>
+      <p c="263.026 -15.315"/>
+      <p c="302.757 -15.315"/>
+      <p c="506.913 -1.547"/>
+      <p c="507.163 -1.547"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="58.620 0.000"/>
+      <p c="262.776 0.000"/>
+      <p c="263.026 0.000"/>
+      <p c="302.757 0.000"/>
+      <p c="506.913 0.000"/>
+      <p c="507.163 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 97.326"/>
+      <p c="58.620 97.326"/>
+      <p c="262.776 97.326"/>
+      <p c="263.026 -82.674"/>
+      <p c="302.757 -82.674"/>
+      <p c="506.913 -82.674"/>
+      <p c="507.163 97.326"/>
+    </curve>
+  </object>
+  <object id="comprador_2" type="animation" xyz="116.54 0.00 185.62" hpr="0.0 -90.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_4.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 116.538"/>
+      <p c="103.186 116.538"/>
+      <p c="307.992 116.538"/>
+      <p c="308.242 116.538"/>
+      <p c="407.190 116.538"/>
+      <p c="611.995 116.538"/>
+      <p c="612.245 116.538"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 185.616"/>
+      <p c="103.186 185.616"/>
+      <p c="307.992 199.184"/>
+      <p c="308.242 199.184"/>
+      <p c="407.190 199.184"/>
+      <p c="611.995 185.616"/>
+      <p c="612.245 185.616"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="103.186 0.000"/>
+      <p c="307.992 0.000"/>
+      <p c="308.242 0.000"/>
+      <p c="407.190 0.000"/>
+      <p c="611.995 0.000"/>
+      <p c="612.245 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 -90.000"/>
+      <p c="103.186 -90.000"/>
+      <p c="307.992 -90.000"/>
+      <p c="308.242 -270.000"/>
+      <p c="407.190 -270.000"/>
+      <p c="611.995 -270.000"/>
+      <p c="612.245 -90.000"/>
+    </curve>
+  </object>
+  <object id="comprador_3" type="animation" xyz="230.68 0.00 130.91" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_0.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 230.683"/>
+      <p c="68.655 230.683"/>
+      <p c="241.412 244.117"/>
+      <p c="241.662 244.117"/>
+      <p c="302.865 244.117"/>
+      <p c="475.622 230.683"/>
+      <p c="475.872 230.683"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 130.912"/>
+      <p c="68.655 130.912"/>
+      <p c="241.412 130.912"/>
+      <p c="241.662 130.912"/>
+      <p c="302.865 130.912"/>
+      <p c="475.622 130.912"/>
+      <p c="475.872 130.912"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="68.655 0.000"/>
+      <p c="241.412 0.000"/>
+      <p c="241.662 0.000"/>
+      <p c="302.865 0.000"/>
+      <p c="475.622 0.000"/>
+      <p c="475.872 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="68.655 0.000"/>
+      <p c="241.412 0.000"/>
+      <p c="241.662 -180.000"/>
+      <p c="302.865 -180.000"/>
+      <p c="475.622 -180.000"/>
+      <p c="475.872 0.000"/>
+    </curve>
+  </object>
+  <object id="comprador_4" type="animation" xyz="-19.07 0.00 66.01" hpr="0.0 27.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_2.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 -19.068"/>
+      <p c="52.468 -19.068"/>
+      <p c="194.647 -7.109"/>
+      <p c="194.897 -7.109"/>
+      <p c="228.786 -7.109"/>
+      <p c="370.965 -19.068"/>
+      <p c="371.215 -19.068"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 66.007"/>
+      <p c="52.468 66.007"/>
+      <p c="194.647 59.806"/>
+      <p c="194.897 59.806"/>
+      <p c="228.786 59.806"/>
+      <p c="370.965 66.007"/>
+      <p c="371.215 66.007"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="52.468 0.000"/>
+      <p c="194.647 0.000"/>
+      <p c="194.897 0.000"/>
+      <p c="228.786 0.000"/>
+      <p c="370.965 0.000"/>
+      <p c="371.215 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 27.408"/>
+      <p c="52.468 27.408"/>
+      <p c="194.647 27.408"/>
+      <p c="194.897 -152.592"/>
+      <p c="228.786 -152.592"/>
+      <p c="370.965 -152.592"/>
+      <p c="371.215 27.408"/>
+    </curve>
+  </object>
+  <object id="comprador_5" type="animation" xyz="211.18 0.00 99.59" hpr="0.0 90.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_1.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 211.182"/>
+      <p c="56.372 211.182"/>
+      <p c="256.934 211.182"/>
+      <p c="257.184 211.182"/>
+      <p c="300.689 211.182"/>
+      <p c="501.251 211.182"/>
+      <p c="501.501 211.182"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 99.594"/>
+      <p c="56.372 99.594"/>
+      <p c="256.934 85.606"/>
+      <p c="257.184 85.606"/>
+      <p c="300.689 85.606"/>
+      <p c="501.251 99.594"/>
+      <p c="501.501 99.594"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="56.372 0.000"/>
+      <p c="256.934 0.000"/>
+      <p c="257.184 0.000"/>
+      <p c="300.689 0.000"/>
+      <p c="501.251 0.000"/>
+      <p c="501.501 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 90.000"/>
+      <p c="56.372 90.000"/>
+      <p c="256.934 90.000"/>
+      <p c="257.184 -90.000"/>
+      <p c="300.689 -90.000"/>
+      <p c="501.251 -90.000"/>
+      <p c="501.501 90.000"/>
+    </curve>
+  </object>
+  <object id="comprador_6" type="animation" xyz="42.33 0.00 110.39" hpr="0.0 -24.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_2.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 42.333"/>
+      <p c="106.784 42.333"/>
+      <p c="223.644 50.559"/>
+      <p c="223.894 50.559"/>
+      <p c="389.651 50.559"/>
+      <p c="506.511 42.333"/>
+      <p c="506.761 42.333"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 110.389"/>
+      <p c="106.784 110.389"/>
+      <p c="223.644 114.063"/>
+      <p c="223.894 114.063"/>
+      <p c="389.651 114.063"/>
+      <p c="506.511 110.389"/>
+      <p c="506.761 110.389"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="106.784 0.000"/>
+      <p c="223.644 0.000"/>
+      <p c="223.894 0.000"/>
+      <p c="389.651 0.000"/>
+      <p c="506.511 0.000"/>
+      <p c="506.761 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 -24.072"/>
+      <p c="106.784 -24.072"/>
+      <p c="223.644 -24.072"/>
+      <p c="223.894 -204.072"/>
+      <p c="389.651 -204.072"/>
+      <p c="506.511 -204.072"/>
+      <p c="506.761 -24.072"/>
+    </curve>
+  </object>
+  <object id="comprador_7" type="animation" xyz="-13.05 0.00 117.18" hpr="0.0 152.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_3.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 -13.054"/>
+      <p c="119.528 -13.054"/>
+      <p c="242.587 -20.824"/>
+      <p c="242.837 -20.824"/>
+      <p c="410.176 -20.824"/>
+      <p c="533.234 -13.054"/>
+      <p c="533.484 -13.054"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 117.183"/>
+      <p c="119.528 117.183"/>
+      <p c="242.587 113.154"/>
+      <p c="242.837 113.154"/>
+      <p c="410.176 113.154"/>
+      <p c="533.234 117.183"/>
+      <p c="533.484 117.183"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="119.528 0.000"/>
+      <p c="242.587 0.000"/>
+      <p c="242.837 0.000"/>
+      <p c="410.176 0.000"/>
+      <p c="533.234 0.000"/>
+      <p c="533.484 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 152.592"/>
+      <p c="119.528 152.592"/>
+      <p c="242.587 152.592"/>
+      <p c="242.837 -27.408"/>
+      <p c="410.176 -27.408"/>
+      <p c="533.234 -27.408"/>
+      <p c="533.484 152.592"/>
+    </curve>
+  </object>
+  <object id="comprador_8" type="animation" xyz="128.27 0.00 153.18" hpr="0.0 109.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_1.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 128.270"/>
+      <p c="158.256 128.270"/>
+      <p c="292.197 125.300"/>
+      <p c="292.447 125.300"/>
+      <p c="355.949 125.300"/>
+      <p c="489.890 128.270"/>
+      <p c="490.140 128.270"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 153.175"/>
+      <p c="158.256 153.175"/>
+      <p c="292.197 144.759"/>
+      <p c="292.447 144.759"/>
+      <p c="355.949 144.759"/>
+      <p c="489.890 153.175"/>
+      <p c="490.140 153.175"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="158.256 0.000"/>
+      <p c="292.197 0.000"/>
+      <p c="292.447 0.000"/>
+      <p c="355.949 0.000"/>
+      <p c="489.890 0.000"/>
+      <p c="490.140 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 109.436"/>
+      <p c="158.256 109.436"/>
+      <p c="292.197 109.436"/>
+      <p c="292.447 -70.564"/>
+      <p c="355.949 -70.564"/>
+      <p c="489.890 -70.564"/>
+      <p c="490.140 109.436"/>
+    </curve>
+  </object>
+  <object id="comprador_9" type="animation" xyz="176.19 0.00 190.43" hpr="0.0 -84.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_3.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 176.192"/>
+      <p c="154.615 176.192"/>
+      <p c="289.887 176.984"/>
+      <p c="290.137 176.984"/>
+      <p c="463.450 176.984"/>
+      <p c="598.722 176.192"/>
+      <p c="598.972 176.192"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 190.430"/>
+      <p c="154.615 190.430"/>
+      <p c="289.887 199.326"/>
+      <p c="290.137 199.326"/>
+      <p c="463.450 199.326"/>
+      <p c="598.722 190.430"/>
+      <p c="598.972 190.430"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="154.615 0.000"/>
+      <p c="289.887 0.000"/>
+      <p c="290.137 0.000"/>
+      <p c="463.450 0.000"/>
+      <p c="598.722 0.000"/>
+      <p c="598.972 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 -84.915"/>
+      <p c="154.615 -84.915"/>
+      <p c="289.887 -84.915"/>
+      <p c="290.137 -264.915"/>
+      <p c="463.450 -264.915"/>
+      <p c="598.722 -264.915"/>
+      <p c="598.972 -84.915"/>
+    </curve>
+  </object>
+  <object id="comprador_10" type="animation" xyz="205.52 0.00 31.73" hpr="0.0 -4.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_m_comprador_4.spm" skeletal-animation="false">
+    <curve channel="LocX" interpolation="linear" extend="cyclic">
+      <p c="1.000 205.524"/>
+      <p c="126.793 205.524"/>
+      <p c="259.550 214.281"/>
+      <p c="259.800 214.281"/>
+      <p c="361.570 214.281"/>
+      <p c="494.327 205.524"/>
+      <p c="494.577 205.524"/>
+    </curve>
+    <curve channel="LocZ" interpolation="linear" extend="cyclic">
+      <p c="1.000 31.730"/>
+      <p c="126.793 31.730"/>
+      <p c="259.550 32.357"/>
+      <p c="259.800 32.357"/>
+      <p c="361.570 32.357"/>
+      <p c="494.327 31.730"/>
+      <p c="494.577 31.730"/>
+    </curve>
+    <curve channel="LocY" interpolation="linear" extend="cyclic">
+      <p c="1.000 0.000"/>
+      <p c="126.793 0.000"/>
+      <p c="259.550 0.000"/>
+      <p c="259.800 0.000"/>
+      <p c="361.570 0.000"/>
+      <p c="494.327 0.000"/>
+      <p c="494.577 0.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="const" extend="cyclic">
+      <p c="1.000 -4.099"/>
+      <p c="126.793 -4.099"/>
+      <p c="259.550 -4.099"/>
+      <p c="259.800 -184.099"/>
+      <p c="361.570 -184.099"/>
+      <p c="494.327 -184.099"/>
+      <p c="494.577 -4.099"/>
+    </curve>
+  </object>
+</scene>

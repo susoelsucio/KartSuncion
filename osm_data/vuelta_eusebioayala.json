@@ -1,0 +1,532 @@
+{
+ "centro_latlon": [
+  -25.3093216,
+  -57.5969333
+ ],
+ "perimetro_m": 1308.2,
+ "puntos": [
+  {
+   "x": -99.54,
+   "y": 140.65,
+   "z": 7.0,
+   "lat": -25.3080492,
+   "lon": -57.5979224,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -32.88,
+   "y": 115.78,
+   "z": 4.0,
+   "lat": -25.3082742,
+   "lon": -57.59726,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -29.01,
+   "y": 114.41,
+   "z": 4.0,
+   "lat": -25.3082866,
+   "lon": -57.5972216,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 20.2,
+   "y": 96.09,
+   "z": 2.0,
+   "lat": -25.3084523,
+   "lon": -57.5967326,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 35.37,
+   "y": 90.44,
+   "z": 5.0,
+   "lat": -25.3085034,
+   "lon": -57.5965818,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 46.4,
+   "y": 86.18,
+   "z": 5.0,
+   "lat": -25.308542,
+   "lon": -57.5964722,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 57.11,
+   "y": 82.41,
+   "z": 5.0,
+   "lat": -25.3085761,
+   "lon": -57.5963658,
+   "calle": "Avenida Chóferes del Chaco",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 59.26,
+   "y": 90.85,
+   "z": 5.0,
+   "lat": -25.3084997,
+   "lon": -57.5963444,
+   "calle": "Avenida Chóferes del Chaco",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 63.32,
+   "y": 106.73,
+   "z": 5.0,
+   "lat": -25.3083561,
+   "lon": -57.5963041,
+   "calle": "Avenida Chóferes del Chaco",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 76.66,
+   "y": 158.92,
+   "z": 3.0,
+   "lat": -25.3078839,
+   "lon": -57.5961715,
+   "calle": "Avenida Chóferes del Chaco",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 81.72,
+   "y": 178.68,
+   "z": 3.0,
+   "lat": -25.3077052,
+   "lon": -57.5961213,
+   "calle": "Avenida Chóferes del Chaco",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 92.81,
+   "y": 222.05,
+   "z": 0.0,
+   "lat": -25.3073128,
+   "lon": -57.5960111,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 84.18,
+   "y": 224.44,
+   "z": 0.0,
+   "lat": -25.3072912,
+   "lon": -57.5960968,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 50.36,
+   "y": 233.83,
+   "z": 0.0,
+   "lat": -25.3072063,
+   "lon": -57.5964329,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 39.25,
+   "y": 236.9,
+   "z": 0.0,
+   "lat": -25.3071785,
+   "lon": -57.5965433,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": 23.81,
+   "y": 241.07,
+   "z": 2.0,
+   "lat": -25.3071408,
+   "lon": -57.5966967,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -3.5,
+   "y": 248.76,
+   "z": 2.0,
+   "lat": -25.3070712,
+   "lon": -57.5969681,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -54.94,
+   "y": 263.02,
+   "z": 2.0,
+   "lat": -25.3069422,
+   "lon": -57.5974792,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -71.41,
+   "y": 268.37,
+   "z": 6.0,
+   "lat": -25.3068938,
+   "lon": -57.5976429,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -166.66,
+   "y": 299.29,
+   "z": 8.0,
+   "lat": -25.3066141,
+   "lon": -57.5985894,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -181.02,
+   "y": 304.01,
+   "z": 8.0,
+   "lat": -25.3065714,
+   "lon": -57.5987321,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -269.98,
+   "y": 333.24,
+   "z": 12.0,
+   "lat": -25.3063069,
+   "lon": -57.5996161,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -350.44,
+   "y": 359.47,
+   "z": 15.0,
+   "lat": -25.3060697,
+   "lon": -57.6004156,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -374.93,
+   "y": 367.43,
+   "z": 15.0,
+   "lat": -25.3059976,
+   "lon": -57.600659,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -390.02,
+   "y": 372.35,
+   "z": 15.0,
+   "lat": -25.3059531,
+   "lon": -57.6008089,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "cobblestone"
+  },
+  {
+   "x": -395.11,
+   "y": 357.82,
+   "z": 20.0,
+   "lat": -25.3060846,
+   "lon": -57.6008595,
+   "calle": "(sin nombre)",
+   "via": "residential",
+   "pavimento": "cobblestone"
+  },
+  {
+   "x": -428.5,
+   "y": 263.74,
+   "z": 20.0,
+   "lat": -25.3069357,
+   "lon": -57.6011913,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -394.65,
+   "y": 250.31,
+   "z": 20.0,
+   "lat": -25.3070572,
+   "lon": -57.6008549,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -282.79,
+   "y": 209.0,
+   "z": 15.0,
+   "lat": -25.3074309,
+   "lon": -57.5997434,
+   "calle": "Juan del Castillo",
+   "via": "residential",
+   "pavimento": "cobblestone"
+  },
+  {
+   "x": -287.36,
+   "y": 198.72,
+   "z": 14.0,
+   "lat": -25.3075239,
+   "lon": -57.5997888,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -214.33,
+   "y": 170.38,
+   "z": 11.0,
+   "lat": -25.3077803,
+   "lon": -57.5990631,
+   "calle": "Profesor Inocencio Lezcano",
+   "via": "residential",
+   "pavimento": "cobblestone"
+  },
+  {
+   "x": -210.9,
+   "y": 181.78,
+   "z": 11.0,
+   "lat": -25.3076771,
+   "lon": -57.599029,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  }
+ ],
+ "cruces": [
+  {
+   "i": 0,
+   "dx": 0.3425,
+   "dy": 0.9395,
+   "largo": 30.0,
+   "calle": "Teniente Primero Julio Martínez Ramella",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 6.0
+  },
+  {
+   "i": 4,
+   "dx": 0.8956,
+   "dy": 0.4449,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt",
+   "z_fin": 5.0
+  },
+  {
+   "i": 6,
+   "dx": -0.2712,
+   "dy": -0.9625,
+   "largo": 12.4,
+   "calle": "Avenida Chóferes del Chaco",
+   "via": "primary",
+   "pavimento": "asphalt",
+   "z_fin": 5.0
+  },
+  {
+   "i": 6,
+   "dx": 0.9576,
+   "dy": -0.2882,
+   "largo": 9.6,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 5.0
+  },
+  {
+   "i": 8,
+   "dx": -0.8121,
+   "dy": -0.5835,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt",
+   "z_fin": 5.0
+  },
+  {
+   "i": 11,
+   "dx": 0.2472,
+   "dy": 0.969,
+   "largo": 30.0,
+   "calle": "Avenida Chóferes del Chaco",
+   "via": "primary",
+   "pavimento": "asphalt",
+   "z_fin": -5.0
+  },
+  {
+   "i": 11,
+   "dx": 0.9741,
+   "dy": -0.226,
+   "largo": 9.7,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 0.0
+  },
+  {
+   "i": 17,
+   "dx": -0.3423,
+   "dy": -0.9396,
+   "largo": 30.0,
+   "calle": "Teniente Primero Julio Martínez Ramella",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 7.0
+  },
+  {
+   "i": 17,
+   "dx": 0.3513,
+   "dy": 0.9363,
+   "largo": 30.0,
+   "calle": "Teniente Primero Julio Martínez Ramella",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 1.0
+  },
+  {
+   "i": 19,
+   "dx": 0.3409,
+   "dy": 0.9401,
+   "largo": 30.0,
+   "calle": "Profesor Inocencio Lezcano",
+   "via": "residential",
+   "pavimento": "cobblestone",
+   "z_fin": 1.0
+  },
+  {
+   "i": 19,
+   "dx": -0.3523,
+   "dy": -0.9359,
+   "largo": 30.0,
+   "calle": "Profesor Inocencio Lezcano",
+   "via": "residential",
+   "pavimento": "cobblestone",
+   "z_fin": 11.0
+  },
+  {
+   "i": 21,
+   "dx": 0.3446,
+   "dy": 0.9388,
+   "largo": 30.0,
+   "calle": "Radio Operadores del Chaco",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 10.0
+  },
+  {
+   "i": 24,
+   "dx": -0.9598,
+   "dy": 0.2808,
+   "largo": 30.0,
+   "calle": "José Asunción Flores",
+   "via": "tertiary",
+   "pavimento": "asphalt",
+   "z_fin": 16.0
+  },
+  {
+   "i": 26,
+   "dx": -0.9307,
+   "dy": 0.3657,
+   "largo": 30.0,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 20.0
+  },
+  {
+   "i": 28,
+   "dx": 0.9352,
+   "dy": -0.354,
+   "largo": 30.0,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 11.0
+  },
+  {
+   "i": 29,
+   "dx": -0.4248,
+   "dy": -0.9053,
+   "largo": 30.0,
+   "calle": "Juan del Castillo",
+   "via": "residential",
+   "pavimento": "cobblestone",
+   "z_fin": 16.0
+  },
+  {
+   "i": 29,
+   "dx": -0.9374,
+   "dy": 0.3483,
+   "largo": 30.0,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 20.0
+  },
+  {
+   "i": 30,
+   "dx": 0.9398,
+   "dy": -0.3416,
+   "largo": 30.0,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 11.0
+  },
+  {
+   "i": 31,
+   "dx": -0.9352,
+   "dy": 0.354,
+   "largo": 30.0,
+   "calle": "Avenida Doctor Eusebio Ayala",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 15.0
+  },
+  {
+   "i": 31,
+   "dx": 0.3523,
+   "dy": 0.9359,
+   "largo": 30.0,
+   "calle": "Profesor Inocencio Lezcano",
+   "via": "residential",
+   "pavimento": "cobblestone",
+   "z_fin": 8.0
+  }
+ ],
+ "fuente": "© OpenStreetMap contributors (ODbL); elevación: Open-Meteo / Copernicus DEM"
+}

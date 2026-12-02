@@ -1,0 +1,592 @@
+{
+ "centro_latlon": [
+  -25.292159849999997,
+  -57.60810725
+ ],
+ "perimetro_m": 1226.3,
+ "puntos": [
+  {
+   "x": -312.18,
+   "y": -173.04,
+   "z": 18.0,
+   "lat": -25.2937253,
+   "lon": -57.6112089,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -308.77,
+   "y": -164.53,
+   "z": 18.0,
+   "lat": -25.2936483,
+   "lon": -57.611175,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -305.6,
+   "y": -153.78,
+   "z": 18.0,
+   "lat": -25.293551,
+   "lon": -57.6111435,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -302.68,
+   "y": -148.41,
+   "z": 18.0,
+   "lat": -25.2935024,
+   "lon": -57.6111145,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -281.06,
+   "y": -64.14,
+   "z": 16.0,
+   "lat": -25.2927401,
+   "lon": -57.6108997,
+   "calle": "Curva San Miguel",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -290.7,
+   "y": -31.58,
+   "z": 12.0,
+   "lat": -25.2924455,
+   "lon": -57.6109955,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -350.97,
+   "y": -45.49,
+   "z": 16.0,
+   "lat": -25.2925714,
+   "lon": -57.6115943,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -361.86,
+   "y": -47.27,
+   "z": 15.0,
+   "lat": -25.2925875,
+   "lon": -57.6117025,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -371.09,
+   "y": -47.64,
+   "z": 15.0,
+   "lat": -25.2925908,
+   "lon": -57.6117942,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -391.16,
+   "y": -43.51,
+   "z": 15.0,
+   "lat": -25.2925535,
+   "lon": -57.6119936,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -473.66,
+   "y": -20.95,
+   "z": 12.0,
+   "lat": -25.2923494,
+   "lon": -57.6128133,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -615.27,
+   "y": 114.95,
+   "z": 5.0,
+   "lat": -25.29112,
+   "lon": -57.6142203,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -676.43,
+   "y": 154.09,
+   "z": 6.0,
+   "lat": -25.2907659,
+   "lon": -57.6148279,
+   "calle": "Pedro García",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -733.17,
+   "y": 68.34,
+   "z": 0.0,
+   "lat": -25.2915416,
+   "lon": -57.6153917,
+   "calle": "Pedro García",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -735.77,
+   "y": 64.42,
+   "z": 0.0,
+   "lat": -25.2915771,
+   "lon": -57.6154175,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -685.89,
+   "y": 32.44,
+   "z": 1.0,
+   "lat": -25.2918664,
+   "lon": -57.6149219,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -669.21,
+   "y": 21.75,
+   "z": 1.0,
+   "lat": -25.2919631,
+   "lon": -57.6147562,
+   "calle": "Juan Manuel Frutos Pane",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -672.52,
+   "y": 16.59,
+   "z": 1.0,
+   "lat": -25.2920098,
+   "lon": -57.6147891,
+   "calle": "Juan Manuel Frutos Pane",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -674.5,
+   "y": 13.49,
+   "z": 1.0,
+   "lat": -25.2920378,
+   "lon": -57.6148088,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -666.33,
+   "y": 8.37,
+   "z": 1.0,
+   "lat": -25.2920841,
+   "lon": -57.6147276,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -587.04,
+   "y": -41.2,
+   "z": 8.0,
+   "lat": -25.2925326,
+   "lon": -57.6139398,
+   "calle": "Mayor Sebastián Bullo",
+   "via": "residential",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -582.15,
+   "y": -34.01,
+   "z": 8.0,
+   "lat": -25.2924675,
+   "lon": -57.6138912,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -502.03,
+   "y": -83.73,
+   "z": 14.0,
+   "lat": -25.2929173,
+   "lon": -57.6130952,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -491.41,
+   "y": -90.33,
+   "z": 14.0,
+   "lat": -25.292977,
+   "lon": -57.6129897,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -480.92,
+   "y": -96.69,
+   "z": 14.0,
+   "lat": -25.2930346,
+   "lon": -57.6128854,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -404.22,
+   "y": -143.25,
+   "z": 22.0,
+   "lat": -25.2934558,
+   "lon": -57.6121234,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -375.46,
+   "y": -159.57,
+   "z": 22.0,
+   "lat": -25.2936034,
+   "lon": -57.6118376,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -361.87,
+   "y": -165.35,
+   "z": 22.0,
+   "lat": -25.2936557,
+   "lon": -57.6117026,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -357.52,
+   "y": -167.2,
+   "z": 18.0,
+   "lat": -25.2936724,
+   "lon": -57.6116594,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -354.08,
+   "y": -168.67,
+   "z": 18.0,
+   "lat": -25.2936857,
+   "lon": -57.6116252,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -343.11,
+   "y": -172.39,
+   "z": 18.0,
+   "lat": -25.2937194,
+   "lon": -57.6115162,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -332.62,
+   "y": -175.21,
+   "z": 18.0,
+   "lat": -25.2937449,
+   "lon": -57.611412,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -322.12,
+   "y": -178.03,
+   "z": 18.0,
+   "lat": -25.2937704,
+   "lon": -57.6113077,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt"
+  },
+  {
+   "x": -313.78,
+   "y": -179.56,
+   "z": 18.0,
+   "lat": -25.2937842,
+   "lon": -57.6112248,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt"
+  }
+ ],
+ "cruces": [
+  {
+   "i": 2,
+   "dx": -0.618,
+   "dy": -0.7862,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt",
+   "z_fin": 18.0
+  },
+  {
+   "i": 3,
+   "dx": 0.0068,
+   "dy": -1.0,
+   "largo": 5.9,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt",
+   "z_fin": 18.0
+  },
+  {
+   "i": 4,
+   "dx": 0.2503,
+   "dy": 0.9682,
+   "largo": 30.0,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt",
+   "z_fin": 9.0
+  },
+  {
+   "i": 4,
+   "dx": 0.2241,
+   "dy": -0.9746,
+   "largo": 30.0,
+   "calle": "Marco de Brix",
+   "via": "primary_link",
+   "pavimento": "asphalt",
+   "z_fin": 12.0
+  },
+  {
+   "i": 5,
+   "dx": -0.2591,
+   "dy": 0.9658,
+   "largo": 30.0,
+   "calle": "Curva San Miguel",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 10.0
+  },
+  {
+   "i": 9,
+   "dx": 0.2914,
+   "dy": 0.9566,
+   "largo": 30.0,
+   "calle": "Israel",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 10.0
+  },
+  {
+   "i": 10,
+   "dx": 0.3103,
+   "dy": 0.9506,
+   "largo": 30.0,
+   "calle": "General Mariano Melgarejo",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 12.0
+  },
+  {
+   "i": 10,
+   "dx": -0.248,
+   "dy": -0.9688,
+   "largo": 30.0,
+   "calle": "General Mariano Melgarejo",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 14.0
+  },
+  {
+   "i": 11,
+   "dx": 0.5116,
+   "dy": 0.8592,
+   "largo": 30.0,
+   "calle": "Juan Manuel Frutos Pane",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 6.0
+  },
+  {
+   "i": 11,
+   "dx": -0.5006,
+   "dy": -0.8657,
+   "largo": 30.0,
+   "calle": "Juan Manuel Frutos Pane",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 1.0
+  },
+  {
+   "i": 12,
+   "dx": -0.8444,
+   "dy": 0.5357,
+   "largo": 30.0,
+   "calle": "Río de Janeiro",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 3.0
+  },
+  {
+   "i": 14,
+   "dx": -0.8476,
+   "dy": 0.5306,
+   "largo": 30.0,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 0.0
+  },
+  {
+   "i": 16,
+   "dx": 0.5009,
+   "dy": 0.8655,
+   "largo": 30.0,
+   "calle": "Juan Manuel Frutos Pane",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 5.0
+  },
+  {
+   "i": 16,
+   "dx": 0.8427,
+   "dy": -0.5383,
+   "largo": 30.0,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 1.0
+  },
+  {
+   "i": 18,
+   "dx": -0.5342,
+   "dy": -0.8453,
+   "largo": 30.0,
+   "calle": "General José María Bruguez",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": -1.0
+  },
+  {
+   "i": 18,
+   "dx": -0.8478,
+   "dy": 0.5303,
+   "largo": 30.0,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 0.0
+  },
+  {
+   "i": 18,
+   "dx": 0.9788,
+   "dy": 0.205,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt",
+   "z_fin": 1.0
+  },
+  {
+   "i": 20,
+   "dx": 0.8479,
+   "dy": -0.5302,
+   "largo": 30.0,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 8.0
+  },
+  {
+   "i": 20,
+   "dx": -0.5329,
+   "dy": -0.8462,
+   "largo": 30.0,
+   "calle": "Mayor Sebastián Bullo",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 3.0
+  },
+  {
+   "i": 21,
+   "dx": -0.8399,
+   "dy": 0.5427,
+   "largo": 30.0,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 8.0
+  },
+  {
+   "i": 23,
+   "dx": 0.2479,
+   "dy": 0.9688,
+   "largo": 30.0,
+   "calle": "General Mariano Melgarejo",
+   "via": "residential",
+   "pavimento": "asphalt",
+   "z_fin": 12.0
+  },
+  {
+   "i": 30,
+   "dx": 0.9958,
+   "dy": 0.0914,
+   "largo": 30.0,
+   "calle": "(sin nombre)",
+   "via": "trunk_link",
+   "pavimento": "asphalt",
+   "z_fin": 18.0
+  },
+  {
+   "i": 33,
+   "dx": -0.2243,
+   "dy": -0.9745,
+   "largo": 4.1,
+   "calle": "Avenida General Máximo Santos",
+   "via": "primary",
+   "pavimento": "asphalt",
+   "z_fin": 18.0
+  },
+  {
+   "i": 33,
+   "dx": 0.9863,
+   "dy": -0.1647,
+   "largo": 7.4,
+   "calle": "Avenida Mariscal Francisco Solano López",
+   "via": "trunk",
+   "pavimento": "asphalt",
+   "z_fin": 18.0
+  }
+ ],
+ "fuente": "© OpenStreetMap contributors (ODbL); elevación: Open-Meteo / Copernicus DEM"
+}

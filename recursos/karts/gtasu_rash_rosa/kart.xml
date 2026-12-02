@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!-- KartSuncion: generado por scripts/vehiculos.py -->
+<kart name              = "Ña Rosa - Karumbé"
+      version           = "3"
+      model-file        = "cuerpo.spm"
+      icon-file         = "icono.png"
+      minimap-icon-file = "icono.png"
+      shadow-file       = "sombra.png"
+      type              = "medium"
+      groups            = "KartSuncion"
+      rgb               = "0.70 0.72 0.75" >
+  <sounds engine = "large"/>
+  <wheels damping-relaxation="35" damping-compression="15">
+    <front-left  position = "-0.600 0.290 0.780" model = "rueda.spm"/>
+    <front-right position = "0.600 0.290 0.780" model = "rueda.spm"/>
+    <rear-left   position = "-0.600 0.290 -0.780" model = "rueda.spm"/>
+    <rear-right  position = "0.600 0.290 -0.780" model = "rueda.spm"/>
+  </wheels>
+  <nitro-emitter>
+    <nitro-emitter-a position = "0.408 0.348 -1.300" />
+    <nitro-emitter-b position = "-0.408 0.348 -1.300" />
+  </nitro-emitter>
+  <exhaust file="kart_exhaust.xml"/>
+  <!-- faros: el motor los enciende solo en pistas de noche (luz real en el jugador) -->
+  <headlights>
+    <object type="mesh" model="haz.spm" position="0 0 0" rotation="0 0 0" scale="1 1 1"/>
+    <object type="point" position = "0.000 0.900 4.250" color="255 244 220" radius="12" energy="14"/>
+    <object type="point" position = "0.000 1.200 11.250" color="255 244 220" radius="16" energy="18"/>
+  </headlights>
+  <!-- física propia del vehículo -->
+  <mass value="*1.0" />
+  <camera distance="*3.0" forward-up-angle="8" backward-up-angle="10" />
+</kart>

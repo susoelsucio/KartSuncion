@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<materials>
+  <material name="gtasu_haz.png" shader="additive" clampu="Y" clampv="Y" disable-z-write="Y"/>
+  <material name="gtasu_faro_on.png" shader="unlit"/>
+</materials>
