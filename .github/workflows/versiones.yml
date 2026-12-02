@@ -58,6 +58,11 @@ jobs:
             -DUSE_DIRECTX=ON -DBC7_ISPC=ON -DCMAKE_ISPC_COMPILER=/opt/ispc/bin/ispc \
             -DCMAKE_EXE_LINKER_FLAGS="-static"
           make -j4
+          # bibliotecas de ejecución de llvm-mingw que piden OpenAL, libopenglrecorder y libastcenc
+          for f in libc++.dll libunwind.dll; do
+            [ -f "/llvm-mingw/x86_64-w64-mingw32/bin/$f" ] && cp "/llvm-mingw/x86_64-w64-mingw32/bin/$f" bin/
+          done
+          test -f bin/libc++.dll
       - uses: actions/upload-artifact@v4
         with:
           name: windows-bin
