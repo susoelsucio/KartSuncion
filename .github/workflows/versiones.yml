@@ -115,7 +115,7 @@ jobs:
           mv artefactos/recursos "$D/stk-assets"
           cp -r stk-code/data "$D/stk-code/data"
           mv artefactos/windows-bin "$D/stk-code/build-x86_64/bin"
-          rm -f "$D/stk-code/build-x86_64/bin/libwinpthread-1.dll"
+          rm -f "$D/stk-code/build-x86_64/bin/libwinpthread-1.dll" "$D"/stk-code/build-x86_64/bin/*.pdb   # .pdb: solo para depurar
           printf '@echo off\r\nrem KartSuncion - doble clic para jugar\r\npushd "%%~dp0stk-code\\build-x86_64\\bin"\r\nstart "" supertuxkart.exe\r\npopd\r\n' > "$D/KartSuncion.bat"
           cp LICENSE CREDITS.md CAMBIOS.md "$D/"
           sed -e "s/@VER@/$VER/" scripts/LEEME_windows.txt | sed 's/$/\r/' > "$D/LEEME.txt"
