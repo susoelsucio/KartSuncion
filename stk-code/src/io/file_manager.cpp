@@ -230,7 +230,7 @@ FileManager::FileManager()
 #ifdef MOBILE_STK
     m_stk_assets_download_dir = getenv("HOME");
 #ifdef IOS_STK
-    m_stk_assets_download_dir += "/Library/Application Support/SuperTuxKart/stk-assets/";
+    m_stk_assets_download_dir += "/Library/Application Support/KartSuncion/stk-assets/";
 #elif defined (ANDROID)
     m_stk_assets_download_dir += "/stk-assets/";
 #else
@@ -1127,7 +1127,7 @@ void FileManager::checkAndCreateAddonsDir()
     m_addons_dir  = m_user_config_dir+"addons/";
 #elif defined(__APPLE__)
     m_addons_dir  = getenv("HOME");
-    m_addons_dir += "/Library/Application Support/SuperTuxKart/Addons/";
+    m_addons_dir += "/Library/Application Support/KartSuncion/Addons/";
 #elif defined(__HAIKU__)
     m_addons_dir  = m_user_config_dir+"addons/";
 #else
@@ -1166,7 +1166,7 @@ void FileManager::checkAndCreateScreenshotDir()
     m_screenshot_dir  = m_user_config_dir+"screenshots/";
 #elif defined(__APPLE__)
     m_screenshot_dir  = getenv("HOME");
-    m_screenshot_dir += "/Library/Application Support/SuperTuxKart/Screenshots/";
+    m_screenshot_dir += "/Library/Application Support/KartSuncion/Screenshots/";
 #else
     m_screenshot_dir  = checkAndCreateLinuxDir("XDG_DATA_HOME", "kartsuncion",
                                           ".local/share", ".stkscreenshots");
@@ -1192,7 +1192,7 @@ void FileManager::checkAndCreateReplayDir()
     m_replay_dir = m_user_config_dir + "replay/";
 #elif defined(__APPLE__)
     m_replay_dir  = getenv("HOME");
-    m_replay_dir += "/Library/Application Support/SuperTuxKart/replay/";
+    m_replay_dir += "/Library/Application Support/KartSuncion/replay/";
 #else
     m_replay_dir = checkAndCreateLinuxDir("XDG_DATA_HOME", "kartsuncion",
                                           ".local/share", ".supertuxkart");
@@ -1218,7 +1218,7 @@ void FileManager::checkAndCreateCachedTexturesDir()
     m_cached_textures_dir = m_user_config_dir + "cached-textures/";
 #elif defined(__APPLE__)
     m_cached_textures_dir = getenv("HOME");
-    m_cached_textures_dir += "/Library/Application Support/SuperTuxKart/CachedTextures/";
+    m_cached_textures_dir += "/Library/Application Support/KartSuncion/CachedTextures/";
 #else
     m_cached_textures_dir = checkAndCreateLinuxDir("XDG_CACHE_HOME", "kartsuncion", ".cache/", ".");
     m_cached_textures_dir += "cached-textures/";
@@ -1243,7 +1243,7 @@ void FileManager::checkAndCreateGPDir()
     m_gp_dir = m_user_config_dir + "grandprix/";
 #elif defined(__APPLE__)
     m_gp_dir  = getenv("HOME");
-    m_gp_dir += "/Library/Application Support/SuperTuxKart/grandprix/";
+    m_gp_dir += "/Library/Application Support/KartSuncion/grandprix/";
 #else
     m_gp_dir = checkAndCreateLinuxDir("XDG_DATA_HOME", "kartsuncion",
                                           ".local/share", ".supertuxkart");

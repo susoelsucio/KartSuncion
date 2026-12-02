@@ -114,6 +114,11 @@ def main():
         ruta = os.path.join(DATA, "supertuxkart_%d.png" % t)
         if os.path.exists(ruta):
             hacer(t).save(ruta)
+    # íconos del ejecutable de Windows (.ico) y de la aplicación de Mac (.icns)
+    if os.path.exists(oficial):
+        hacer(256).save(os.path.join(DATA, "..", "tools", "windows_installer", "icon.ico"),
+                        sizes=[(16, 16), (24, 24), (32, 32), (48, 48), (64, 64), (128, 128), (256, 256)])
+        hacer(1024).save(os.path.join(DATA, "supertuxkart.icns"))
     ruta = os.path.join(DATA, "supertuxkart_256.jpg")
     if os.path.exists(ruta):
         fondo = Image.new("RGBA", (256, 256), (255, 255, 255, 255))

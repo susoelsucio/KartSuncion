@@ -1,0 +1,29 @@
+KartSuncion @VER@ — ¡sobreviví al tráfico de Asunción!
+==========================================================
+
+Juego de carreras libre y gratuito, basado en SuperTuxKart.
+
+CÓMO JUGAR
+  1. Descomprimí el .zip y arrastrá "KartSuncion" a la carpeta Aplicaciones (opcional).
+  2. La primera vez: hacé clic derecho (o Control + clic) sobre KartSuncion y elegí "Abrir",
+     y en el aviso tocá "Abrir" otra vez. macOS lo pide porque el juego no está certificado
+     por Apple (certificarlo cuesta dinero y KartSuncion es gratis).
+     Si no aparece la opción: Ajustes del Sistema → Privacidad y seguridad → "Abrir igualmente".
+  3. Las veces siguientes se abre con doble clic, como cualquier aplicación.
+
+Funciona en Mac con Intel y con Apple Silicon (M1, M2, M3...). No necesita internet.
+
+TECLAS
+  Flechas: manejar  ·  Espacio: usar el ítem  ·  N: turbo  ·  V: derrapar
+  B: mirar atrás  ·  Borrar: volver a la calle  ·  Esc: pausa
+
+DÓNDE GUARDA TUS COSAS
+  Configuración y récords: ~/Library/Application Support/KartSuncion
+
+LICENCIAS
+  Código: GNU GPL v3 (archivo LICENSE). Recursos propios: CC BY-SA 4.0.
+  Créditos completos en CREDITS.md. Código fuente:
+  https://github.com/susoelsucio/KartSuncion
+
+KartSuncion es un fan-game gratuito, satírico y sin fines de lucro. Todos los personajes,
+negocios y marcas que aparecen son inventados. No es un producto oficial de SuperTuxKart.

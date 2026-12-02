@@ -9,11 +9,11 @@
 	<key>CFBundleIconFile</key>
 	<string>supertuxkart.icns</string>
 	<key>CFBundleIdentifier</key>
-	<string>net.sourceforge.supertuxkart</string>
+	<string>io.github.susoelsucio.kartsuncion</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>SuperTuxKart</string>
+	<string>KartSuncion</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>

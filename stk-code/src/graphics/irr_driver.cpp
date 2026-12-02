@@ -865,7 +865,8 @@ begin:
     if (!GUIEngine::isNoGraphics())
     {
         m_device->setWindowClass("KartSuncion");
-        m_device->setWindowCaption(L"KartSuncion");
+        m_device->setWindowCaption(StringUtils::utf8ToWide(
+            std::string("KartSuncion ") + KARTSUNCION_VERSION).c_str());
         m_device->getVideoDriver()
             ->setTextureCreationFlag(video::ETCF_CREATE_MIP_MAPS, true);
         m_device->getVideoDriver()

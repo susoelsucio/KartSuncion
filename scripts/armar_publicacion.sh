@@ -39,7 +39,10 @@ cp stk-assets/textures/gtasu_* "$DEST/recursos/textures/"
 git ls-files scripts osm_data | while read -r f; do mkdir -p "$DEST/$(dirname "$f")"; cp "$f" "$DEST/$f"; done
 mkdir -p "$DEST/docs" "$DEST/logo"
 cp docs/AVISO_LEGAL.md "$DEST/docs/"
-cp README.md LICENSE CREDITS.md "$DEST/"
+cp README.md LICENSE CREDITS.md CAMBIOS.md VERSION "$DEST/"
+# automatización de GitHub Actions (versiones de Windows y macOS)
+mkdir -p "$DEST/.github/workflows"
+cp .github/workflows/versiones.yml "$DEST/.github/workflows/"
 if [ -f logo/logo-kartsuncion.png ]; then
     cp logo/logo-kartsuncion.png "$DEST/logo/kartsuncion.png"
     # dibujo original de Gemini (fuente de scripts/logo_corregir.py), sin metadatos

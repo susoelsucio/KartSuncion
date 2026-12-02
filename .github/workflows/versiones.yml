@@ -1,0 +1,182 @@
+# KartSuncion - arma las versiones para descargar de Windows y macOS en GitHub Actions.
+#
+# Se ejecuta al publicar una etiqueta de versión (v1.0.0, v1.1.0...) o a mano desde la pestaña
+# "Actions". Con etiqueta, adjunta los .zip a la página de la versión (Releases); a mano, quedan
+# como "artifacts" de la ejecución para probarlos.
+#
+# Las herramientas y bibliotecas precompiladas son las oficiales del proyecto SuperTuxKart
+# (github.com/supertuxkart/dependencies) y llvm-mingw (github.com/mstorsjo/llvm-mingw).
+name: versiones
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  recursos:
+    name: Recursos (SuperTuxKart + KartSuncion, recortados)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bajar y preparar
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q subversion
+          scripts/00_preparar_recursos.sh
+          python3 scripts/recortar_recursos.py stk-assets stk-code/data stk-code/src
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recursos
+          path: stk-assets
+          retention-days: 3
+
+  windows:
+    name: Compilar para Windows (64 bits)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bibliotecas y compilador
+        run: |
+          cd stk-code
+          wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/dependencies-win-x86_64.zip
+          unzip -q dependencies-win-x86_64.zip
+          cd /opt
+          wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/ispc-cross-1.26.0.tar.xz
+          tar xf ispc-cross-1.26.0.tar.xz
+          cd /
+          sudo wget -q https://github.com/mstorsjo/llvm-mingw/releases/download/20260616/llvm-mingw-20260616-msvcrt-ubuntu-22.04-x86_64.tar.xz
+          sudo tar xf llvm-mingw-20260616-msvcrt-ubuntu-22.04-x86_64.tar.xz
+          sudo mv llvm-mingw-20260616-msvcrt-ubuntu-22.04-x86_64 llvm-mingw
+      - name: Compilar
+        run: |
+          cd stk-code && mkdir -p build && cd build
+          cmake .. -DCMAKE_BUILD_TYPE=Release -DLLVM_ARCH=x86_64 -DLLVM_PREFIX=/llvm-mingw \
+            -DCMAKE_TOOLCHAIN_FILE=../cmake/Toolchain-llvm-mingw.cmake -DCHECK_ASSETS=OFF \
+            -DUSE_DIRECTX=ON -DBC7_ISPC=ON -DCMAKE_ISPC_COMPILER=/opt/ispc/bin/ispc \
+            -DCMAKE_EXE_LINKER_FLAGS="-static"
+          make -j4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-bin
+          path: stk-code/build/bin
+          retention-days: 3
+
+  macos:
+    name: Compilar para macOS (${{ matrix.arch }})
+    strategy:
+      matrix:
+        arch: [arm64, x86_64]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Herramientas y bibliotecas
+        run: |
+          cd /opt
+          wget -q https://github.com/supertuxkart/dependencies/releases/download/cctools/cctools-14.1.tar.xz
+          tar xf cctools-14.1.tar.xz
+          wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/ispc-cross-1.26.0.tar.xz
+          tar xf ispc-cross-1.26.0.tar.xz
+          cd "$GITHUB_WORKSPACE/stk-code"
+          wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/dependencies-macosx.tar.xz
+          tar xf dependencies-macosx.tar.xz
+      - name: Compilar
+        run: |
+          cd stk-code && mkdir -p build && cd build
+          cmake .. -DCMAKE_BUILD_TYPE=Release -DCCTOOLS_PREFIX=/opt/cctools -DCCTOOLS_ARCH=${{ matrix.arch }} \
+            -DCCTOOLS_PLATFORM=MacOSX -DRT=/opt/cctools/darwin/libclang_rt.osx.a \
+            -DCMAKE_TOOLCHAIN_FILE=../cmake/Toolchain-cctools.cmake -DCHECK_ASSETS=OFF \
+            -DBC7_ISPC=ON -DCMAKE_ISPC_COMPILER=/opt/ispc/bin/ispc
+          make -j4
+          mv bin "$GITHUB_WORKSPACE/macosx-${{ matrix.arch }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macosx-${{ matrix.arch }}
+          path: macosx-${{ matrix.arch }}
+          retention-days: 3
+
+  paquete-windows:
+    name: Paquete de Windows
+    needs: [recursos, windows]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artefactos
+      - name: Armar el .zip
+        run: |
+          VER="$(head -1 VERSION)"
+          D="KartSuncion-$VER-windows"
+          mkdir -p "$D/stk-code/build-x86_64"
+          mv artefactos/recursos "$D/stk-assets"
+          cp -r stk-code/data "$D/stk-code/data"
+          mv artefactos/windows-bin "$D/stk-code/build-x86_64/bin"
+          rm -f "$D/stk-code/build-x86_64/bin/libwinpthread-1.dll"
+          printf '@echo off\r\nrem KartSuncion - doble clic para jugar\r\npushd "%%~dp0stk-code\\build-x86_64\\bin"\r\nstart "" supertuxkart.exe\r\npopd\r\n' > "$D/KartSuncion.bat"
+          cp LICENSE CREDITS.md CAMBIOS.md "$D/"
+          sed -e "s/@VER@/$VER/" scripts/LEEME_windows.txt | sed 's/$/\r/' > "$D/LEEME.txt"
+          zip -q -r -9 "$D.zip" "$D"
+          sha256sum "$D.zip" > "$D.zip.sha256"
+          echo "PAQUETE=$D.zip" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KartSuncion-windows
+          path: KartSuncion-*-windows.zip*
+      - name: Adjuntar a la versión
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1 || \
+            gh release create "$GITHUB_REF_NAME" --title "KartSuncion ${GITHUB_REF_NAME#v}" --notes-file CAMBIOS.md || true
+          gh release upload "$GITHUB_REF_NAME" KartSuncion-*-windows.zip* --clobber
+
+  paquete-macos:
+    name: Paquete de macOS
+    needs: [recursos, macos]
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artefactos
+      - name: Armar la aplicación
+        run: |
+          VER="$(head -1 VERSION)"
+          A=artefactos
+          wget -q https://github.com/supertuxkart/dependencies/releases/download/preview/dependencies-macosx.tar.xz
+          tar xf dependencies-macosx.tar.xz
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install dylibbundler
+          BIN="$A/macosx-arm64/supertuxkart.app/Contents/MacOS/supertuxkart"
+          lipo -create "$A/macosx-x86_64/supertuxkart.app/Contents/MacOS/supertuxkart" "$BIN" -output "$BIN"
+          chmod 755 "$BIN"
+          install_name_tool -delete_rpath @loader_path/Frameworks ./dependencies-macosx/lib/libSDL2.dylib || true
+          install_name_tool -delete_rpath @executable_path/Frameworks ./dependencies-macosx/lib/libSDL2.dylib || true
+          dylibbundler -od -b -x "$BIN" -d "$A/macosx-arm64/supertuxkart.app/Contents/libs/" \
+            -p @executable_path/../libs/ -s ./dependencies-macosx/lib -ns
+          cp ./dependencies-macosx/lib/libMoltenVK.dylib "$A/macosx-arm64/supertuxkart.app/Contents/libs/"
+          cp -R "$A/recursos/." "$A/macosx-arm64/supertuxkart.app/Contents/Resources/data/"
+          mv "$A/macosx-arm64/supertuxkart.app" KartSuncion.app
+          codesign --force -s - KartSuncion.app/Contents/libs/*.dylib
+          codesign --force --deep -s - KartSuncion.app
+          D="KartSuncion-$VER-macos"
+          mkdir "$D"
+          mv KartSuncion.app "$D/"
+          cp LICENSE CREDITS.md CAMBIOS.md scripts/LEEME_macos.txt "$D/"
+          sed -i '' "s/@VER@/$VER/" "$D/LEEME_macos.txt" && mv "$D/LEEME_macos.txt" "$D/LEEME.txt"
+          ditto -c -k --sequesterRsrc --keepParent "$D" "$D.zip"
+          shasum -a 256 "$D.zip" > "$D.zip.sha256"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KartSuncion-macos
+          path: KartSuncion-*-macos.zip*
+      - name: Adjuntar a la versión
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1 || \
+            gh release create "$GITHUB_REF_NAME" --title "KartSuncion ${GITHUB_REF_NAME#v}" --notes-file CAMBIOS.md || true
+          gh release upload "$GITHUB_REF_NAME" KartSuncion-*-macos.zip* --clobber

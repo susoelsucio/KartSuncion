@@ -11,8 +11,11 @@ salida = os.path.abspath(sys.argv[1])
 espera = float(sys.argv[2]) if len(sys.argv) > 2 else 12
 extra = sys.argv[3:]
 raiz = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "stk-code", "cmake_build")
-juego = subprocess.Popen(["./bin/supertuxkart"] + extra, cwd=raiz,
-                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+# KS_EXE: probar otro ejecutable (por ejemplo el lanzador de una versión para descargar)
+exe = os.environ.get("KS_EXE")
+log = open(os.environ["KS_LOG"], "w") if os.environ.get("KS_LOG") else subprocess.DEVNULL
+juego = subprocess.Popen([exe] + extra if exe else ["./bin/supertuxkart"] + extra,
+                         cwd=os.path.dirname(exe) if exe else raiz, stdout=log, stderr=log)
 ventana, t0 = None, time.time()
 try:
     while time.time() - t0 < espera + 30:
