@@ -23,3 +23,4 @@ Primera versión pública.
 - **Pista nocturna** con faroles, carteles encendidos y faros en los vehículos.
 - Modos: carrera, contrarreloj, seguí al líder y Gran Premio de Asunción.
 - Textos en castellano paraguayo; ayuda de teclas en la pantalla de inicio.
+- Mirar atrás (tecla B) como un espejo retrovisor, para ver quién te persigue.

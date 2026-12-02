@@ -4,8 +4,23 @@ KartSuncion - Abre el juego, captura SOLO su ventana y lo cierra.
 Uso: python3 captura_juego.py SALIDA.png [segundos_de_espera] [argumentos del juego...]
 Ej.: python3 captura_juego.py menu.png 12
      python3 captura_juego.py carrera.png 40 -N --track=asu_villamorra --laps=1
+     KS_TECLA=b python3 captura_juego.py atras.png 40 -N ...   (con la tecla B apretada)
 """
-import os, subprocess, sys, time
+import ctypes, os, subprocess, sys, time
+
+
+def tecla_x11(nombre, apretar):
+    """Aprieta o suelta una tecla como si fuera el teclado (extensión XTest de X11)."""
+    x11 = ctypes.cdll.LoadLibrary("libX11.so.6")
+    xt = ctypes.cdll.LoadLibrary("libXtst.so.6")
+    x11.XOpenDisplay.restype = ctypes.c_void_p
+    d = x11.XOpenDisplay(None)
+    x11.XStringToKeysym.restype = ctypes.c_ulong
+    x11.XKeysymToKeycode.argtypes = [ctypes.c_void_p, ctypes.c_ulong]
+    kc = x11.XKeysymToKeycode(ctypes.c_void_p(d), x11.XStringToKeysym(nombre.encode()))
+    xt.XTestFakeKeyEvent(ctypes.c_void_p(d), kc, 1 if apretar else 0, 0)
+    x11.XFlush(ctypes.c_void_p(d))
+    x11.XCloseDisplay(ctypes.c_void_p(d))
 
 salida = os.path.abspath(sys.argv[1])
 espera = float(sys.argv[2]) if len(sys.argv) > 2 else 12
@@ -27,7 +42,12 @@ try:
         if ventana and time.time() - t0 >= espera:
             subprocess.run(["wmctrl", "-i", "-a", ventana])  # al frente: import copia lo que se ve
             time.sleep(1.5)
+            tecla = os.environ.get("KS_TECLA")  # KS_TECLA=b: captura con esa tecla apretada
+            if tecla:
+                tecla_x11(tecla, True); time.sleep(1.0)
             subprocess.run(["import", "-window", ventana, salida], check=True)
+            if tecla:
+                tecla_x11(tecla, False)
             print("CAPTURA", salida)
             break
         time.sleep(0.5)

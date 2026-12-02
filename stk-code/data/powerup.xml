@@ -13,7 +13,7 @@
         force-updown="25"     max-distance="90"         />
   <item name="anchor"         icon="anchor-icon.png"
         model="anchor.spm"                              />
-  <item name="switch"         icon="swap-icon.png"      />
+  <item name="switch"         icon="gtasu_cambio-icon.png" />
   <item name="swatter"        icon="swatter-icon.png"   />
   <!--  interval: How long a single bounce takes.
         min-speed-offset: The speed of the ball is calculated

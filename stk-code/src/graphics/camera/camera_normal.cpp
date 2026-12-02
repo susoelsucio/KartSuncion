@@ -477,6 +477,22 @@ void CameraNormal::positionCamera(float dt, float above_kart, float cam_angle,
             }
             break;
         }
+    case CM_REVERSE:
+        {
+            // KartSuncion: looking back works like a rear-view mirror, from
+            // just above the rear of the roof towards the road behind. The
+            // stock camera sat low in front of the kart, so our cars (and
+            // more so the bus) hid whoever was chasing you.
+            const float largo = m_kart->getKartLength();
+            const float alto  = m_kart->getKartHeight();
+            const btTransform& t = m_kart->getSmoothedTrans();
+            wanted_position = t(Vec3(0, alto + 0.9f, -(largo * 0.5f + 0.3f)));
+            wanted_target   = t(Vec3(0, alto * 0.4f, -(largo * 0.5f + 15.0f)));
+            m_camera->setPosition(wanted_position.toIrrVector());
+            m_camera->setTarget(wanted_target.toIrrVector());
+            m_camera->setUpVector(Vec3(t.getBasis().getColumn(1)).toIrrVector());
+            return;
+        }
     default: break;
     }
 

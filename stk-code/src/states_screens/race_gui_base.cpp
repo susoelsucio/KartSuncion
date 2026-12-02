@@ -169,16 +169,22 @@ void RaceGUIBase::reset()
     // we add all karts, since it's easier to get a world kart id from
     // the kart then the local player id (and it avoids problems in
     // profile mode where there might be a camera, but no player).
+    // KartSuncion: the referee must also clear the karts around the player on
+    // the grid (a bus next to or ahead of a small car hid the traffic light),
+    // so it flies above the tallest vehicle in the race
+    float tallest = 0.0f;
+    for (unsigned int i = 0; i < RaceManager::get()->getNumberOfKarts(); i++)
+        tallest = std::max(tallest, World::getWorld()->getKart(i)->getKartHeight());
     for(unsigned int i=0; i<RaceManager::get()->getNumberOfKarts(); i++)
     {
         const AbstractKart *kart = World::getWorld()->getKart(i);
         // KartSuncion: the fixed offset was meant for small karts and left the
         // referee inside the bus: place it ahead of the bumper, beside and
-        // above the vehicle, according to its size
+        // above the vehicles, according to their size
         const Vec3& off = Referee::getStartOffset();
         Vec3 offset(off.getX() < 0 ? -(kart->getKartWidth() * 0.5f + 1.2f)
                                    :  (kart->getKartWidth() * 0.5f + 1.2f),
-                    std::max(off.getY(), kart->getKartHeight() + 0.8f),
+                    std::max(off.getY(), tallest + 2.0f),
                     std::max(off.getZ(), kart->getKartLength() * 0.5f + 1.5f));
         m_referee_pos[i] = kart->getTrans()(offset);
         Vec3 hpr;
