@@ -101,13 +101,24 @@ def main():
     lg = logo(1024).resize((512, 512), Image.LANCZOS)
     if not os.path.exists(os.path.join(os.path.dirname(__file__), "..", "logo", "logo-kartsuncion.png")):
         lg.save(os.path.join(DATA, "gui", "icons", "logo.png"))  # si no está el logo del director
+    oficial = os.path.join(os.path.dirname(__file__), "..", "logo", "logo-kartsuncion.png")
+    if os.path.exists(oficial):  # el ícono de la aplicación es el logo, centrado en un cuadrado
+        lo = Image.open(oficial).convert("RGBA")
+        lado = max(lo.size)
+        cuad = Image.new("RGBA", (lado, lado), (0, 0, 0, 0))
+        cuad.paste(lo, ((lado - lo.width) // 2, (lado - lo.height) // 2), lo)
+        hacer = lambda t: cuad.resize((t, t), Image.LANCZOS)
+    else:
+        hacer = icono
     for t in (16, 32, 48, 64, 128, 256, 512, 1024):
         ruta = os.path.join(DATA, "supertuxkart_%d.png" % t)
         if os.path.exists(ruta):
-            icono(t).save(ruta)
+            hacer(t).save(ruta)
     ruta = os.path.join(DATA, "supertuxkart_256.jpg")
     if os.path.exists(ruta):
-        icono(256).convert("RGB").save(ruta)
+        fondo = Image.new("RGBA", (256, 256), (255, 255, 255, 255))
+        fondo.alpha_composite(hacer(256))
+        fondo.convert("RGB").save(ruta)
     print("MARCA OK")
 
 

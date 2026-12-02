@@ -32,7 +32,8 @@ imágenes ni modelos de terceros) y se publican bajo
 - Traducción al castellano paraguayo (`stk-code/data/po/es.po`), derivada de la traducción
   al español de SuperTuxKart (GPL).
 
-**Logo:** generado por el autor con la herramienta de inteligencia artificial **Google Gemini**.
+**Logo:** dibujo generado por el autor con la herramienta de inteligencia artificial
+**Google Gemini**; el cartel con el nombre se rehízo con `scripts/logo_corregir.py`.
 Se publica bajo CC BY-SA 4.0 en la medida en que existan derechos sobre él.
 
 ## 3. Recursos de SuperTuxKart que usa el juego

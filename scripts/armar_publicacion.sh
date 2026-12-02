@@ -42,6 +42,10 @@ cp docs/AVISO_LEGAL.md "$DEST/docs/"
 cp README.md LICENSE CREDITS.md "$DEST/"
 if [ -f logo/logo-kartsuncion.png ]; then
     cp logo/logo-kartsuncion.png "$DEST/logo/kartsuncion.png"
+    # dibujo original de Gemini (fuente de scripts/logo_corregir.py), sin metadatos
+    [ -f logo/kartsuncion-gemini-original.jpg ] && python3 -c "
+import sys; from PIL import Image
+Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2])" logo/kartsuncion-gemini-original.jpg "$DEST/logo/kartsuncion-gemini-original.png"
 else
     cp stk-code/data/gui/icons/logo.png "$DEST/logo/kartsuncion.png"   # logo provisorio
 fi

@@ -23,7 +23,7 @@ px = img.load()
 
 def es_fondo(c):
     r, g, b = c
-    return min(r, g, b) > 185 and max(r, g, b) - min(r, g, b) < 28
+    return min(r, g, b) > 150 and max(r, g, b) - min(r, g, b) < 26
 
 
 fondo = bytearray(W * H)
