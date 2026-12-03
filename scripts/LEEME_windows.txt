@@ -27,6 +27,7 @@ LICENCIAS
   Código: GNU GPL v3 (archivo LICENSE). Recursos propios: CC BY-SA 4.0.
   Créditos completos en CREDITS.md. Código fuente:
   https://github.com/susoelsucio/KartSuncion
+  Bibliotecas de terceros incluidas y su código fuente: docs/BIBLIOTECAS.md del repositorio.
 
 KartSuncion es un fan-game gratuito, satírico y sin fines de lucro. Todos los personajes,
 negocios y marcas que aparecen son inventados. No es un producto oficial de SuperTuxKart.

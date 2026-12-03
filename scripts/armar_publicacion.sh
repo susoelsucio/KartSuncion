@@ -38,7 +38,7 @@ cp stk-assets/textures/gtasu_* "$DEST/recursos/textures/"
 # scripts, mapas, documentación y logo (solo lo que está en git)
 git ls-files scripts osm_data | while read -r f; do mkdir -p "$DEST/$(dirname "$f")"; cp "$f" "$DEST/$f"; done
 mkdir -p "$DEST/docs" "$DEST/logo"
-cp docs/AVISO_LEGAL.md "$DEST/docs/"
+cp docs/AVISO_LEGAL.md docs/BIBLIOTECAS.md "$DEST/docs/"
 cp README.md LICENSE CREDITS.md CAMBIOS.md VERSION "$DEST/"
 # automatización de GitHub Actions (versiones de Windows y macOS)
 mkdir -p "$DEST/.github/workflows"
