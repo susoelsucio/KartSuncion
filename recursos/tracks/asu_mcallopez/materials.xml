@@ -12,4 +12,29 @@
   <material name="gtasu_bache.png" max-speed="0.5" slowdown-time="0.1" golpe-sonido="crash3">
     <particles base="smoke_brown.xml" condition="drive skid"/>
   </material>
+  <material name="gtasu_fachada_pb_0.png" normal-map="gtasu_fachada_pb_0_Normal.png"/>
+  <material name="gtasu_fachada_piso_0.png" normal-map="gtasu_fachada_piso_0_Normal.png"/>
+  <material name="gtasu_pared_0.png" normal-map="gtasu_pared_0_Normal.png"/>
+  <material name="gtasu_fachada_pb_1.png" normal-map="gtasu_fachada_pb_1_Normal.png"/>
+  <material name="gtasu_fachada_piso_1.png" normal-map="gtasu_fachada_piso_1_Normal.png"/>
+  <material name="gtasu_pared_1.png" normal-map="gtasu_pared_1_Normal.png"/>
+  <material name="gtasu_fachada_pb_2.png" normal-map="gtasu_fachada_pb_2_Normal.png"/>
+  <material name="gtasu_fachada_piso_2.png" normal-map="gtasu_fachada_piso_2_Normal.png"/>
+  <material name="gtasu_pared_2.png" normal-map="gtasu_pared_2_Normal.png"/>
+  <material name="gtasu_fachada_pb_3.png" normal-map="gtasu_fachada_pb_3_Normal.png"/>
+  <material name="gtasu_fachada_piso_3.png" normal-map="gtasu_fachada_piso_3_Normal.png"/>
+  <material name="gtasu_pared_3.png" normal-map="gtasu_pared_3_Normal.png"/>
+  <material name="gtasu_fachada_pb_4.png" normal-map="gtasu_fachada_pb_4_Normal.png"/>
+  <material name="gtasu_fachada_piso_4.png" normal-map="gtasu_fachada_piso_4_Normal.png"/>
+  <material name="gtasu_pared_4.png" normal-map="gtasu_pared_4_Normal.png"/>
+  <material name="gtasu_fachada_pb_5.png" normal-map="gtasu_fachada_pb_5_Normal.png"/>
+  <material name="gtasu_fachada_piso_5.png" normal-map="gtasu_fachada_piso_5_Normal.png"/>
+  <material name="gtasu_pared_5.png" normal-map="gtasu_pared_5_Normal.png"/>
+  <material name="gtasu_fachada_pb_6.png" normal-map="gtasu_fachada_pb_6_Normal.png"/>
+  <material name="gtasu_fachada_piso_6.png" normal-map="gtasu_fachada_piso_6_Normal.png"/>
+  <material name="gtasu_pared_6.png" normal-map="gtasu_pared_6_Normal.png"/>
+  <material name="gtasu_fachada_pb_7.png" normal-map="gtasu_fachada_pb_7_Normal.png"/>
+  <material name="gtasu_fachada_piso_7.png" normal-map="gtasu_fachada_piso_7_Normal.png"/>
+  <material name="gtasu_pared_7.png" normal-map="gtasu_pared_7_Normal.png"/>
+  <material name="gtasu_techo.png" normal-map="gtasu_techo_Normal.png"/>
 </materials>

@@ -49,6 +49,25 @@ def crear_paleta():
         d.rectangle([x, y, x + 31, y + 31], fill=PALETA[n])
     ruta = os.path.join(TEXDIR, "gtasu_kart_paleta.png")
     img.save(ruta)
+    # v1.1: mapa de brillo (R = brillo, G = metal, B = luz propia): pintura brillante,
+    # vidrios espejados, goma y telas mates, faros y luces que brillan solos
+    br = Image.new("RGB", (256, 256), (60, 0, 0))
+    db = ImageDraw.Draw(br)
+    for k, n in enumerate(NOMBRES):
+        x, y = (k % CEL) * 32, (k // CEL) * 32
+        if n in ("vidrio",):
+            v = (235, 40, 0)
+        elif n in ("faro", "luz_roja"):
+            v = (200, 0, 150)
+        elif n in ("llanta", "plata"):
+            v = (210, 200, 0)
+        elif n.startswith(("piel", "pelo", "remera", "capi", "ojo", "gorra", "jean", "asiento", "banana", "cabo", "madera")) \
+                or n in ("negro", "gris"):
+            v = (45, 0, 0)
+        else:  # pinturas de carrocería
+            v = (190, 60, 0)
+        db.rectangle([x, y, x + 31, y + 31], fill=v)
+    br.save(os.path.join(TEXDIR, "gtasu_kart_paleta_brillo.png"))
     return ruta
 
 
@@ -122,8 +141,13 @@ class M:
         anillos = []
         for y, w, zb, zt, c in estaciones:
             c = min(c, w * 0.9, (zt - zb) * 0.45)
-            pts = [(-w, zb + c), (-w + c, zb), (w - c, zb), (w, zb + c), (w, zt - c), (w - c * 0.3, zt - c * 0.3),
-                   (w - c, zt), (-w + c, zt), (-w + c * 0.3, zt - c * 0.3), (-w, zt - c)]
+            ct = min(c * 1.8, w * 0.9, (zt - zb) * 0.45)   # v1.1: esquinas de arriba más redondas
+            pts = []
+            for (cx, cz, r, a0) in ((-w + c, zb + c, c, 180), (w - c, zb + c, c, 270),
+                                    (w - ct, zt - ct, ct, 0), (-w + ct, zt - ct, ct, 90)):
+                for s in range(5):  # cuarto de círculo en 4 tramos
+                    a = math.radians(a0 + 90 * s / 4)
+                    pts.append((cx + r * math.cos(a), cz + r * math.sin(a)))
             anillos.append([self.bm.verts.new((x0 + x, y, z)) for x, z in pts])
         n = len(anillos[0])
         caras = []
@@ -403,6 +427,7 @@ def texturas_haz(carpeta):
         f.write('<?xml version="1.0" encoding="utf-8"?>\n<materials>\n'
                 '  <material name="gtasu_haz.png" shader="additive" clampu="Y" clampv="Y" disable-z-write="Y"/>\n'
                 '  <material name="gtasu_faro_on.png" shader="unlit"/>\n'
+                '  <material name="gtasu_kart_paleta.png" gloss-map="gtasu_kart_paleta_brillo.png"/>\n'
                 '</materials>\n')
 
 
@@ -424,6 +449,33 @@ def haz(v, carpeta, mats_haz):
         m.caja((sx * W * 0.33, yf + 0.02, zf), (0.2, 0.03, 0.11), "faro", tex="gtasu_faro_on.png",
                uvs={k: ((0.5, 0.5),) * 4 for k in ("abajo", "arriba", "atras", "frente", "izq", "der")})
     return m
+
+
+def pulir(ob, bisel=0.035, oclusion=True):
+    """v1.1: bordes redondeados (bisel) y sombreado por altura en colores de vértice
+    (abajo más oscuro, techo más claro, caras que miran al piso en sombra): el motor
+    multiplica la textura por ese color y el vehículo deja de verse como una caja."""
+    for o in bpy.context.scene.objects:
+        o.select_set(False)
+    ob.select_set(True); bpy.context.view_layer.objects.active = ob
+    md = ob.modifiers.new("bisel", "BEVEL")
+    md.width = bisel; md.segments = 3; md.limit_method = "ANGLE"; md.angle_limit = math.radians(30)
+    md.miter_outer = "MITER_ARC"
+    bpy.ops.object.modifier_apply(modifier=md.name)
+    me = ob.data
+    if not oclusion:
+        return
+    zs = [v.co.z for v in me.vertices]
+    z0, z1 = min(zs), max(zs)
+    alto = max(0.01, z1 - z0)
+    capa = me.vertex_colors.new(name="sombreado")
+    for poly in me.polygons:
+        for li in poly.loop_indices:
+            v = me.vertices[me.loops[li].vertex_index]
+            f = 0.58 + 0.42 * min(1.0, (v.co.z - z0) / (alto * 0.75))
+            if v.normal.z < -0.4:
+                f *= 0.65
+            capa.data[li].color = (f, f, f, 1.0)
 
 
 def exportar(ob, ruta):
@@ -489,8 +541,10 @@ def main():
             carpeta = os.path.join(KARTS, ident)
             os.makedirs(carpeta, exist_ok=True)
             cuerpo = carroceria(vk, v, c).objeto(ident, mats)
+            pulir(cuerpo)
             exportar(cuerpo, os.path.join(carpeta, "cuerpo.spm"))
             rd = rueda(v).objeto(ident + "_rueda", mats)
+            pulir(rd, bisel=0.025, oclusion=False)
             exportar(rd, os.path.join(carpeta, "rueda.spm"))
             texturas_haz(carpeta)
             mats_haz = {t: material(os.path.splitext(t)[0] + "_" + ident, os.path.join(carpeta, t))

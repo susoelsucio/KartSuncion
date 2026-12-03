@@ -82,6 +82,21 @@ Cielos (`generic_lightblue_skybox_*`, `generic_dark_skybox_*`), empedrado
 Cantarell, Noto, SigmarOne y WenQuanYi Micro Hei: SIL Open Font License, GPL o Apache, según
 `stk-code/data/ttf/LICENSE` y `stk-code/data/ttf/SIL Open Font License.txt`.
 
+### Texturas fotográficas (desde la versión 1.1.0)
+
+Grano de revoque, ladrillo, hormigón y chapa de **[Poly Haven](https://polyhaven.com)**, bajo
+**CC0** (dominio público, no exige atribución; se acredita igual). Archivos originales en
+`recursos_externos/polyhaven/`:
+
+| Textura | Autor | Uso |
+|---|---|---|
+| White Stucco | Poly Haven | Revoque de fachadas y paredes |
+| Worn Plaster Wall | Poly Haven | Manchas de humedad |
+| Brick Wall 02 | Poly Haven | Ladrillo visto |
+| Concrete Wall 008 | Poly Haven | Azoteas |
+| Corrugated Iron | Poly Haven | (reservada) |
+| Painted Metal Shutter | Poly Haven | (reservada) |
+
 ## 4. Datos de mapas y terreno
 
 - Calles y trazados: **© colaboradores de OpenStreetMap**, bajo la

@@ -8,6 +8,17 @@ Las versiones se numeran **MAYOR.MENOR.ARREGLO**:
 
 El número vive en el archivo `VERSION` y se ve en el título de la ventana del juego.
 
+## 1.1.0 — 3 de diciembre de 2026
+
+Mejora gráfica.
+
+- **Fachadas y paredes:** revoque con grano real, manchas de humedad, vidrios que reflejan el
+  cielo, sombras bajo balcones, alféizares y toldos, y relieve (las ventanas y molduras toman
+  la luz). Ladrillo visto en algunas torres y azoteas de hormigón.
+- **Vehículos:** bordes redondeados, carrocería más curva, sombreado (más oscuro abajo),
+  pintura con brillo, vidrios espejados y luces que brillan solas.
+- Texturas fotográficas libres (CC0) de Poly Haven; ver `CREDITS.md`.
+
 ## 1.0.0 — 2 de diciembre de 2026
 
 Primera versión pública.

@@ -2,4 +2,5 @@
 <materials>
   <material name="gtasu_haz.png" shader="additive" clampu="Y" clampv="Y" disable-z-write="Y"/>
   <material name="gtasu_faro_on.png" shader="unlit"/>
+  <material name="gtasu_kart_paleta.png" gloss-map="gtasu_kart_paleta_brillo.png"/>
 </materials>

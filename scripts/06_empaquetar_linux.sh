@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # KartSuncion - arma la versión para descargar de Linux (64 bits):
-#   descargables/<versión>/KartSuncion-<versión>-linux-x86_64.tar.gz
+#   00 descargables/<versión>/KartSuncion-<versión>-linux-x86_64.tar.gz
 #
 # 1) compila el motor en modo Release (optimizado, sin información de depuración)
 # 2) junta en una carpeta: ejecutable, bibliotecas que pueden faltar, datos y recursos
@@ -12,11 +12,15 @@ cd "$(dirname "$0")/.."
 VER="$(head -1 VERSION)"
 NOMBRE="KartSuncion-$VER-linux-x86_64"
 BUILD="stk-code/cmake_build_release"
-SALIDA="descargables/$VER"
-ARMADO="descargables/.armado/$NOMBRE"
+SALIDA="00 descargables/$VER"
+ARMADO="00 descargables/.armado/$NOMBRE"
 
 echo "== 1) Compilando KartSuncion $VER (Release)"
 mkdir -p "$BUILD"
+# si la carpeta del proyecto cambió de nombre, la configuración vieja de cmake no sirve
+if [ -f "$BUILD/CMakeCache.txt" ] && ! grep -qF "CMAKE_HOME_DIRECTORY:INTERNAL=$PWD/stk-code" "$BUILD/CMakeCache.txt"; then
+    rm -rf "$BUILD/CMakeCache.txt" "$BUILD/CMakeFiles"
+fi
 # que el ejecutable no guarde la ruta de esta computadora (__FILE__ en mensajes de error):
 # se reemplaza la carpeta del proyecto por nada (los espacios van escapados para make)
 RAIZ_ESC="$(printf '%s/' "$PWD" | sed 's/ /\\ /g')"
@@ -100,6 +104,6 @@ rm -f "$PATRONES"
 echo "   sin datos personales"
 
 echo "== 5) Comprimiendo"
-tar -C "descargables/.armado" -czf "$SALIDA/$NOMBRE.tar.gz" "$NOMBRE"
+tar -C "00 descargables/.armado" -czf "$SALIDA/$NOMBRE.tar.gz" "$NOMBRE"
 ( cd "$SALIDA" && sha256sum "$NOMBRE.tar.gz" > "$NOMBRE.tar.gz.sha256" )
 echo "LISTO: $SALIDA/$NOMBRE.tar.gz ($(du -h "$SALIDA/$NOMBRE.tar.gz" | cut -f1))"

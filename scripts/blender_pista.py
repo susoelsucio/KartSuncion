@@ -1345,6 +1345,11 @@ def exportar(a, arboles, raudales, objetos_caos):
             f.write('  <material name="gtasu_farol.png" shader="unlit"/>\n')
             for k in range(N_NEGOCIOS):
                 f.write('  <material name="gtasu_negocio_%d.png" shader="unlit"/>\n' % k)
+        # v1.1: relieve (normal map) de fachadas, paredes y azoteas (texturas_gtasu.py + realce.py)
+        for k in range(N_COLORES):
+            for base in ("gtasu_fachada_pb_%d" % k, "gtasu_fachada_piso_%d" % k, "gtasu_pared_%d" % k):
+                f.write('  <material name="%s.png" normal-map="%s_Normal.png"/>\n' % (base, base))
+        f.write('  <material name="gtasu_techo.png" normal-map="gtasu_techo_Normal.png"/>\n')
         f.write('</materials>\n')
 
 

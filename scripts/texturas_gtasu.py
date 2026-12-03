@@ -10,6 +10,9 @@ divididas en 3 "módulos" de 4 m (puerta, garaje, ventana con reja, despensa...)
 """
 import argparse, os, random, re, unicodedata
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+import realce  # v1.1: grano fotográfico, mugre, sombras y relieve
+
+_salientes = []  # (x0, y, x1) de alféizares, balcones y toldos: llevan sombra debajo
 
 PX = 85  # píxeles por metro
 FUENTE = "/usr/share/fonts/truetype/dejavu/DejaVuSansCondensed-Bold.ttf"
@@ -46,11 +49,11 @@ def reja(d, x0, y0, x1, y1, paso=12):
 def ventana(d, cx, y0, ancho, alto, con_reja=True, color_marco=(240, 240, 240)):
     x0, x1 = cx - ancho // 2, cx + ancho // 2
     d.rectangle([x0 - 6, y0 - 6, x1 + 6, y0 + alto + 10], fill=color_marco)
-    vidrio = random.choice([(60, 80, 95), (75, 95, 110), (50, 60, 70)])
-    d.rectangle([x0, y0, x1, y0 + alto], fill=vidrio)
+    realce.vidrio(d, x0, y0, x1, y0 + alto, semilla=random.randint(0, 9999))
+    d.rectangle([x0, y0, x1, y0 + 7], fill=(30, 32, 35))   # sombra del dintel sobre el vidrio
     d.line([(cx, y0), (cx, y0 + alto)], fill=color_marco, width=4)
-    d.polygon([(x0 + 8, y0 + alto - 10), (x0 + ancho // 3, y0 + 8), (x0 + ancho // 3 + 14, y0 + 8),
-               (x0 + 22, y0 + alto - 10)], fill=oscurecer(vidrio, 1.4))  # reflejo
+    d.rectangle([x0 - 10, y0 + alto + 6, x1 + 10, y0 + alto + 14], fill=oscurecer(color_marco, 0.92))  # alféizar
+    _salientes.append((x0 - 10, y0 + alto + 14, x1 + 10))
     if con_reja:
         reja(d, x0 - 4, y0 - 4, x1 + 4, y0 + alto + 4)
 
@@ -80,7 +83,7 @@ def modulo_pb(d, x0, color, tipo):
     elif tipo == "despensa":
         toldo = random.choice(TOLDOS)
         d.rectangle([x0 + 14, piso - 175, x0 + 4 * PX - 14, piso - 14], fill=(55, 60, 66))
-        d.rectangle([x0 + 22, piso - 165, x0 + 4 * PX - 22, piso - 60], fill=(150, 170, 180))
+        realce.vidrio(d, x0 + 22, piso - 165, x0 + 4 * PX - 22, piso - 60, semilla=random.randint(0, 9999))
         for i in range(6):  # productos en la vidriera
             c = random.choice([(220, 60, 40), (240, 200, 40), (40, 120, 200), (250, 250, 250)])
             px = x0 + 40 + i * 42
@@ -89,28 +92,27 @@ def modulo_pb(d, x0, color, tipo):
             c = toldo if (i // 34) % 2 == 0 else (245, 245, 245)
             d.polygon([(x0 + 10 + i, piso - 215), (x0 + 44 + i, piso - 215), (x0 + 50 + i, piso - 178), (x0 + 16 + i, piso - 178)], fill=c)
         d.rectangle([x0 + 10, piso - 240, x0 + 4 * PX - 10, piso - 216], fill=oscurecer(toldo, 0.8))
+        _salientes.append((x0 + 10, piso - 177, x0 + 4 * PX - 10))
 
 
 def fachada_pb(color, semilla):
     random.seed(semilla)
-    img = Image.new("RGB", (12 * PX, 256), color)
-    img = ruido(img, semilla=semilla)
+    _salientes.clear()
+    img = realce.aplicar_grano(Image.new("RGB", (12 * PX, 256), color), "white_stucco", 520, 0.16)
     d = ImageDraw.Draw(img)
-    for x in range(0, 12 * PX, 3):  # manchas de humedad sobre el zócalo
-        h = random.randint(10, 40)
-        d.line([(x, 256 - 40 - h), (x, 256 - 40)], fill=oscurecer(color, random.uniform(0.82, 0.95)))
     d.rectangle([0, 256 - 40, 12 * PX, 256], fill=oscurecer(color, 0.62))  # zócalo
     tipos = ["puerta", "garaje", "ventana", "ventana", "despensa"]
     for m in range(3):
         modulo_pb(d, m * 4 * PX, color, random.choice(tipos))
     d.rectangle([0, 0, 12 * PX, 10], fill=oscurecer(color, 0.85))  # moldura
-    return img
+    img = realce.sombra_bajo(img, [(0, 10, 12 * PX)] + list(_salientes))
+    return realce.mugre(img, semilla, bordes_y=[11] + [s[1] for s in _salientes])
 
 
 def fachada_piso(color, semilla):
     random.seed(semilla)
-    img = Image.new("RGB", (12 * PX, 256), color)
-    img = ruido(img, semilla=semilla + 100)
+    _salientes.clear()
+    img = realce.aplicar_grano(Image.new("RGB", (12 * PX, 256), color), "white_stucco", 520, 0.16)
     d = ImageDraw.Draw(img)
     for m in range(3):
         cx = m * 4 * PX + 2 * PX
@@ -118,28 +120,27 @@ def fachada_piso(color, semilla):
             ventana(d, cx, 50, 130, 150, con_reja=False)
             d.rectangle([cx - 90, 190, cx + 90, 200], fill=(200, 200, 200))
             reja(d, cx - 90, 150, cx + 90, 195, paso=10)
+            _salientes.append((cx - 90, 200, cx + 90))
         else:
             ventana(d, cx, 60, 120, 110, con_reja=random.random() < 0.7)
         if random.random() < 0.5:
             aire_acondicionado(d, cx + random.choice([-110, 110]), 70)
     d.rectangle([0, 246, 12 * PX, 256], fill=oscurecer(color, 0.8))  # losa entre pisos
-    return img
+    img = realce.sombra_bajo(img, list(_salientes))
+    return realce.mugre(img, semilla, bordes_y=[s[1] for s in _salientes], suelo=False)
 
 
 def pared(color, semilla):
-    img = Image.new("RGB", (256, 256), color)
-    return ruido(img, semilla=semilla + 200)
+    if color == COLORES[2]:  # el terracota es ladrillo visto, muy común en Asunción
+        img = realce.textura_foto("brick_wall_02", 256, 256, 256, tinte=(235, 150, 120), fuerza_tinte=0.35)
+    else:
+        img = realce.aplicar_grano(Image.new("RGB", (256, 256), color), "white_stucco", 400, 0.14)
+    return realce.mugre(img, semilla, bordes_y=[0], suelo=False, fuerza=0.6)
 
 
 def techo():
-    img = Image.new("RGB", (256, 256), (150, 148, 142))
-    img = ruido(img, 30, semilla=7)
-    d = ImageDraw.Draw(img)
-    for _ in range(25):  # manchas de moho en la azotea
-        x, y = random.randint(0, 255), random.randint(0, 255)
-        r = random.randint(5, 25)
-        d.ellipse([x - r, y - r, x + r, y + r], fill=(110, 112, 100))
-    return img.filter(ImageFilter.GaussianBlur(1.2))
+    img = realce.textura_foto("concrete_wall_008", 256, 256, 256, tinte=(150, 148, 142), fuerza_tinte=0.4)
+    return realce.mugre(img, 7, suelo=False)
 
 
 def raudal():
@@ -389,11 +390,17 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.salida, exist_ok=True)
     g = lambda img, n: img.save(os.path.join(a.salida, n))
+
+    def g_relieve(img, n, grano="white_stucco", lado=520):
+        """Guarda la textura y su mapa de relieve (n_Normal.png)."""
+        g(img, n)
+        fino = realce.detalle(grano, img.size[0], img.size[1], lado)
+        realce.normal_map(img, fino).save(os.path.join(a.salida, n.replace(".png", "_Normal.png")))
     for k, c in enumerate(COLORES):
-        g(fachada_pb(c, 10 + k), "gtasu_fachada_pb_%d.png" % k)
-        g(fachada_piso(c, 50 + k), "gtasu_fachada_piso_%d.png" % k)
-        g(pared(c, k), "gtasu_pared_%d.png" % k)
-    g(techo(), "gtasu_techo.png")
+        g_relieve(fachada_pb(c, 10 + k), "gtasu_fachada_pb_%d.png" % k)
+        g_relieve(fachada_piso(c, 50 + k), "gtasu_fachada_piso_%d.png" % k)
+        g_relieve(pared(c, k), "gtasu_pared_%d.png" % k, "brick_wall_02" if k == 2 else "white_stucco", 256 if k == 2 else 400)
+    g_relieve(techo(), "gtasu_techo.png", "concrete_wall_008", 256)
     g(raudal(), "gtasu_raudal.png")
     Image.new("RGBA", (32, 32), (0, 0, 0, 0)).save(os.path.join(a.salida, "gtasu_raudal_fisica.png"))  # invisible
     g(bache(), "gtasu_bache.png")
