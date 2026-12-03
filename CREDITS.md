@@ -36,6 +36,11 @@ imágenes ni modelos de terceros) y se publican bajo
 **Google Gemini**; el cartel con el nombre se rehízo con `scripts/logo_corregir.py`.
 Se publica bajo CC BY-SA 4.0 en la medida en que existan derechos sobre él.
 
+**Asistencia de IA:** gran parte del código nuevo del motor, los scripts que generan los
+vehículos, las pistas, las texturas y los íconos, y los textos del juego se escribieron con
+ayuda del asistente de inteligencia artificial **Claude** (Anthropic), bajo la dirección del
+autor.
+
 ## 3. Recursos de SuperTuxKart que usa el juego
 
 KartSuncion reutiliza recursos de SuperTuxKart. Cada uno conserva su licencia original; el

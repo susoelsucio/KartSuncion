@@ -74,5 +74,7 @@ solo en la computadora de quien juega.
 ## 7. Autoría
 
 KartSuncion se publica bajo el seudónimo **susoelsucio**. La GPL permite publicar con
-seudónimo. El logo fue generado con la herramienta de inteligencia artificial Google Gemini. Los avisos de copyright de los autores de SuperTuxKart y de los recursos
+seudónimo. El logo fue generado con la herramienta de inteligencia artificial Google Gemini, y gran parte
+del código, los scripts generadores y los textos se escribieron con ayuda del asistente de IA
+Claude (Anthropic). Los avisos de copyright de los autores de SuperTuxKart y de los recursos
 originales se conservan intactos, como exige la licencia.
