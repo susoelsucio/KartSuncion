@@ -10,6 +10,11 @@ asfalto y barreras de tránsito.
 KartSuncion es **software libre y gratuito**, basado en
 [SuperTuxKart](https://supertuxkart.net).
 
+[![Tráiler de KartSuncion en YouTube](https://img.youtube.com/vi/eBu3blk-1UA/maxresdefault.jpg)](https://youtu.be/eBu3blk-1UA)
+
+**▶ [Ver el tráiler en YouTube](https://youtu.be/eBu3blk-1UA)** · El vídeo también se puede bajar
+desde la [versión 1.2.0](https://github.com/susoelsucio/KartSuncion/releases/tag/v1.2.0).
+
 ## Contenido
 
 - **6 pistas:** Villa Morra, Villa Morra de noche, Mariscal López, Eusebio Ayala, La Costanera y
