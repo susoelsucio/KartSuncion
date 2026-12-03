@@ -610,121 +610,217 @@
   <object type="movable" id="estacionado_34" xyz="318.87 3.45 56.06" hpr="0.0 -357.6 0.0" scale="1.00 1.00 1.00" shape="box" mass="550" linear-damping="0.35" angular-damping="0.6" friction="0.9" model="gtasu_auto_volt_2.spm" skeletal-animation="false"/>
   <object type="movable" id="estacionado_35" xyz="271.74 3.73 68.59" hpr="0.0 -173.2 0.0" scale="1.00 1.00 1.00" shape="box" mass="550" linear-damping="0.35" angular-damping="0.6" friction="0.9" model="gtasu_auto_4.spm" skeletal-animation="false"/>
   <object type="movable" id="estacionado_36" xyz="228.71 3.98 63.45" hpr="0.0 -352.4 0.0" scale="1.00 1.00 1.00" shape="box" mass="1300" linear-damping="0.35" angular-damping="0.6" friction="0.9" model="gtasu_camion_0.spm" skeletal-animation="false"/>
-  <object id="cruce_0" type="animation" xyz="450.41 4.72 -8.67" hpr="0.0 -178.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_0.spm" skeletal-animation="false">
+  <object id="cruce_0" type="animation" xyz="450.41 4.74 -8.67" hpr="0.0 -178.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_0.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 450.414"/>
       <p c="161.355 450.414"/>
+      <p c="168.382 448.728"/>
+      <p c="175.408 447.041"/>
+      <p c="182.434 445.355"/>
+      <p c="189.460 443.668"/>
+      <p c="196.486 441.982"/>
       <p c="203.513 440.295"/>
       <p c="203.763 440.295"/>
       <p c="257.136 440.295"/>
+      <p c="264.162 441.982"/>
+      <p c="271.189 443.668"/>
+      <p c="278.215 445.355"/>
+      <p c="285.241 447.041"/>
+      <p c="292.267 448.728"/>
       <p c="299.293 450.414"/>
       <p c="299.543 450.414"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 -8.671"/>
       <p c="161.355 -8.671"/>
+      <p c="168.382 -8.614"/>
+      <p c="175.408 -8.556"/>
+      <p c="182.434 -8.499"/>
+      <p c="189.460 -8.442"/>
+      <p c="196.486 -8.385"/>
       <p c="203.513 -8.328"/>
       <p c="203.763 -8.328"/>
       <p c="257.136 -8.328"/>
+      <p c="264.162 -8.385"/>
+      <p c="271.189 -8.442"/>
+      <p c="278.215 -8.499"/>
+      <p c="285.241 -8.556"/>
+      <p c="292.267 -8.614"/>
       <p c="299.293 -8.671"/>
       <p c="299.543 -8.671"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 4.720"/>
-      <p c="161.355 4.720"/>
-      <p c="203.513 4.720"/>
-      <p c="203.763 4.720"/>
-      <p c="257.136 4.720"/>
-      <p c="299.293 4.720"/>
-      <p c="299.543 4.720"/>
+      <p c="1.000 4.737"/>
+      <p c="161.355 4.737"/>
+      <p c="168.382 4.737"/>
+      <p c="175.408 4.737"/>
+      <p c="182.434 4.737"/>
+      <p c="189.460 4.737"/>
+      <p c="196.486 4.737"/>
+      <p c="203.513 4.739"/>
+      <p c="203.763 4.739"/>
+      <p c="257.136 4.739"/>
+      <p c="264.162 4.737"/>
+      <p c="271.189 4.737"/>
+      <p c="278.215 4.737"/>
+      <p c="285.241 4.737"/>
+      <p c="292.267 4.737"/>
+      <p c="299.293 4.737"/>
+      <p c="299.543 4.737"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 -178.063"/>
       <p c="161.355 -178.063"/>
+      <p c="168.382 -178.063"/>
+      <p c="175.408 -178.063"/>
+      <p c="182.434 -178.063"/>
+      <p c="189.460 -178.063"/>
+      <p c="196.486 -178.063"/>
       <p c="203.513 -178.063"/>
       <p c="203.763 -178.063"/>
       <p c="257.136 -178.063"/>
+      <p c="264.162 -178.063"/>
+      <p c="271.189 -178.063"/>
+      <p c="278.215 -178.063"/>
+      <p c="285.241 -178.063"/>
+      <p c="292.267 -178.063"/>
       <p c="299.293 -178.063"/>
       <p c="299.543 -178.063"/>
     </curve>
   </object>
-  <object id="cruce_1" type="animation" xyz="457.67 3.96 56.68" hpr="0.0 -173.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_auto_3.spm" skeletal-animation="false">
+  <object id="cruce_1" type="animation" xyz="457.67 4.02 56.68" hpr="0.0 -173.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_auto_3.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 457.671"/>
       <p c="142.109 457.671"/>
+      <p c="149.293 455.999"/>
+      <p c="156.478 454.328"/>
       <p c="163.662 452.657"/>
       <p c="163.912 452.657"/>
       <p c="212.621 452.657"/>
+      <p c="219.806 454.328"/>
+      <p c="226.990 455.999"/>
       <p c="234.174 457.671"/>
       <p c="234.424 457.671"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 56.680"/>
       <p c="142.109 56.680"/>
+      <p c="149.293 56.863"/>
+      <p c="156.478 57.045"/>
       <p c="163.662 57.227"/>
       <p c="163.912 57.227"/>
       <p c="212.621 57.227"/>
+      <p c="219.806 57.045"/>
+      <p c="226.990 56.863"/>
       <p c="234.174 56.680"/>
       <p c="234.424 56.680"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 3.955"/>
-      <p c="142.109 3.955"/>
-      <p c="163.662 3.955"/>
-      <p c="163.912 3.955"/>
-      <p c="212.621 3.955"/>
-      <p c="234.174 3.955"/>
-      <p c="234.424 3.955"/>
+      <p c="1.000 4.024"/>
+      <p c="142.109 4.024"/>
+      <p c="149.293 4.024"/>
+      <p c="156.478 4.024"/>
+      <p c="163.662 4.024"/>
+      <p c="163.912 4.024"/>
+      <p c="212.621 4.024"/>
+      <p c="219.806 4.024"/>
+      <p c="226.990 4.024"/>
+      <p c="234.174 4.024"/>
+      <p c="234.424 4.024"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 -173.777"/>
       <p c="142.109 -173.777"/>
+      <p c="149.293 -173.777"/>
+      <p c="156.478 -173.777"/>
       <p c="163.662 -173.777"/>
       <p c="163.912 -173.777"/>
       <p c="212.621 -173.777"/>
+      <p c="219.806 -173.777"/>
+      <p c="226.990 -173.777"/>
       <p c="234.174 -173.777"/>
       <p c="234.424 -173.777"/>
     </curve>
   </object>
-  <object id="cruce_2" type="animation" xyz="-429.98 0.62 -39.87" hpr="0.0 6.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_motocarro_0.spm" skeletal-animation="false">
+  <object id="cruce_2" type="animation" xyz="-429.98 0.75 -39.87" hpr="0.0 6.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_motocarro_0.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 -429.979"/>
       <p c="268.831 -429.979"/>
+      <p c="274.472 -428.436"/>
+      <p c="280.113 -426.893"/>
+      <p c="285.753 -425.350"/>
+      <p c="291.394 -423.807"/>
+      <p c="297.035 -422.264"/>
       <p c="302.676 -420.721"/>
       <p c="302.926 -420.721"/>
       <p c="357.195 -420.721"/>
+      <p c="362.836 -422.264"/>
+      <p c="368.477 -423.807"/>
+      <p c="374.118 -425.350"/>
+      <p c="379.759 -426.893"/>
+      <p c="385.400 -428.436"/>
       <p c="391.041 -429.979"/>
       <p c="391.291 -429.979"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 -39.869"/>
       <p c="268.831 -39.869"/>
+      <p c="274.472 -40.054"/>
+      <p c="280.113 -40.239"/>
+      <p c="285.753 -40.424"/>
+      <p c="291.394 -40.609"/>
+      <p c="297.035 -40.794"/>
       <p c="302.676 -40.980"/>
       <p c="302.926 -40.980"/>
       <p c="357.195 -40.980"/>
+      <p c="362.836 -40.794"/>
+      <p c="368.477 -40.609"/>
+      <p c="374.118 -40.424"/>
+      <p c="379.759 -40.239"/>
+      <p c="385.400 -40.054"/>
       <p c="391.041 -39.869"/>
       <p c="391.291 -39.869"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 0.622"/>
-      <p c="268.831 0.622"/>
-      <p c="302.676 0.622"/>
-      <p c="302.926 0.622"/>
-      <p c="357.195 0.622"/>
-      <p c="391.041 0.622"/>
-      <p c="391.291 0.622"/>
+      <p c="1.000 0.745"/>
+      <p c="268.831 0.745"/>
+      <p c="274.472 0.745"/>
+      <p c="280.113 0.745"/>
+      <p c="285.753 0.745"/>
+      <p c="291.394 0.745"/>
+      <p c="297.035 0.745"/>
+      <p c="302.676 0.710"/>
+      <p c="302.926 0.710"/>
+      <p c="357.195 0.710"/>
+      <p c="362.836 0.745"/>
+      <p c="368.477 0.745"/>
+      <p c="374.118 0.745"/>
+      <p c="379.759 0.745"/>
+      <p c="385.400 0.745"/>
+      <p c="391.041 0.745"/>
+      <p c="391.291 0.745"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 6.840"/>
       <p c="268.831 6.840"/>
+      <p c="274.472 6.840"/>
+      <p c="280.113 6.840"/>
+      <p c="285.753 6.840"/>
+      <p c="291.394 6.840"/>
+      <p c="297.035 6.840"/>
       <p c="302.676 6.840"/>
       <p c="302.926 6.840"/>
       <p c="357.195 6.840"/>
+      <p c="362.836 6.840"/>
+      <p c="368.477 6.840"/>
+      <p c="374.118 6.840"/>
+      <p c="379.759 6.840"/>
+      <p c="385.400 6.840"/>
       <p c="391.041 6.840"/>
       <p c="391.291 6.840"/>
     </curve>
   </object>
-  <object id="perro_0" atropellable="Y" type="animation" xyz="354.26 4.13 -4.41" hpr="0.0 104.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false">
+  <object id="perro_0" type="animation" xyz="354.26 4.13 -4.41" hpr="0.0 104.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 354.260"/>
       <p c="54.167 354.260"/>
@@ -762,7 +858,7 @@
       <p c="266.288 104.857"/>
     </curve>
   </object>
-  <object id="perro_1" atropellable="Y" type="animation" xyz="408.61 4.64 -19.31" hpr="0.0 -79.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false">
+  <object id="perro_1" type="animation" xyz="408.61 4.64 -19.31" hpr="0.0 -79.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 408.606"/>
       <p c="83.566 408.606"/>
@@ -800,7 +896,7 @@
       <p c="401.423 -79.184"/>
     </curve>
   </object>
-  <object id="peaton_0" atropellable="Y" type="animation" xyz="438.01 4.18 50.26" hpr="0.0 6.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_2.spm" skeletal-animation="false">
+  <object id="peaton_0" type="animation" xyz="438.01 4.18 50.26" hpr="0.0 6.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_2.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 438.014"/>
       <p c="153.580 438.014"/>
@@ -838,7 +934,7 @@
       <p c="703.180 6.012"/>
     </curve>
   </object>
-  <object id="peaton_1" atropellable="Y" type="animation" xyz="449.05 4.48 29.15" hpr="0.0 -175.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false">
+  <object id="peaton_1" type="animation" xyz="449.05 4.48 29.15" hpr="0.0 -175.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 449.052"/>
       <p c="233.175 449.052"/>
@@ -876,7 +972,7 @@
       <p c="862.742 -175.461"/>
     </curve>
   </object>
-  <object id="peaton_2" atropellable="Y" type="animation" xyz="449.05 4.48 29.15" hpr="0.0 -175.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false">
+  <object id="peaton_2" type="animation" xyz="449.05 4.48 29.15" hpr="0.0 -175.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 449.052"/>
       <p c="233.005 449.052"/>
@@ -12457,6 +12553,176 @@
       <p c="4473.956 348.946"/>
       <p c="4493.264 348.946"/>
     </curve>
+  </object>
+  <object id="vereda_0" type="animation" xyz="134.37 4.64 68.56" hpr="0.0 -85.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_1" type="animation" xyz="43.37 4.04 71.98" hpr="0.0 191.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_2" type="animation" xyz="-14.42 1.09 69.99" hpr="0.0 175.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_3" type="animation" xyz="-35.62 0.38 63.47" hpr="0.0 150.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_4" type="animation" xyz="-63.23 0.16 54.59" hpr="0.0 164.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_5" type="animation" xyz="-101.55 0.15 41.44" hpr="0.0 171.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_6" type="animation" xyz="-116.54 0.15 35.85" hpr="0.0 59.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_7" type="animation" xyz="-211.19 0.15 0.55" hpr="0.0 166.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_8" type="animation" xyz="-311.95 0.15 -36.43" hpr="0.0 168.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_9" type="animation" xyz="-402.87 0.40 -47.35" hpr="0.0 187.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_10" type="animation" xyz="-412.12 1.31 -54.37" hpr="0.0 70.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_11" type="animation" xyz="-410.73 2.78 -85.34" hpr="0.0 91.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_12" type="animation" xyz="-407.04 3.60 -98.24" hpr="0.0 116.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_13" type="animation" xyz="-374.68 4.13 -98.49" hpr="0.0 8.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_14" type="animation" xyz="-355.54 4.15 -98.82" hpr="0.0 84.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_15" type="animation" xyz="-332.14 4.15 -94.39" hpr="0.0 74.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_16" type="animation" xyz="-283.64 4.06 -74.78" hpr="0.0 -109.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_17" type="animation" xyz="-196.24 1.06 -35.26" hpr="0.0 -20.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_18" type="animation" xyz="-171.83 0.83 -26.28" hpr="0.0 -115.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_19" type="animation" xyz="-111.76 1.75 -4.19" hpr="0.0 -120.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_20" type="animation" xyz="-22.89 3.15 26.59" hpr="0.0 -100.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_21" type="animation" xyz="-4.78 3.37 29.68" hpr="0.0 -74.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_22" type="animation" xyz="17.27 3.65 29.71" hpr="0.0 -6.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_23" type="animation" xyz="99.74 4.15 23.42" hpr="0.0 -87.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_24" type="animation" xyz="114.66 4.15 21.83" hpr="0.0 -97.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_25" type="animation" xyz="150.46 4.15 18.03" hpr="0.0 1.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_26" type="animation" xyz="195.22 4.15 13.28" hpr="0.0 14.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_27" type="animation" xyz="248.92 4.15 7.58" hpr="0.0 19.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_28" type="animation" xyz="275.78 4.15 4.73" hpr="0.0 -85.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_29" type="animation" xyz="359.32 4.23 -4.14" hpr="0.0 12.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_30" type="animation" xyz="388.23 4.49 -5.86" hpr="0.0 13.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_31" type="animation" xyz="415.22 4.78 -5.12" hpr="0.0 12.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_32" type="animation" xyz="434.86 4.66 22.25" hpr="0.0 -76.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_33" type="animation" xyz="403.80 3.55 47.29" hpr="0.0 -94.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_34" type="animation" xyz="360.59 3.36 49.27" hpr="0.0 -262.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_35" type="animation" xyz="338.65 3.44 50.99" hpr="0.0 -266.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_36" type="animation" xyz="256.89 3.91 57.42" hpr="0.0 -192.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_37" type="animation" xyz="230.97 4.07 59.46" hpr="0.0 -191.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_38" type="animation" xyz="203.05 4.23 61.65" hpr="0.0 -185.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_39" type="animation" xyz="68.69 4.73 88.07" hpr="0.0 -281.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_40" type="animation" xyz="-28.19 0.70 86.13" hpr="0.0 72.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_41" type="animation" xyz="-55.31 0.22 78.98" hpr="0.0 78.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_42" type="animation" xyz="-107.88 0.15 61.28" hpr="0.0 65.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_43" type="animation" xyz="-145.37 0.15 47.30" hpr="0.0 161.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_44" type="animation" xyz="-238.14 0.15 12.70" hpr="0.0 81.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_45" type="animation" xyz="-263.44 0.15 3.27" hpr="0.0 80.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_46" type="animation" xyz="-301.86 0.15 -11.06" hpr="0.0 67.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_47" type="animation" xyz="-314.72 0.15 -15.72" hpr="0.0 79.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_48" type="animation" xyz="-349.43 0.15 -25.27" hpr="0.0 77.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_49" type="animation" xyz="-366.67 0.15 -25.24" hpr="0.0 169.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_50" type="animation" xyz="-391.60 0.23 -27.63" hpr="0.0 87.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_51" type="animation" xyz="-426.73 1.49 -59.03" hpr="0.0 73.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_52" type="animation" xyz="-425.65 2.64 -83.01" hpr="0.0 91.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_53" type="animation" xyz="-393.12 3.99 -111.17" hpr="0.0 -88.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_54" type="animation" xyz="-369.80 4.14 -113.44" hpr="0.0 -16.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_55" type="animation" xyz="-334.26 4.15 -108.82" hpr="0.0 -4.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_56" type="animation" xyz="-319.83 4.15 -104.70" hpr="0.0 -29.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_57" type="animation" xyz="-289.92 4.14 -94.90" hpr="0.0 -107.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_58" type="animation" xyz="-264.14 3.86 -79.47" hpr="0.0 -118.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_59" type="animation" xyz="-193.78 1.13 -50.13" hpr="0.0 -25.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_60" type="animation" xyz="-165.78 0.83 -39.83" hpr="0.0 -105.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_61" type="animation" xyz="-112.28 1.65 -20.15" hpr="0.0 -100.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_62" type="animation" xyz="-70.04 2.42 -4.61" hpr="0.0 -4.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_63" type="animation" xyz="-23.92 3.10 11.30" hpr="0.0 -28.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_64" type="animation" xyz="8.29 3.54 14.90" hpr="0.0 -7.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_65" type="animation" xyz="38.27 3.89 14.95" hpr="0.0 3.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_66" type="animation" xyz="62.38 4.08 12.50" hpr="0.0 1.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_67" type="animation" xyz="88.24 4.15 9.76" hpr="0.0 10.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_68" type="animation" xyz="105.14 4.15 7.96" hpr="0.0 15.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_69" type="animation" xyz="150.89 4.15 3.10" hpr="0.0 -7.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_70" type="animation" xyz="170.78 4.15 0.99" hpr="0.0 1.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_71" type="animation" xyz="185.70 4.15 -0.59" hpr="0.0 -80.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_72" type="animation" xyz="200.62 4.15 -2.17" hpr="0.0 11.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_73" type="animation" xyz="249.51 4.15 -5.86" hpr="0.0 -83.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_74" type="animation" xyz="263.27 4.15 -8.83" hpr="0.0 16.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_75" type="animation" xyz="358.75 4.24 -18.96" hpr="0.0 2.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_76" type="animation" xyz="413.59 4.76 -18.47" hpr="0.0 -91.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_77" type="animation" xyz="448.27 4.82 4.13" hpr="0.0 -95.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_78" type="animation" xyz="449.69 4.65 22.08" hpr="0.0 -87.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_79" type="animation" xyz="351.86 3.39 65.80" hpr="0.0 -173.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_80" type="animation" xyz="333.91 3.47 67.21" hpr="0.0 -267.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_81" type="animation" xyz="287.05 3.74 70.90" hpr="0.0 -249.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_82" type="animation" xyz="262.12 3.89 72.86" hpr="0.0 -173.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_83" type="animation" xyz="217.14 4.15 74.89" hpr="0.0 94.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_84" type="animation" xyz="200.30 4.25 77.72" hpr="0.0 -259.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
   </object>
   <object id="gtasu_raudal_agua" type="animation" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="gtasu_raudal_agua.spm" skeletal-animation="false">
     <animated-texture name="gtasu_raudal.png" dx="-0.80000"/>

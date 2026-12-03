@@ -74,10 +74,33 @@ def modulo_pb(d, x0, color, tipo):
         d.rectangle([cx - 54, piso - 194, cx + 54, piso - 190], fill=(230, 230, 230))
         d.ellipse([cx + 30, piso - 105, cx + 38, piso - 97], fill=(210, 180, 60))
         reja(d, cx - 58, piso - 198, cx + 58, piso - 14, paso=14)  # portón de rejas
-    elif tipo == "garaje":
-        d.rectangle([x0 + 22, piso - 200, x0 + 4 * PX - 22, piso - 14], fill=(105, 108, 112))
-        for y in range(piso - 200, piso - 14, 9):  # persiana metálica
-            d.line([(x0 + 22, y), (x0 + 4 * PX - 22, y)], fill=(80, 82, 86), width=2)
+    elif tipo == "garaje":  # v1.2: persiana metálica de verdad, pintada, con candado y aviso
+        img = d._image
+        x1 = x0 + 4 * PX - 22
+        tinte = random.choice([(150, 152, 155), (90, 125, 95), (80, 105, 150), (200, 190, 160), (160, 70, 55)])
+        p = realce.metal("painted_metal_shutter", x1 - (x0 + 22), 186, 260, tinte, oxido=0.4,
+                         semilla=random.randint(0, 9999))
+        img.paste(p, (x0 + 22, piso - 200))
+        d.rectangle([x0 + 18, piso - 206, x1 + 4, piso - 198], fill=(70, 72, 76))           # cajón de la persiana
+        d.rectangle([x0 + 22, piso - 18, x1, piso - 14], fill=(50, 50, 52))                 # zócalo de la persiana
+        d.rectangle([cx - 6, piso - 30, cx + 6, piso - 18], fill=(200, 170, 60))             # candado
+        if random.random() < 0.6:
+            aviso = random.choice(["NO ESTACIONAR", "GARAJE", "SALIDA DE VEHÍCULOS"])
+            f = ImageFont.truetype(FUENTE, 20)
+            x_0, y_0, x_1, y_1 = d.textbbox((0, 0), aviso, font=f)
+            d.text((cx - (x_1 - x_0) / 2 - x_0, piso - 120), aviso, font=f, fill=(250, 250, 250),
+                   stroke_width=2, stroke_fill=(170, 25, 25))
+    elif tipo == "porton_chapa":  # portón de chapa acanalada, con algo de óxido
+        img = d._image
+        x1 = x0 + 4 * PX - 30
+        tinte = random.choice([(170, 172, 170), (120, 140, 120), (150, 120, 100), (90, 110, 140)])
+        p = realce.metal("corrugated_iron", x1 - (x0 + 30), 180, 150, tinte, fuerza_relieve=1.0,
+                         oxido=1.0, semilla=random.randint(0, 9999))
+        img.paste(p, (x0 + 30, piso - 194))
+        d.rectangle([x0 + 26, piso - 198, x1 + 4, piso - 14], outline=(55, 55, 58), width=5)  # marco
+        d.line([(cx, piso - 194), (cx, piso - 14)], fill=(55, 55, 58), width=4)            # dos hojas
+        for yy in (piso - 150, piso - 60):
+            d.rectangle([cx - 14, yy, cx - 4, yy + 8], fill=(60, 60, 62))                   # pasadores
     elif tipo == "ventana":
         ventana(d, cx, piso - 180, 120, 100)
     elif tipo == "despensa":
@@ -101,7 +124,7 @@ def fachada_pb(color, semilla):
     img = realce.aplicar_grano(Image.new("RGB", (12 * PX, 256), color), "white_stucco", 520, 0.16)
     d = ImageDraw.Draw(img)
     d.rectangle([0, 256 - 40, 12 * PX, 256], fill=oscurecer(color, 0.62))  # zócalo
-    tipos = ["puerta", "garaje", "ventana", "ventana", "despensa"]
+    tipos = ["puerta", "garaje", "ventana", "ventana", "despensa", "porton_chapa"]
     for m in range(3):
         modulo_pb(d, m * 4 * PX, color, random.choice(tipos))
     d.rectangle([0, 0, 12 * PX, 10], fill=oscurecer(color, 0.85))  # moldura
@@ -251,7 +274,7 @@ NEGOCIOS = [  # (rubro, subtítulo, fondo, letras)
     ("MECÁNICA", "Chapería y pintura", (60, 60, 65), (240, 240, 240)),
     ("YUYERÍA", "Remedio yuyo para tu tereré", (40, 120, 40), (240, 255, 200)),
     ("BODEGA", "Cerveza bien fría", (20, 50, 110), (255, 255, 255)),
-    ("PANADERÍA", "Pan caliente a toda hora", (180, 110, 50), (255, 245, 220)),
+    ("LOMITERÍA", "Don Bati - Lomito y hamburguesa", (250, 200, 20), (150, 20, 20)),
     ("CYBER", "Fotocopias - Impresiones", (10, 10, 10), (0, 255, 120)),
     ("ASADITO", "Asadito 3.000 Gs", (120, 30, 20), (255, 220, 120)),
     ("LIBRERÍA", "Útiles escolares", (240, 200, 30), (30, 30, 120)),

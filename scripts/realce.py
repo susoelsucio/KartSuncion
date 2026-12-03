@@ -149,3 +149,28 @@ def vidrio(d, x0, y0, x1, y1, semilla=0):
     bx = x0 + int(ancho * random.uniform(0.15, 0.45))
     d.polygon([(bx, y0), (bx + ancho // 6, y0), (bx + ancho // 6 - alto // 3, y1), (bx - alto // 3, y1)],
               fill=tuple(min(255, v + 25) for v in tono))
+
+
+def metal(nombre, w, h, lado, tinte, fuerza_relieve=0.9, oxido=0.0, semilla=0):
+    """Chapa acanalada o persiana (v1.2): la foto, teñida, con las ondas marcadas a partir de
+    su mapa de relieve (el canal que inclina la luz a lo ancho para la chapa, a lo alto para
+    la persiana) y, opcionalmente, manchas de óxido."""
+    base = mosaico(foto(nombre), w, h, lado)
+    nor = mosaico(foto(nombre, "nor"), w, h, lado)
+    r, g, _ = nor.split()
+    canal = r if nombre == "corrugated_iron" else g
+    luz = canal.point(lambda v: max(0, min(255, int(128 + (v - 128) * 0.9 * fuerza_relieve))))
+    gris = ImageOps.grayscale(base)
+    gris = ImageOps.autocontrast(gris, cutoff=2).point(lambda v: int(128 + (v - 128) * 0.35))
+    sombreado = ImageChops.multiply(gris, luz)
+    sombreado = ImageChops.add(sombreado, sombreado)  # vuelve a ~128 = sin cambio
+    color = Image.new("RGB", (w, h), tinte)
+    out = ImageChops.multiply(color, Image.merge("RGB", (sombreado,) * 3))
+    out = ImageChops.add(out, out)
+    if oxido > 0:
+        random.seed(semilla)
+        m = detalle("worn_plaster_wall", w, h, 260, contraste=2.0).point(lambda v: int(min(140, max(0, v - 175) * 1.6 * oxido)))
+        m = m.filter(ImageFilter.GaussianBlur(2))
+        ox = ImageChops.multiply(out, Image.new("RGB", (w, h), (150, 80, 40)))
+        out = Image.composite(ox, out, m)
+    return out

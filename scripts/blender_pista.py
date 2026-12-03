@@ -1076,7 +1076,8 @@ def construir(a):
 
     # ---- caos urbano: colectivos parados, perros, peatones, autos y motos
     objetos_caos, zonas_colectivo, resumen_caos = caos_urbano.generar({
-        "M": M, "n": n, "trans": trans, "raudales": raudales, "lomadas": lomadas, "tr_z": tr_z,
+        "M": M, "n": n, "trans": trans, "raudales": raudales, "lomadas": lomadas, "tr_z": tr_z, "z_suelo": z_suelo, "en_transversal": en_transversal,
+        "obstaculos": [Vector((a_[1], a_[2])) for a_ in arboles] + [c_[2] for c_ in columnas] + [c_[2] for c_ in col_trans],
         "dist_idx": dist_idx, "carpeta": carpeta, "mats": mats,
         "VEREDA": VEREDA, "CORDON": CORDON, "PASO": PASO})
 

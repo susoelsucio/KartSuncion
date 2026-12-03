@@ -94,8 +94,8 @@ Grano de revoque, ladrillo, hormigón y chapa de **[Poly Haven](https://polyhave
 | Worn Plaster Wall | Poly Haven | Manchas de humedad |
 | Brick Wall 02 | Poly Haven | Ladrillo visto |
 | Concrete Wall 008 | Poly Haven | Azoteas |
-| Corrugated Iron | Poly Haven | (reservada) |
-| Painted Metal Shutter | Poly Haven | (reservada) |
+| Corrugated Iron | Poly Haven | Portones de chapa |
+| Painted Metal Shutter | Poly Haven | Persianas de garajes y locales |
 
 ## 4. Datos de mapas y terreno
 

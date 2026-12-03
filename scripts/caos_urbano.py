@@ -25,6 +25,7 @@ PIEL = [16, 17, 18, 19]
 PELO = [20, 21, 22, 23]
 AUTO = [24, 25, 26, 27, 28, 29, 30, 31]
 RUEDA, VIDRIO, FARO = 32, 33, 34
+LLANTA = 36  # gris claro de la paleta (ver texturas_gtasu.py)
 # chocar una moto te da un vuelco (como una bomba) y te frena; no te arrastra como un camión
 MOTO_CHOQUE = 'explode="Y"'
 # peatones y perros salen volando y el vehículo pierde velocidad (motor KartSuncion)
@@ -63,6 +64,38 @@ class Modelo:
                 c = uv_celda(color)
                 for lp in f.loops:
                     lp[self.uv].uv = c
+
+    def prisma(self, centro, largo_ab, largo_ar, ancho_ab, ancho_ar, alto, color, adelanto=0.0):
+        """Tronco de pirámide a lo largo de X (cabinas con parabrisas inclinados).
+        adelanto: corre la cara de arriba hacia +X."""
+        cx, cy, cz = centro
+        ab = [(cx + dx * largo_ab / 2, cy + dy * ancho_ab / 2, cz) for dx, dy in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+        ar = [(cx + adelanto + dx * largo_ar / 2, cy + dy * ancho_ar / 2, cz + alto) for dx, dy in ((-1, -1), (1, -1), (1, 1), (-1, 1))]
+        v = [self.bm.verts.new(p) for p in ab + ar]
+        if "gtasu_paleta.png" not in self.texs:
+            self.texs.append("gtasu_paleta.png")
+        c = uv_celda(color)
+        for idx in ((0, 3, 2, 1), (4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)):
+            f = self.bm.faces.new([v[i] for i in idx])
+            f.material_index = self.texs.index("gtasu_paleta.png")
+            for lp in f.loops:
+                lp[self.uv].uv = c
+
+    def rueda(self, centro, r, ancho, seg=10):
+        """Rueda cilíndrica (eje Y) con llanta clara."""
+        cx, cy, cz = centro
+        if "gtasu_paleta.png" not in self.texs:
+            self.texs.append("gtasu_paleta.png")
+        mi = self.texs.index("gtasu_paleta.png")
+        for rr, aa, col in ((r, ancho, RUEDA), (r * 0.55, ancho + 0.02, LLANTA)):
+            a = [self.bm.verts.new((cx + rr * math.cos(2 * math.pi * k / seg), cy - aa / 2, cz + rr * math.sin(2 * math.pi * k / seg))) for k in range(seg)]
+            b = [self.bm.verts.new((cx + rr * math.cos(2 * math.pi * k / seg), cy + aa / 2, cz + rr * math.sin(2 * math.pi * k / seg))) for k in range(seg)]
+            caras = [self.bm.faces.new((a[k], a[(k + 1) % seg], b[(k + 1) % seg], b[k])) for k in range(seg)]
+            caras += [self.bm.faces.new(a[::-1]), self.bm.faces.new(b)]
+            for f in caras:
+                f.material_index = mi
+                for lp in f.loops:
+                    lp[self.uv].uv = uv_celda(col)
 
     def exportar(self, nombre, carpeta, mats):
         bmesh.ops.recalc_face_normals(self.bm, faces=self.bm.faces)
@@ -113,7 +146,7 @@ def peaton(ropa, pantalon, piel, pelo):
 def moto(color, ropa, casco):
     m = Modelo()
     for x in (-0.65, 0.65):
-        m.caja((x, 0, 0.3), (0.58, 0.12, 0.58), RUEDA)                 # ruedas
+        m.rueda((x, 0, 0.29), 0.29, 0.12)                 # ruedas
     m.caja((0, 0, 0.6), (1.2, 0.3, 0.3), color)                        # cuerpo
     m.caja((0.62, 0, 0.9), (0.1, 0.6, 0.06), RUEDA)                    # manubrio
     m.caja((-0.1, 0, 1.1), (0.3, 0.4, 0.55), ropa)                     # piloto
@@ -127,9 +160,9 @@ def motocarro(color, ropa, casco, carga, toldo=None):
     """Motocarro: adelante moto (una rueda, manubrio, piloto), atrás caja de carga sobre dos
     ruedas. Típico de Asunción para repartir. carga: "cajas", "garrafas" o "bananas"."""
     m = Modelo()
-    m.caja((1.15, 0, 0.27), (0.54, 0.12, 0.54), RUEDA)                 # rueda delantera
+    m.rueda((1.15, 0, 0.27), 0.27, 0.12)                 # rueda delantera
     for y in (-0.62, 0.62):
-        m.caja((-0.75, y, 0.27), (0.54, 0.14, 0.54), RUEDA)            # ruedas traseras
+        m.rueda((-0.75, y, 0.27), 0.27, 0.14)            # ruedas traseras
     m.caja((1.05, 0, 0.68), (0.12, 0.1, 0.62), RUEDA)                  # horquilla
     m.caja((1.0, 0, 1.02), (0.1, 0.7, 0.06), RUEDA)                    # manubrio
     m.caja((0.62, 0, 0.62), (0.75, 0.42, 0.34), color)                 # tanque y cuerpo
@@ -167,20 +200,30 @@ def motocarro(color, ropa, casco, carga, toldo=None):
 
 
 def auto(color, volt=False):
+    """Sedán de calle (v1.2): capó, cabina con parabrisas y luneta inclinados, ruedas redondas."""
     m = Modelo()
     for x in (-1.3, 1.3):
         for y in (-0.8, 0.8):
-            m.caja((x, y, 0.33), (0.62, 0.22, 0.62), RUEDA)
-    m.caja((0, 0, 0.72), (4.0, 1.75, 0.7), color)                      # carrocería
-    m.caja((-0.2, 0, 1.33), (2.2, 1.6, 0.55), VIDRIO)                  # cabina
-    m.caja((-0.2, 0, 1.62), (2.0, 1.55, 0.06), color)                  # techo
-    for y in (-0.6, 0.6):
-        m.caja((2.0, y, 0.82), (0.04, 0.3, 0.16), FARO)
+            m.rueda((x, y, 0.33), 0.33, 0.22)
+    m.caja((0, 0, 0.66), (4.1, 1.75, 0.56), color)                     # carrocería
+    m.prisma((-0.25, 0, 0.94), 2.3, 1.25, 1.66, 1.42, 0.52, VIDRIO, adelanto=-0.1)  # cabina vidriada
+    m.prisma((-0.35, 0, 1.45), 1.27, 1.2, 1.44, 1.38, 0.04, color)    # techo
+    for x in (-0.95, 0.5):                                             # parantes
+        for y in (-0.78, 0.78):
+            m.caja((x, y, 1.18), (0.07, 0.06, 0.5), color)
+    m.caja((2.06, 0, 0.5), (0.08, 1.8, 0.2), RUEDA)                    # paragolpes
+    m.caja((-2.06, 0, 0.5), (0.08, 1.8, 0.2), RUEDA)
+    m.caja((2.07, 0, 0.72), (0.03, 0.6, 0.12), RUEDA)                  # parrilla
+    for y in (-0.62, 0.62):
+        m.caja((2.06, y, 0.78), (0.04, 0.34, 0.14), FARO)
+        m.caja((-2.06, y, 0.8), (0.04, 0.3, 0.14), 8)                  # luces traseras (rojo de la paleta)
+    for y in (-0.92, 0.92):
+        m.caja((0.62, y, 0.98), (0.1, 0.1, 0.08), color)               # espejos
     if volt:  # calcomanía en ambas puertas delanteras
         lleno = ((0, 0), (1, 0), (1, 1), (0, 1))
         borde = {c: ((0.02, 0.5), (0.03, 0.5), (0.03, 0.52), (0.02, 0.52)) for c in ("arriba", "abajo", "frente", "atras")}
         for y, cara in ((-0.885, "izq"), (0.885, "der")):
-            uvs = dict(borde); uvs[cara] = lleno if cara == "izq" else ((1, 0), (0, 0), (0, 1), (1, 1))
+            uvs = dict(borde); uvs[cara] = lleno  # v1.2: en los dos lados se lee al derecho
             m.caja((0.45, y, 0.78), (1.0, 0.02, 0.5), 0, tex="gtasu_volt.png", uvs_caras=uvs)
     return m
 
@@ -190,7 +233,7 @@ def camion(cabina, carga):
     m = Modelo()
     for x in (-2.4, -1.2, 2.3):
         for y in (-1.0, 1.0):
-            m.caja((x, y, 0.45), (0.9, 0.3, 0.9), RUEDA)
+            m.rueda((x, y, 0.45), 0.45, 0.3)
     m.caja((0, 0, 0.75), (7.4, 1.9, 0.3), RUEDA)                      # chasis
     m.caja((2.75, 0, 1.6), (1.9, 2.3, 1.9), cabina)                    # cabina
     m.caja((3.45, 0, 1.95), (0.5, 2.1, 0.9), VIDRIO)                   # parabrisas
@@ -204,18 +247,90 @@ def colectivo(tex):
     """Colectivo viejo: 11.5 x 2.5 x 3 m. Atlas: lado arriba, frente/trasera/techo abajo."""
     m = Modelo()
     lado = ((0, 0.5), (1, 0.5), (1, 1), (0, 1))
-    lado_inv = ((1, 0.5), (0, 0.5), (0, 1), (1, 1))
     frente = ((0, 0), (0.25, 0), (0.25, 0.5), (0, 0.5))
     trasera = ((0.25, 0), (0.5, 0), (0.5, 0.5), (0.25, 0.5))
     techo = ((0.5, 0), (0.7, 0), (0.7, 0.5), (0.5, 0.5))
     m.caja((0, 0, 1.85), (11.5, 2.5, 2.9), 0, tex=tex,
-           uvs_caras={"izq": lado, "der": lado_inv, "frente": frente, "atras": trasera,
+           uvs_caras={"izq": lado, "der": lado, "frente": frente, "atras": trasera,
                       "arriba": techo, "abajo": techo})
     rueda = {c: ((0.75, 0.05), (0.95, 0.05), (0.95, 0.45), (0.75, 0.45))
              for c in ("izq", "der", "frente", "atras", "arriba", "abajo")}
     for x in (-3.6, 3.4):
         for y in (-1.15, 1.15):
             m.caja((x, y, 0.5), (1.0, 0.35, 1.0), 0, tex=tex, uvs_caras=rueda)
+    return m
+
+
+# ------------------------------------------------------------------ cosas de la vereda (v1.2)
+def ronda_terere(silla, conservadora):
+    """Ronda de tereré en la vereda: sillas de plástico, conservadora con el termo y la guampa."""
+    m = Modelo()
+    for k, (x, y) in enumerate(((0.0, -0.75), (0.7, 0.1), (-0.7, 0.2))):
+        m.caja((x, y, 0.42), (0.46, 0.46, 0.05), silla)                    # asiento
+        m.caja((x - 0.2 if k else x, y if k else y - 0.2, 0.7), (0.06 if k else 0.46, 0.46 if k else 0.06, 0.55), silla)  # respaldo
+        for dx in (-0.19, 0.19):
+            for dy in (-0.19, 0.19):
+                m.caja((x + dx, y + dy, 0.2), (0.04, 0.04, 0.4), silla)    # patas
+    m.caja((0, 0, 0.2), (0.55, 0.38, 0.4), conservadora)                  # conservadora
+    m.caja((0, 0, 0.42), (0.57, 0.40, 0.05), 10)                          # tapa blanca
+    m.caja((0.1, 0, 0.62), (0.13, 0.13, 0.35), 13)                        # termo verde
+    m.caja((-0.12, 0.05, 0.52), (0.09, 0.09, 0.14), 23)                   # guampa
+    return m
+
+
+def sombrilla(color):
+    m = Modelo()
+    m.caja((0, 0, 1.1), (0.05, 0.05, 2.2), 36)                            # palo
+    m.prisma((0, 0, 2.05), 2.0, 0.15, 2.0, 0.15, 0.35, color)             # lona
+    m.caja((0, 0, 0.05), (0.4, 0.4, 0.1), 27)                             # base
+    m.caja((0.4, 0.2, 0.4), (0.9, 0.6, 0.05), 10)                         # mesita
+    m.caja((0.4, 0.2, 0.2), (0.05, 0.05, 0.4), 36)
+    for k, c in enumerate((13, 31, 8)):
+        m.caja((0.15 + 0.22 * k, 0.2, 0.52), (0.14, 0.14, 0.2), c)        # frascos de yuyos
+    return m
+
+
+def cajones_cerveza(color):
+    m = Modelo()
+    for k, (x, y, z) in enumerate(((0, 0, 0.15), (0.5, 0, 0.15), (0, 0.4, 0.15), (0.25, 0.2, 0.45), (0.5, 0.4, 0.15))):
+        m.caja((x, y, z), (0.45, 0.33, 0.3), color)
+        for bx in (-0.12, 0.0, 0.12):
+            m.caja((x + bx, y, z + 0.2), (0.06, 0.06, 0.12), 23)           # botellas
+    return m
+
+
+def bolsas_basura():
+    m = Modelo()
+    for x, y, t in ((0, 0, 0.55), (0.45, 0.1, 0.48), (0.2, 0.45, 0.5), (0.25, 0.2, 0.42)):
+        m.prisma((x, y, 0), t, t * 0.55, t, t * 0.55, t * 0.9, 11)        # bolsa negra
+        m.caja((x, y, t * 0.95), (0.08, 0.08, 0.1), 11)                   # nudo
+    m.caja((-0.5, 0.1, 0.45), (0.06, 0.06, 0.9), 36)                       # canasto de basura
+    m.caja((-0.5, 0.1, 0.95), (0.5, 0.5, 0.06), 36)
+    return m
+
+
+def parada():
+    """Parada de colectivo: caño con el cartel azul y un banquito de madera."""
+    m = Modelo()
+    m.caja((0, 0, 1.25), (0.07, 0.07, 2.5), 36)
+    m.caja((0, 0, 2.35), (0.04, 0.6, 0.4), 25)                            # cartel azul
+    m.caja((0.025, 0, 2.35), (0.01, 0.45, 0.08), 10)                      # franja blanca
+    m.caja((-0.6, 0, 0.45), (0.4, 1.6, 0.06), 23)                         # banco
+    for y in (-0.7, 0.7):
+        m.caja((-0.6, y, 0.22), (0.35, 0.06, 0.44), 36)
+    return m
+
+
+def moto_estacionada(color):
+    m = Modelo()
+    for x in (-0.65, 0.65):
+        m.rueda((x, 0, 0.29), 0.29, 0.12)
+    m.caja((0, 0, 0.6), (1.2, 0.3, 0.3), color)                           # cuerpo
+    m.caja((-0.15, 0, 0.82), (0.7, 0.28, 0.12), 27)                       # asiento
+    m.caja((0.62, 0, 0.9), (0.1, 0.6, 0.06), RUEDA)                       # manubrio
+    m.caja((0.62, 0, 0.75), (0.06, 0.08, 0.35), RUEDA)                    # horquilla
+    m.caja((0.7, 0, 0.88), (0.04, 0.16, 0.1), FARO)
+    m.caja((-0.75, 0, 0.75), (0.25, 0.32, 0.1), RUEDA)                    # parrilla trasera
     return m
 
 
@@ -253,6 +368,24 @@ def ida_y_vuelta(a, b, za, zb, vel, espera_a, espera_b):
     t += L / vel; keys.append((t, a.x, a.y, za, h_vuelta))
     keys.append((t + 0.01, a.x, a.y, za, h_ida))
     return keys
+
+
+def por_el_suelo(keys, z_suelo, paso=1.5):
+    """Agrega puntos intermedios cada `paso` metros a la altura real del suelo: si solo se
+    interpola entre los extremos, en calles con pendiente el vehículo cruza hundido."""
+    out = []
+    for k0, k1 in zip(keys, keys[1:]):
+        t0, x0, y0, _, h0 = k0
+        t1, x1, y1, _, _ = k1
+        L = math.hypot(x1 - x0, y1 - y0)
+        pasos = max(1, int(L / paso))
+        for s in range(pasos):
+            f = s / pasos
+            x, y = x0 + (x1 - x0) * f, y0 + (y1 - y0) * f
+            out.append((t0 + (t1 - t0) * f, x, y, z_suelo(Vector((x, y))) + 0.02, h0))
+    t, x, y, _, h = keys[-1]
+    out.append((t, x, y, z_suelo(Vector((x, y))) + 0.02, h))
+    return out
 
 
 # ------------------------------------------------------------------ generación
@@ -401,6 +534,8 @@ def generar(c):
                                 random.uniform(5, 12), random.uniform(1.0, 2.5))
             # vuelve marcha atrás: sin girar
             keys = [(t, x, y, z, keys[0][4]) for t, x, y, z, _ in keys]
+        if "z_suelo" in c:
+            keys = por_el_suelo(keys, c["z_suelo"])
         xml.append(objeto_xml("cruce_%d" % cruces, modelo, keys))
         cruces += 1
         if cruces >= 6:
@@ -519,4 +654,40 @@ def generar(c):
         xml.append(objeto_xml("moto_%d" % k, mod, keys, rot_lineal=True, extra=MOTO_CHOQUE))
         enjambre += 1
     resumen["motos_circulando"] = enjambre
+
+    # --- v1.2: cosas en las veredas (ronda de tereré, sombrilla de yuyos, cajones, basura, paradas,
+    # motos estacionadas). Azar propio para no cambiar el resto de la pista.
+    rv = random.Random(4242 + n)
+    vereda = {
+        "terere": [ronda_terere(s_, c_).exportar("gtasu_terere_%d" % k, carpeta, mats)
+                   for k, (s_, c_) in enumerate(((10, 9), (8, 9), (10, 8)))],
+        "sombrilla": [sombrilla(col).exportar("gtasu_sombrilla_%d" % k, carpeta, mats) for k, col in enumerate((8, 12, 9))],
+        "cajones": [cajones_cerveza(col).exportar("gtasu_cajones_%d" % k, carpeta, mats) for k, col in enumerate((8, 12))],
+        "basura": [bolsas_basura().exportar("gtasu_basura", carpeta, mats)],
+        "parada": [parada().exportar("gtasu_parada", carpeta, mats)],
+        "moto": [moto_estacionada(col).exportar("gtasu_moto_estacionada_%d" % k, carpeta, mats)
+                 for k, col in enumerate((24, 27, 25))],
+    }
+    obst = c.get("obstaculos", [])
+    en_tr = c.get("en_transversal")
+    puestos = []
+    cosas = 0
+    for lado in (1, -1):
+        s_m = rv.uniform(5, 20)
+        while s_m < total_m - 5:
+            i = int(s_m / PASO) % n
+            m = M[i]
+            tipo = rv.choice(["terere", "terere", "sombrilla", "cajones", "basura", "basura", "parada", "moto", "moto"])
+            fondo = 0.9 if tipo == "parada" else VEREDA - 1.1          # la parada va junto al cordón
+            p = m["p"] + lado * m["nrm"] * (m["w"] / 2 + fondo)
+            if (dist_idx(i, 0) > 25 / PASO and not (en_tr and en_tr(p, margen=VEREDA + 2))
+                    and all((p - q).length > 2.2 for q in obst + puestos)):
+                h = math.atan2(m["t"].y, m["t"].x) + (math.pi / 2 if tipo == "moto" else 0) + rv.uniform(-0.3, 0.3)
+                if tipo == "parada":
+                    h = math.atan2(-lado * m["nrm"].y, -lado * m["nrm"].x)  # el banco mira a la calle
+                xml.append(objeto_xml("vereda_%d" % cosas, rv.choice(vereda[tipo]), [(0, p.x, p.y, m["z"] + CORDON, h)]))
+                puestos.append(p)
+                cosas += 1
+            s_m += rv.uniform(14, 34)
+    resumen["cosas_en_veredas"] = cosas
     return xml, zonas_colectivo, resumen

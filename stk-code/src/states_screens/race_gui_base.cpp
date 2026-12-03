@@ -89,11 +89,11 @@ RaceGUIBase::RaceGUIBase()
         Log::error("RaceGuiBase", "Can't find 'notes.png' texture, aborting.");
     }
 
-    m_plunger_face = irr_driver->getTexture("plungerface.png");
+    m_plunger_face = irr_driver->getTexture("gtasu_sopapa.png");  // KartSuncion
     if (!m_plunger_face)
     {
         Log::error("RaceGuiBase",
-                   "Can't find 'plungerface.png' texture, aborting.");
+                   "Can't find 'gtasu_sopapa.png' texture, aborting.");
     }
 
     //read frame picture for icons in the mini map.

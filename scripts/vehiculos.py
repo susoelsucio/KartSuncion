@@ -254,11 +254,11 @@ VEHICULOS = {
     "bitz": {"nombre": "Mitã", "tipo": "light", "motor": "small", "L": 2.2, "W": 1.25, "r": 0.24,
              "color": "rojo", "masa": "*1.0", "camara": "*2.6", "rgb": "0.80 0.10 0.10"},
     "rash": {"nombre": "Karumbé", "tipo": "medium", "motor": "large", "L": 2.5, "W": 1.36, "r": 0.29,
-             "color": "plata", "masa": "*1.0", "camara": "*3.0", "rgb": "0.70 0.72 0.75"},
+             "color": "plata", "masa": "*1.0", "camara": "*3.0", "rgb": "0.70 0.72 0.75", "faros": (0.47, 0.69)},
     "jailux": {"nombre": "Mbarete", "tipo": "medium", "motor": "large", "L": 2.85, "W": 1.45, "r": 0.31,
-               "color": "azul", "masa": "*1.2", "camara": "*3.3", "rgb": "0.12 0.27 0.63"},
+               "color": "azul", "masa": "*1.2", "camara": "*3.3", "rgb": "0.12 0.27 0.63", "faros": (0.54, 0.72)},
     "colectivo": {"nombre": "Colectivo", "tipo": "heavy", "motor": "large", "L": 3.6, "W": 1.65, "r": 0.33,
-                  "color": "amarillo", "masa": "*1.3", "camara": "*4.0", "rgb": "0.95 0.80 0.15"},
+                  "color": "amarillo", "masa": "*1.3", "camara": "*4.0", "rgb": "0.95 0.80 0.15", "faros": (0.47, 0.60)},
 }
 
 
@@ -288,6 +288,14 @@ def racimo(m, c, yaw, n=5):
             m.barra(pts[k], pts[k + 1], 0.05 if 0 < k < seg - 1 else 0.042, col)
         m.barra(pts[-1], (pts[-1][0], pts[-1][1], pts[-1][2] + 0.02), 0.025, "cabo")  # punta
     m.barra(rot(0, -0.02, 0.0), rot(0, -0.06, -0.02), 0.06, "cabo", ancho=0.22)     # cabo del racimo
+
+
+def arco(m, x, yc, zc, R, color, grosor=0.07, ancho=0.10, seg=7):
+    """Pasaruedas: medio aro de R alrededor de la rueda (centro yc, zc), en el costado x."""
+    pts = [(x, yc + R * math.cos(math.radians(a)), zc + R * math.sin(math.radians(a)))
+           for a in [-8 + 196 * k / seg for k in range(seg + 1)]]
+    for p0, p1 in zip(pts, pts[1:]):
+        m.barra(p0, p1, grosor, color, ancho=ancho)
 
 
 def carroceria(clave, v, info_chofer):
@@ -334,64 +342,138 @@ def carroceria(clave, v, info_chofer):
                 m.caja((s_ * (h + 0.003), y_, zb + 0.24), (0.01, 0.62, 0.01), "gris")         # línea de puertas
         asiento = (-W * 0.2, -0.22, zb + 0.08)
     elif clave == "rash":
-        z0, z1 = r * 0.9, r * 0.9 + 0.5
-        m.caja((0, 0, (z0 + z1) / 2), (W, L, z1 - z0), col)
-        m.caja((0, -0.2, z1 + 0.55), (W * 0.94, 1.6, 0.07), col)
-        for x in (-W * 0.44, W * 0.44):
-            for y in (0.58, -0.98):
-                m.caja((x, y, z1 + 0.27), (0.07, 0.08, 0.54), col)
-        m.caja((0, -0.2, z1 + 0.62), (W * 0.7, 1.2, 0.04), "negro")                    # barras de techo
-        m.cilindro_y((0, yr - 0.09, z1 + 0.05), 0.26, 0.16, "negro")                   # rueda de auxilio, de pie en el portón
-        m.cilindro_y((0, yr - 0.10, z1 + 0.05), 0.15, 0.17, "llanta", seg=10)            # llanta
-        m.caja((0, yr - 0.005, z1 + 0.05), (0.12, 0.02, 0.12), "gris")                   # soporte
-        asiento = (-W * 0.21, 0.05, z0 + 0.12)
+        # SUV chico de 5 puertas (v1.2): alto, trompa corta, cintura alta, plásticos negros en los
+        # pasaruedas y abajo, barras de techo, portón vertical con la rueda de auxilio enfundada
+        h, zb, zc, zt = W / 2, 0.24, 0.90, 1.46
+        wz = L / 2 - r - 0.18
+        m.loft([(yr, h * 0.93, zb + 0.06, zc, 0.10), (yr + 0.05, h, zb, zc + 0.02, 0.12), (0.50, h, zb, zc, 0.12),
+                (0.66, h * 0.99, zb, zc - 0.04, 0.12), (yf - 0.14, h * 0.95, zb + 0.02, zc - 0.12, 0.12),
+                (yf - 0.03, h * 0.88, zb + 0.06, zc - 0.17, 0.10), (yf, h * 0.78, zb + 0.12, zc - 0.22, 0.06)], col)
+        m.loft([(yr + 0.04, h * 0.86, zt - 0.07, zt, 0.05), (yr + 0.10, h * 0.88, zt - 0.07, zt + 0.01, 0.05),
+                (0.28, h * 0.88, zt - 0.07, zt + 0.01, 0.05), (0.36, h * 0.82, zt - 0.08, zt - 0.01, 0.04)], col)
+        for s_ in (-1, 1):
+            xb, xr = s_ * h * 0.95, s_ * h * 0.86
+            m.barra((xb, 0.64, zc - 0.03), (xr, 0.34, zt - 0.04), 0.07, col)                        # parante A
+            m.barra((xb, -0.12, zc), (xr, -0.12, zt - 0.04), 0.08, "negro")                          # parante B
+            m.barra((xb, -0.70, zc), (xr, -0.70, zt - 0.04), 0.08, col)                              # parante C
+            m.barra((s_ * h * 0.93, yr + 0.05, zc), (xr, yr + 0.08, zt - 0.04), 0.10, col, ancho=0.14)  # parante D
+            m.panel([(s_ * h * 0.96, yr + 0.10, zc + 0.01), (s_ * h * 0.96, -0.74, zc + 0.01),
+                     (s_ * h * 0.87, -0.74, zt - 0.05), (s_ * h * 0.87, yr + 0.12, zt - 0.05)], "vidrio")  # ventanita fija
+            m.barra((s_ * h * 0.70, yr + 0.12, zt + 0.07), (s_ * h * 0.70, 0.26, zt + 0.07), 0.04, "negro", ancho=0.05)
+            for y_ in (yr + 0.14, 0.24):
+                m.caja((s_ * h * 0.70, y_, zt + 0.035), (0.05, 0.06, 0.07), "negro")                # barras de techo
+            for yc in (wz, -wz):
+                arco(m, s_ * (h + 0.015), yc, r, r + 0.07, "negro")                                  # pasaruedas
+            m.caja((s_ * (h + 0.01), 0, zb + 0.07), (0.03, 2 * wz - 2 * (r + 0.07), 0.14), "negro")  # zócalo
+            for y_ in (0.62, -0.12, -0.72):
+                m.caja((s_ * (h + 0.004), y_, (zb + zc) / 2 + 0.08), (0.01, 0.012, zc - zb - 0.25), "gris")  # puertas
+            for y_ in (0.22, -0.44):
+                m.caja((s_ * (h + 0.006), y_, zc - 0.12), (0.012, 0.10, 0.025), "negro")             # manijas
+            m.caja((s_ * (h + 0.06), 0.56, zc + 0.05), (0.09, 0.07, 0.07), col)                      # espejos
+            m.barra((s_ * h * 0.40, yf - 0.01, zc - 0.26), (s_ * h * 0.86, yf - 0.15, zc - 0.15), 0.11, "faro", ancho=0.10)  # faros
+            m.caja((s_ * h * 0.84, yr - 0.005, zc - 0.17), (0.15, 0.03, 0.26), "luz_roja")          # luces traseras
+            m.caja((s_ * h * 0.62, yf + 0.01, zb + 0.15), (0.10, 0.03, 0.06), "faro")               # antinieblas
+        m.panel([(-h * 0.92, 0.64, zc - 0.025), (h * 0.92, 0.64, zc - 0.025), (h * 0.84, 0.35, zt - 0.03), (-h * 0.84, 0.35, zt - 0.03)], "vidrio")
+        m.panel([(-h * 0.80, yr - 0.002, zc + 0.04), (h * 0.80, yr - 0.002, zc + 0.04), (h * 0.76, yr + 0.06, zt - 0.05), (-h * 0.76, yr + 0.06, zt - 0.05)], "vidrio")
+        m.caja((0, yf + 0.005, zc - 0.28), (W * 0.40, 0.03, 0.12), "negro")                          # parrilla
+        m.caja((0, yf + 0.02, zc - 0.245), (W * 0.40, 0.01, 0.02), "llanta")                         # filete cromado
+        m.caja((0, yf, zb + 0.10), (W * 0.96, 0.08, 0.17), "negro")                                  # paragolpes
+        m.caja((0, yr - 0.01, zb + 0.10), (W * 0.96, 0.08, 0.17), "negro")
+        m.caja((0, yr - 0.02, zb + 0.29), (W * 0.34, 0.02, 0.10), "gris")                            # patente
+        m.cilindro_y((0, yr - 0.10, 0.62), 0.27, 0.17, "negro")                                      # rueda de auxilio
+        m.cilindro_y((0, yr - 0.11, 0.62), 0.18, 0.17, col, seg=12)                                  # funda
+        asiento = (-W * 0.21, 0.05, r * 0.9 + 0.12)
     elif clave == "jailux":
-        z0, z1 = r * 0.9, r * 0.9 + 0.5
-        m.caja((0, 0.55, (z0 + z1) / 2), (W, L - 1.1, z1 - z0), col)                  # trompa y cabina
-        m.caja((0, -0.85, z0 + 0.06), (W, 1.15, 0.12), "gris")                          # piso de la caja
-        for x in (-W / 2 + 0.04, W / 2 - 0.04):
-            m.caja((x, -0.85, z0 + 0.28), (0.08, 1.15, 0.44), col)                     # barandas
-        m.caja((0, yr + 0.04, z0 + 0.28), (W, 0.08, 0.44), col)                        # compuerta
-        m.caja((0, -0.25, z1 + 0.28), (W, 0.08, 0.56), col)                            # pared trasera de la cabina
-        m.caja((0, 0.22, z1 + 0.55), (W * 0.94, 0.95, 0.07), col)
-        for x in (-W * 0.44, W * 0.44):
-            m.caja((x, 0.68, z1 + 0.27), (0.07, 0.08, 0.54), col)
-        m.caja((0, yf + 0.03, z0 + 0.18), (W * 1.02, 0.1, 0.16), "negro")              # paragolpes
+        # camioneta doble cabina (v1.2): trompa alta y cuadrada, parrilla grande cromada,
+        # pasaruedas anchos, estribos, caja de carga con bananas para el mercado
+        h, zb, zc, zt = W / 2, 0.27, 0.95, 1.50
+        wz = L / 2 - r - 0.18
+        yc0 = -0.42                                                                   # fin de la cabina
+        m.loft([(yc0, h, zb, zc, 0.10), (0.70, h, zb, zc, 0.12), (0.82, h * 0.99, zb, zc - 0.04, 0.12),
+                (yf - 0.10, h * 0.97, zb, zc - 0.08, 0.12), (yf - 0.02, h * 0.94, zb + 0.03, zc - 0.10, 0.08),
+                (yf, h * 0.90, zb + 0.06, zc - 0.13, 0.05)], col)
+        m.loft([(yc0 + 0.02, h * 0.88, zt - 0.07, zt, 0.05), (0.26, h * 0.88, zt - 0.07, zt + 0.01, 0.05),
+                (0.34, h * 0.83, zt - 0.08, zt - 0.01, 0.04)], col)
+        for s_ in (-1, 1):
+            xb, xr = s_ * h * 0.95, s_ * h * 0.87
+            m.barra((xb, 0.80, zc - 0.05), (xr, 0.33, zt - 0.04), 0.07, col)                         # parante A
+            m.barra((xb, -0.02, zc), (xr, -0.02, zt - 0.04), 0.08, "negro")                           # parante B
+            m.barra((s_ * h * 0.94, yc0 + 0.04, zc), (xr, yc0 + 0.05, zt - 0.04), 0.10, col, ancho=0.12)  # parante C
+            m.caja((s_ * (h - 0.035), (yr + yc0) / 2, (zb + zc) / 2), (0.07, yc0 - yr, zc - zb), col)  # barandas
+            m.caja((s_ * (h - 0.035), (yr + yc0) / 2, zc + 0.01), (0.08, yc0 - yr, 0.025), "negro")   # tapa baranda
+            for yc in (wz, -wz):
+                arco(m, s_ * (h + 0.02), yc, r, r + 0.08, "negro", grosor=0.08, ancho=0.12)          # pasaruedas
+            m.caja((s_ * (h + 0.06), 0.0, zb + 0.01), (0.12, 2 * wz - 2 * (r + 0.1), 0.04), "negro")  # estribo
+            for y_ in (0.70, -0.02, yc0 + 0.03):
+                m.caja((s_ * (h + 0.004), y_, (zb + zc) / 2 + 0.06), (0.01, 0.012, zc - zb - 0.2), "gris")  # puertas
+            for y_ in (0.30, -0.36):
+                m.caja((s_ * (h + 0.006), y_, zc - 0.12), (0.012, 0.10, 0.025), "llanta")            # manijas
+            m.caja((s_ * (h + 0.07), 0.68, zc + 0.06), (0.10, 0.07, 0.09), "negro")                  # espejos
+            m.barra((s_ * h * 0.58, yf + 0.005, zc - 0.25), (s_ * h * 0.90, yf - 0.10, zc - 0.20), 0.11, "faro", ancho=0.10)  # faros
+            m.caja((s_ * (h - 0.04), yr - 0.005, zc - 0.20), (0.09, 0.03, 0.30), "luz_roja")         # luces traseras
+        m.panel([(-h * 0.92, 0.80, zc - 0.045), (h * 0.92, 0.80, zc - 0.045), (h * 0.85, 0.34, zt - 0.03), (-h * 0.85, 0.34, zt - 0.03)], "vidrio")
+        m.caja((0, yf + 0.01, zc - 0.31), (W * 0.52, 0.03, 0.26), "negro")                           # parrilla
+        for k_ in range(3):
+            m.caja((0, yf + 0.03, zc - 0.40 + 0.09 * k_), (W * 0.50, 0.012, 0.022), "llanta")         # barras cromadas
+        m.caja((0, yf + 0.03, zc - 0.18), (W * 0.54, 0.02, 0.03), "llanta")
+        m.caja((0, yf + 0.02, zb + 0.10), (W * 1.02, 0.12, 0.20), "gris")                            # paragolpes
+        m.caja((0, yf - 0.05, zb - 0.06), (W * 0.50, 0.20, 0.04), "negro")                           # cubrecárter
+        m.caja((0, (yr + yc0) / 2, 0.50), (W - 0.12, yc0 - yr, 0.06), "gris")                         # piso de la caja
+        m.caja((0, yr + 0.035, (zb + zc) / 2), (W, 0.07, zc - zb), col)                              # compuerta
+        m.caja((0, yr - 0.01, zb + 0.06), (W * 1.0, 0.08, 0.12), "gris")                             # paragolpes trasero
+        m.caja((0, yr, zc - 0.20), (W * 0.30, 0.02, 0.06), "llanta")                                 # manija compuerta
         # carga: bananas para el mercado (racimos apilados y un cajón)
-        zc = z0 + 0.12
-        m.caja((W * 0.24, -1.12, zc + 0.14), (0.5, 0.42, 0.28), "madera")              # cajón
+        zc_ = 0.53
+        m.caja((W * 0.24, -1.12, zc_ + 0.14), (0.5, 0.42, 0.28), "madera")                           # cajón
         for x_ in (W * 0.08, W * 0.40):
-            m.caja((x_, -1.12, zc + 0.29), (0.04, 0.42, 0.02), "cabo")                # listones
-        pila = [(-W * 0.22, -0.55, zc, 0.3), (-W * 0.22, -0.95, zc, -0.2), (-W * 0.18, -1.25, zc, 0.9),
-                (W * 0.20, -0.58, zc, -0.4), (W * 0.24, -1.12, zc + 0.28, 0.2), (W * 0.05, -0.90, zc, 1.9),
-                (-W * 0.10, -0.78, zc + 0.14, 1.4), (W * 0.05, -0.62, zc + 0.13, 2.6), (-W * 0.20, -1.10, zc + 0.13, -1.1),
-                (W * 0.18, -0.85, zc + 0.15, 0.7), (-W * 0.05, -1.00, zc + 0.27, 2.2), (W * 0.02, -0.70, zc + 0.28, -0.6),
-                (-W * 0.25, -0.70, zc + 0.27, 1.0), (W * 0.22, -1.10, zc + 0.42, -1.3), (-W * 0.02, -0.85, zc + 0.40, 0.4)]
+            m.caja((x_, -1.12, zc_ + 0.29), (0.04, 0.42, 0.02), "cabo")                             # listones
+        pila = [(-W * 0.22, -0.60, zc_, 0.3), (-W * 0.22, -0.95, zc_, -0.2), (-W * 0.18, -1.22, zc_, 0.9),
+                (W * 0.20, -0.62, zc_, -0.4), (W * 0.24, -1.12, zc_ + 0.28, 0.2), (W * 0.05, -0.90, zc_, 1.9),
+                (-W * 0.10, -0.78, zc_ + 0.14, 1.4), (W * 0.05, -0.64, zc_ + 0.13, 2.6), (-W * 0.20, -1.10, zc_ + 0.13, -1.1),
+                (W * 0.18, -0.85, zc_ + 0.15, 0.7), (-W * 0.05, -1.00, zc_ + 0.27, 2.2), (W * 0.02, -0.72, zc_ + 0.28, -0.6),
+                (-W * 0.25, -0.72, zc_ + 0.27, 1.0), (W * 0.22, -1.10, zc_ + 0.42, -1.3), (-W * 0.02, -0.85, zc_ + 0.40, 0.4)]
         for (x_, y_, z_, g_) in pila:
             racimo(m, (x_, y_, z_), g_)
-        asiento = (-W * 0.21, 0.15, z0 + 0.12)
-    else:  # colectivo: cajón alto con los colores de la línea
+        asiento = (-W * 0.21, 0.15, r * 0.9 + 0.12)
+    else:  # colectivo (v1.2): frente plano con parabrisas partido, cartel de línea encendido y "orejas"
         z0, z1 = r * 0.9, r * 0.9 + 1.55
+        h = W / 2
+        yfc = yf - 0.78                                                              # comienzo de la cabina
         atlas = "gtasu_colectivo_1.png"
         lado = ((0, 0.5), (1, 0.5), (1, 1), (0, 1))
-        m.caja((0, -0.25, (z0 + z1) / 2), (W, L - 0.5, z1 - z0), col, tex=atlas,
-               uvs={"izq": lado, "der": ((1, 0.5), (0, 0.5), (0, 1), (1, 1)),
+        m.caja((0, (yr + yfc) / 2, (z0 + z1) / 2), (W, yfc - yr, z1 - z0), col, tex=atlas,
+               uvs={"izq": lado, "der": lado,  # v1.2: el número ya no se lee al revés
                     "atras": ((0.25, 0), (0.5, 0), (0.5, 0.5), (0.25, 0.5)),
                     "arriba": ((0.5, 0), (0.7, 0), (0.7, 0.5), (0.5, 0.5)),
                     "frente": ((0.5, 0), (0.7, 0), (0.7, 0.5), (0.5, 0.5)),
                     "abajo": ((0.5, 0), (0.7, 0), (0.7, 0.5), (0.5, 0.5))})
-        m.caja((0, yf - 0.25, z0 + 0.3), (W, 0.5, 0.6), col)                            # trompa baja
-        m.caja((0, yf - 0.25, z1 - 0.04), (W, 0.5, 0.08), col)                          # techo de la cabina
-        for x in (-W * 0.46, W * 0.46):
-            m.caja((x, yf - 0.05, (z0 + 0.6 + z1) / 2), (0.08, 0.08, z1 - z0 - 0.6), col)  # parantes del frente
-        m.caja((0, yf + 0.01, z0 + 0.42), (W * 0.6, 0.02, 0.14), "negro")               # parrilla
-        m.caja((0, yf + 0.01, z1 - 0.16), (W * 0.5, 0.02, 0.14), "negro")               # cartel de línea
-        asiento = (-W * 0.24, yf - 0.62, z0 + 0.62)
-    # faros y luces traseras
-    zf = r * 0.9 + 0.25
-    for s in (-1, 1) if clave != "bitz" else ():
-        m.caja((s * W * 0.33, yf + 0.005, zf), (0.18, 0.02, 0.1), "faro")
-        m.caja((s * W * 0.38, yr - 0.005, zf), (0.14, 0.02, 0.1), "luz_roja")
+        zv = z0 + 0.74                                                               # base de las ventanillas
+        m.loft([(yfc - 0.02, h, z0, zv + 0.04, 0.06), (yf - 0.06, h, z0, zv, 0.10), (yf, h * 0.97, z0 + 0.03, zv - 0.04, 0.08)], col)
+        m.loft([(yfc - 0.02, h, z1 - 0.14, z1, 0.06), (yf - 0.10, h, z1 - 0.14, z1 - 0.01, 0.08),
+                (yf - 0.04, h * 0.97, z1 - 0.30, z1 - 0.04, 0.10)], col)                          # techo de la cabina
+        for s_ in (-1, 1):
+            m.barra((s_ * h * 0.95, yf - 0.03, zv - 0.02), (s_ * h * 0.95, yf - 0.08, z1 - 0.14), 0.09, col)   # parantes
+            m.barra((s_ * h * 0.97, yfc + 0.02, zv), (s_ * h * 0.97, yfc + 0.02, z1 - 0.1), 0.08, col)          # puerta
+            m.panel([(s_ * 0.025, yf - 0.025, zv - 0.01), (s_ * h * 0.91, yf - 0.025, zv - 0.01),
+                     (s_ * h * 0.91, yf - 0.075, z1 - 0.30), (s_ * 0.025, yf - 0.075, z1 - 0.30)], "vidrio")  # parabrisas
+            for k_ in (0, 1):
+                xx = s_ * h * (0.42 + 0.30 * k_)
+                m.cilindro_y((xx, yf + 0.01, z0 + 0.30), 0.075, 0.04, "faro", seg=10)              # faros redondos
+            m.caja((s_ * h * 0.80, yr - 0.005, z0 + 0.30), (0.14, 0.03, 0.22), "luz_roja")          # luces traseras
+            m.barra((s_ * h * 0.98, yf - 0.12, z1 - 0.22), (s_ * (h + 0.16), yf + 0.14, z1 - 0.34), 0.03, "negro")  # oreja
+            m.caja((s_ * (h + 0.16), yf + 0.14, z1 - 0.52), (0.05, 0.12, 0.30), "negro")              # espejo
+            for yc in (L / 2 - r - 0.18, -L / 2 + r + 0.18):
+                arco(m, s_ * (h + 0.01), yc, r, r + 0.07, "gris")                                    # pasaruedas
+        m.barra((0, yf - 0.03, zv - 0.02), (0, yf - 0.08, z1 - 0.30), 0.04, "negro")                # parante central
+        m.caja((0, yf - 0.025, z1 - 0.17), (W * 0.80, 0.03, 0.17), "negro")                          # marco del cartel
+        m.caja((0, yf - 0.005, z1 - 0.17), (W * 0.68, 0.02, 0.11), "faro")                          # cartel de línea encendido
+        m.caja((0, yf + 0.01, z0 + 0.48), (W * 0.40, 0.03, 0.18), "negro")                          # parrilla
+        for k_ in range(3):
+            m.caja((0, yf + 0.025, z0 + 0.42 + 0.06 * k_), (W * 0.38, 0.01, 0.015), "gris")
+        m.caja((0, yf + 0.03, z0 + 0.08), (W * 1.02, 0.10, 0.16), "negro")                          # paragolpes
+        m.caja((0, yr - 0.03, z0 + 0.08), (W * 1.02, 0.08, 0.16), "negro")
+        m.caja((0, (yr + yfc) / 2, z1 + 0.04), (W * 0.30, 0.40, 0.08), "gris")                        # escotilla del techo
+        asiento = (-W * 0.24, yf - 0.55, z0 + 0.62)
     # volante y asiento
     ax, ay, az = asiento
     m.caja((ax, ay - 0.08, az + 0.18), (0.42, 0.12, 0.42), "asiento")
@@ -404,7 +486,12 @@ def rueda(v):
     m = M()
     ancho = 0.2 if v["L"] < 3 else 0.24
     m.cilindro_x((0, 0, 0), v["r"], ancho, "negro", seg=14, color_tapa="negro")
-    m.cilindro_x((0, 0, 0), v["r"] * 0.55, ancho + 0.02, "llanta", seg=10)       # llanta
+    m.cilindro_x((0, 0, 0), v["r"] * 0.62, ancho + 0.02, "llanta", seg=14)       # llanta
+    m.cilindro_x((0, 0, 0), v["r"] * 0.50, ancho + 0.03, "gris", seg=14)         # fondo de la llanta
+    for k in range(5):                                                           # rayos
+        a = 2 * math.pi * k / 5
+        m.barra((0, 0, 0), (0, v["r"] * 0.56 * math.cos(a), v["r"] * 0.56 * math.sin(a)), 0.06, "llanta", ancho=ancho + 0.05)
+    m.cilindro_x((0, 0, 0), v["r"] * 0.16, ancho + 0.07, "llanta", seg=8)        # maza
     return m
 
 
@@ -444,9 +531,9 @@ def haz(v, carpeta, mats_haz):
         f = m.bm.faces.new([m.bm.verts.new(esq[k]) for k in orden]); f.material_index = 0
         for lp, k in zip(f.loops, orden):
             lp[m.uvl].uv = uvs[k]
-    zf = r * 0.9 + 0.25
+    fx_, zf = v.get("faros", (W * 0.33, r * 0.9 + 0.25))
     for sx in (-1, 1):
-        m.caja((sx * W * 0.33, yf + 0.02, zf), (0.2, 0.03, 0.11), "faro", tex="gtasu_faro_on.png",
+        m.caja((sx * fx_, yf + 0.02, zf), (0.2, 0.03, 0.11), "faro", tex="gtasu_faro_on.png",
                uvs={k: ((0.5, 0.5),) * 4 for k in ("abajo", "arriba", "atras", "frente", "izq", "der")})
     return m
 
@@ -495,7 +582,7 @@ def sombra(ruta, W, L):
 def icono(objs, ruta):
     sc = bpy.context.scene
     sc.render.engine = "CYCLES"; sc.cycles.samples = 16; sc.cycles.use_denoising = False
-    sc.render.resolution_x = sc.render.resolution_y = 256
+    sc.render.resolution_x = sc.render.resolution_y = int(os.environ.get("ICONO_TAM", 256))
     sc.render.film_transparent = True
     if not sc.world:
         sc.world = bpy.data.worlds.new("w")

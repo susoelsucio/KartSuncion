@@ -8,6 +8,27 @@ Las versiones se numeran **MAYOR.MENOR.ARREGLO**:
 
 El número vive en el archivo `VERSION` y se ve en el título de la ventana del juego.
 
+## 1.2.0 — 3 de diciembre de 2026
+
+Vehículos más parecidos a los de verdad y calles con más vida.
+
+- **Karumbé:** ahora es una camioneta chica de 5 puertas, con cabina cerrada, plásticos negros
+  en los pasaruedas, barras de techo y la rueda de auxilio enfundada en el portón.
+- **Mbarete:** camioneta doble cabina con trompa alta, parrilla cromada, pasaruedas anchos y
+  estribos; las bananas siguen en la caja.
+- **Colectivo:** frente plano con parabrisas partido, cartel de línea encendido, faros redondos
+  y espejos tipo "orejas". El número de la línea ya no se lee al revés.
+- **Ruedas** con llantas de rayos en todos los vehículos.
+- **Tránsito de las pistas:** autos con cabina inclinada y ruedas redondas; motos, motocarros
+  y camiones también con ruedas redondas. Las calcomanías Volt se leen bien en los dos lados.
+- **Arreglo:** los vehículos que cruzan en las esquinas ya no pasan hundidos en el suelo en
+  las calles con pendiente.
+- **Locales:** persianas metálicas pintadas (algunas con "NO ESTACIONAR") y portones de chapa.
+  La panadería pasó a ser otra lomitería, que en Asunción hay muchas más.
+- **Veredas:** rondas de tereré con sillas de plástico y conservadora, sombrillas de yuyos,
+  cajones de cerveza, bolsas de basura, paradas de colectivo y motos estacionadas.
+- La sopapa en la cara muestra a Kapi'yva en vez del pingüino de SuperTuxKart.
+
 ## 1.1.0 — 3 de diciembre de 2026
 
 Mejora gráfica.

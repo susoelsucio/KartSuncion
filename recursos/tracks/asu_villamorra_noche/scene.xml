@@ -349,235 +349,699 @@
   <object type="movable" id="estacionado_20" xyz="180.39 2.93 88.41" hpr="0.0 -173.8 0.0" scale="1.00 1.00 1.00" shape="box" mass="550" linear-damping="0.35" angular-damping="0.6" friction="0.9" model="gtasu_auto_1.spm" skeletal-animation="false"/>
   <object type="movable" id="estacionado_21" xyz="92.28 2.15 86.43" hpr="0.0 -354.9 0.0" scale="1.00 1.00 1.00" shape="box" mass="550" linear-damping="0.35" angular-damping="0.6" friction="0.9" model="gtasu_auto_0.spm" skeletal-animation="false"/>
   <object type="movable" id="estacionado_22" xyz="32.93 1.56 104.97" hpr="0.0 -170.3 0.0" scale="1.00 1.00 1.00" shape="box" mass="550" linear-damping="0.35" angular-damping="0.6" friction="0.9" model="gtasu_auto_6.spm" skeletal-animation="false"/>
-  <object id="cruce_0" type="animation" xyz="157.29 7.89 -159.82" hpr="0.0 -70.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_motocarro_2.spm" skeletal-animation="false">
+  <object id="cruce_0" type="animation" xyz="157.29 8.00 -159.82" hpr="0.0 -70.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_motocarro_2.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 157.288"/>
       <p c="156.679 157.288"/>
+      <p c="163.365 157.901"/>
+      <p c="170.050 158.514"/>
+      <p c="176.735 159.126"/>
+      <p c="183.421 159.739"/>
       <p c="190.106 160.352"/>
       <p c="190.356 160.352"/>
       <p c="228.876 160.352"/>
+      <p c="235.562 159.739"/>
+      <p c="242.247 159.126"/>
+      <p c="248.933 158.514"/>
+      <p c="255.618 157.901"/>
       <p c="262.303 157.288"/>
       <p c="262.553 157.288"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 -159.819"/>
       <p c="156.679 -159.819"/>
+      <p c="163.365 -158.140"/>
+      <p c="170.050 -156.460"/>
+      <p c="176.735 -154.781"/>
+      <p c="183.421 -153.102"/>
       <p c="190.106 -151.423"/>
       <p c="190.356 -151.423"/>
       <p c="228.876 -151.423"/>
+      <p c="235.562 -153.102"/>
+      <p c="242.247 -154.781"/>
+      <p c="248.933 -156.460"/>
+      <p c="255.618 -158.140"/>
       <p c="262.303 -159.819"/>
       <p c="262.553 -159.819"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 7.888"/>
-      <p c="156.679 7.888"/>
-      <p c="190.106 7.187"/>
-      <p c="190.356 7.187"/>
-      <p c="228.876 7.187"/>
-      <p c="262.303 7.888"/>
-      <p c="262.553 7.888"/>
+      <p c="1.000 8.004"/>
+      <p c="156.679 8.004"/>
+      <p c="163.365 7.793"/>
+      <p c="170.050 7.582"/>
+      <p c="176.735 7.371"/>
+      <p c="183.421 7.303"/>
+      <p c="190.106 7.279"/>
+      <p c="190.356 7.279"/>
+      <p c="228.876 7.279"/>
+      <p c="235.562 7.303"/>
+      <p c="242.247 7.371"/>
+      <p c="248.933 7.582"/>
+      <p c="255.618 7.793"/>
+      <p c="262.303 8.004"/>
+      <p c="262.553 8.004"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 -69.952"/>
       <p c="156.679 -69.952"/>
+      <p c="163.365 -69.952"/>
+      <p c="170.050 -69.952"/>
+      <p c="176.735 -69.952"/>
+      <p c="183.421 -69.952"/>
       <p c="190.106 -69.952"/>
       <p c="190.356 -69.952"/>
       <p c="228.876 -69.952"/>
+      <p c="235.562 -69.952"/>
+      <p c="242.247 -69.952"/>
+      <p c="248.933 -69.952"/>
+      <p c="255.618 -69.952"/>
       <p c="262.303 -69.952"/>
       <p c="262.553 -69.952"/>
     </curve>
   </object>
-  <object id="cruce_1" type="animation" xyz="42.84 8.93 -202.40" hpr="0.0 -155.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_0.spm" skeletal-animation="false">
+  <object id="cruce_1" type="animation" xyz="42.84 9.02 -202.40" hpr="0.0 -155.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_0.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 42.835"/>
       <p c="202.787 42.835"/>
+      <p c="208.385 41.343"/>
+      <p c="213.983 39.851"/>
+      <p c="219.581 38.358"/>
+      <p c="225.179 36.866"/>
       <p c="230.778 35.374"/>
       <p c="231.028 35.374"/>
       <p c="256.567 35.374"/>
+      <p c="262.165 36.866"/>
+      <p c="267.763 38.358"/>
+      <p c="273.362 39.851"/>
+      <p c="278.960 41.343"/>
       <p c="284.558 42.835"/>
       <p c="284.808 42.835"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 -202.403"/>
       <p c="202.787 -202.403"/>
+      <p c="208.385 -201.711"/>
+      <p c="213.983 -201.019"/>
+      <p c="219.581 -200.326"/>
+      <p c="225.179 -199.634"/>
       <p c="230.778 -198.941"/>
       <p c="231.028 -198.941"/>
       <p c="256.567 -198.941"/>
+      <p c="262.165 -199.634"/>
+      <p c="267.763 -200.326"/>
+      <p c="273.362 -201.019"/>
+      <p c="278.960 -201.711"/>
       <p c="284.558 -202.403"/>
       <p c="284.808 -202.403"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 8.932"/>
-      <p c="202.787 8.932"/>
-      <p c="230.778 8.932"/>
-      <p c="231.028 8.932"/>
-      <p c="256.567 8.932"/>
-      <p c="284.558 8.932"/>
-      <p c="284.808 8.932"/>
+      <p c="1.000 9.017"/>
+      <p c="202.787 9.017"/>
+      <p c="208.385 9.017"/>
+      <p c="213.983 9.017"/>
+      <p c="219.581 9.017"/>
+      <p c="225.179 9.017"/>
+      <p c="230.778 8.991"/>
+      <p c="231.028 8.991"/>
+      <p c="256.567 8.991"/>
+      <p c="262.165 9.017"/>
+      <p c="267.763 9.017"/>
+      <p c="273.362 9.017"/>
+      <p c="278.960 9.017"/>
+      <p c="284.558 9.017"/>
+      <p c="284.808 9.017"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 -155.108"/>
       <p c="202.787 -155.108"/>
+      <p c="208.385 -155.108"/>
+      <p c="213.983 -155.108"/>
+      <p c="219.581 -155.108"/>
+      <p c="225.179 -155.108"/>
       <p c="230.778 -155.108"/>
       <p c="231.028 -155.108"/>
       <p c="256.567 -155.108"/>
+      <p c="262.165 -155.108"/>
+      <p c="267.763 -155.108"/>
+      <p c="273.362 -155.108"/>
+      <p c="278.960 -155.108"/>
       <p c="284.558 -155.108"/>
       <p c="284.808 -155.108"/>
     </curve>
   </object>
-  <object id="cruce_2" type="animation" xyz="-140.14 2.59 -98.55" hpr="0.0 120.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_auto_4.spm" skeletal-animation="false">
+  <object id="cruce_2" type="animation" xyz="-140.14 2.64 -98.55" hpr="0.0 120.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_auto_4.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 -140.136"/>
       <p c="248.097 -140.136"/>
+      <p c="252.324 -140.902"/>
+      <p c="256.551 -141.667"/>
+      <p c="260.777 -142.432"/>
+      <p c="265.004 -143.198"/>
+      <p c="269.231 -143.963"/>
+      <p c="273.457 -144.728"/>
+      <p c="277.684 -145.494"/>
+      <p c="281.911 -146.259"/>
+      <p c="286.137 -147.024"/>
+      <p c="290.364 -147.790"/>
+      <p c="294.591 -148.555"/>
+      <p c="298.817 -149.320"/>
+      <p c="303.044 -150.085"/>
+      <p c="307.270 -150.851"/>
+      <p c="311.497 -151.616"/>
+      <p c="315.724 -152.381"/>
+      <p c="319.950 -153.147"/>
+      <p c="324.177 -153.912"/>
+      <p c="328.404 -154.677"/>
+      <p c="332.630 -155.443"/>
       <p c="336.857 -156.208"/>
       <p c="337.107 -156.208"/>
       <p c="522.403 -156.208"/>
+      <p c="526.630 -155.443"/>
+      <p c="530.857 -154.677"/>
+      <p c="535.083 -153.912"/>
+      <p c="539.310 -153.147"/>
+      <p c="543.537 -152.381"/>
+      <p c="547.763 -151.616"/>
+      <p c="551.990 -150.851"/>
+      <p c="556.217 -150.085"/>
+      <p c="560.443 -149.320"/>
+      <p c="564.670 -148.555"/>
+      <p c="568.897 -147.790"/>
+      <p c="573.123 -147.024"/>
+      <p c="577.350 -146.259"/>
+      <p c="581.577 -145.494"/>
+      <p c="585.803 -144.728"/>
+      <p c="590.030 -143.963"/>
+      <p c="594.256 -143.198"/>
+      <p c="598.483 -142.432"/>
+      <p c="602.710 -141.667"/>
+      <p c="606.936 -140.902"/>
       <p c="611.163 -140.136"/>
       <p c="611.413 -140.136"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 -98.550"/>
       <p c="248.097 -98.550"/>
+      <p c="252.324 -99.867"/>
+      <p c="256.551 -101.184"/>
+      <p c="260.777 -102.502"/>
+      <p c="265.004 -103.819"/>
+      <p c="269.231 -105.136"/>
+      <p c="273.457 -106.454"/>
+      <p c="277.684 -107.771"/>
+      <p c="281.911 -109.089"/>
+      <p c="286.137 -110.406"/>
+      <p c="290.364 -111.723"/>
+      <p c="294.591 -113.041"/>
+      <p c="298.817 -114.358"/>
+      <p c="303.044 -115.676"/>
+      <p c="307.270 -116.993"/>
+      <p c="311.497 -118.310"/>
+      <p c="315.724 -119.628"/>
+      <p c="319.950 -120.945"/>
+      <p c="324.177 -122.262"/>
+      <p c="328.404 -123.580"/>
+      <p c="332.630 -124.897"/>
       <p c="336.857 -126.215"/>
       <p c="337.107 -126.215"/>
       <p c="522.403 -126.215"/>
+      <p c="526.630 -124.897"/>
+      <p c="530.857 -123.580"/>
+      <p c="535.083 -122.262"/>
+      <p c="539.310 -120.945"/>
+      <p c="543.537 -119.628"/>
+      <p c="547.763 -118.310"/>
+      <p c="551.990 -116.993"/>
+      <p c="556.217 -115.676"/>
+      <p c="560.443 -114.358"/>
+      <p c="564.670 -113.041"/>
+      <p c="568.897 -111.723"/>
+      <p c="573.123 -110.406"/>
+      <p c="577.350 -109.089"/>
+      <p c="581.577 -107.771"/>
+      <p c="585.803 -106.454"/>
+      <p c="590.030 -105.136"/>
+      <p c="594.256 -103.819"/>
+      <p c="598.483 -102.502"/>
+      <p c="602.710 -101.184"/>
+      <p c="606.936 -99.867"/>
       <p c="611.163 -98.550"/>
       <p c="611.413 -98.550"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 2.592"/>
-      <p c="248.097 2.592"/>
-      <p c="336.857 2.591"/>
-      <p c="337.107 2.591"/>
-      <p c="522.403 2.591"/>
-      <p c="611.163 2.592"/>
-      <p c="611.413 2.592"/>
+      <p c="1.000 2.644"/>
+      <p c="248.097 2.644"/>
+      <p c="252.324 2.805"/>
+      <p c="256.551 2.966"/>
+      <p c="260.777 3.126"/>
+      <p c="265.004 3.287"/>
+      <p c="269.231 3.447"/>
+      <p c="273.457 3.608"/>
+      <p c="277.684 3.696"/>
+      <p c="281.911 3.696"/>
+      <p c="286.137 3.663"/>
+      <p c="290.364 3.663"/>
+      <p c="294.591 3.663"/>
+      <p c="298.817 3.663"/>
+      <p c="303.044 3.663"/>
+      <p c="307.270 3.663"/>
+      <p c="311.497 3.573"/>
+      <p c="315.724 3.413"/>
+      <p c="319.950 3.252"/>
+      <p c="324.177 3.092"/>
+      <p c="328.404 2.932"/>
+      <p c="332.630 2.771"/>
+      <p c="336.857 2.611"/>
+      <p c="337.107 2.611"/>
+      <p c="522.403 2.611"/>
+      <p c="526.630 2.771"/>
+      <p c="530.857 2.932"/>
+      <p c="535.083 3.092"/>
+      <p c="539.310 3.252"/>
+      <p c="543.537 3.413"/>
+      <p c="547.763 3.573"/>
+      <p c="551.990 3.663"/>
+      <p c="556.217 3.663"/>
+      <p c="560.443 3.663"/>
+      <p c="564.670 3.663"/>
+      <p c="568.897 3.663"/>
+      <p c="573.123 3.663"/>
+      <p c="577.350 3.696"/>
+      <p c="581.577 3.696"/>
+      <p c="585.803 3.608"/>
+      <p c="590.030 3.447"/>
+      <p c="594.256 3.287"/>
+      <p c="598.483 3.126"/>
+      <p c="602.710 2.966"/>
+      <p c="606.936 2.805"/>
+      <p c="611.163 2.644"/>
+      <p c="611.413 2.644"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 120.154"/>
       <p c="248.097 120.154"/>
+      <p c="252.324 120.154"/>
+      <p c="256.551 120.154"/>
+      <p c="260.777 120.154"/>
+      <p c="265.004 120.154"/>
+      <p c="269.231 120.154"/>
+      <p c="273.457 120.154"/>
+      <p c="277.684 120.154"/>
+      <p c="281.911 120.154"/>
+      <p c="286.137 120.154"/>
+      <p c="290.364 120.154"/>
+      <p c="294.591 120.154"/>
+      <p c="298.817 120.154"/>
+      <p c="303.044 120.154"/>
+      <p c="307.270 120.154"/>
+      <p c="311.497 120.154"/>
+      <p c="315.724 120.154"/>
+      <p c="319.950 120.154"/>
+      <p c="324.177 120.154"/>
+      <p c="328.404 120.154"/>
+      <p c="332.630 120.154"/>
       <p c="336.857 120.154"/>
       <p c="337.107 -59.846"/>
       <p c="522.403 -59.846"/>
+      <p c="526.630 -59.846"/>
+      <p c="530.857 -59.846"/>
+      <p c="535.083 -59.846"/>
+      <p c="539.310 -59.846"/>
+      <p c="543.537 -59.846"/>
+      <p c="547.763 -59.846"/>
+      <p c="551.990 -59.846"/>
+      <p c="556.217 -59.846"/>
+      <p c="560.443 -59.846"/>
+      <p c="564.670 -59.846"/>
+      <p c="568.897 -59.846"/>
+      <p c="573.123 -59.846"/>
+      <p c="577.350 -59.846"/>
+      <p c="581.577 -59.846"/>
+      <p c="585.803 -59.846"/>
+      <p c="590.030 -59.846"/>
+      <p c="594.256 -59.846"/>
+      <p c="598.483 -59.846"/>
+      <p c="602.710 -59.846"/>
+      <p c="606.936 -59.846"/>
       <p c="611.163 -59.846"/>
       <p c="611.413 120.154"/>
     </curve>
   </object>
-  <object id="cruce_3" type="animation" xyz="108.12 3.04 76.50" hpr="0.0 -83.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_motocarro_2.spm" skeletal-animation="false">
+  <object id="cruce_3" type="animation" xyz="108.12 3.06 76.50" hpr="0.0 -83.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_motocarro_2.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 108.123"/>
       <p c="144.877 108.123"/>
+      <p c="151.510 108.319"/>
+      <p c="158.142 108.515"/>
+      <p c="164.775 108.711"/>
+      <p c="171.407 108.907"/>
+      <p c="178.040 109.104"/>
       <p c="184.672 109.300"/>
       <p c="184.922 109.300"/>
       <p c="220.160 109.300"/>
+      <p c="226.793 109.104"/>
+      <p c="233.425 108.907"/>
+      <p c="240.058 108.711"/>
+      <p c="246.690 108.515"/>
+      <p c="253.323 108.319"/>
       <p c="259.955 108.123"/>
       <p c="260.205 108.123"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 76.499"/>
       <p c="144.877 76.499"/>
+      <p c="151.510 78.154"/>
+      <p c="158.142 79.809"/>
+      <p c="164.775 81.464"/>
+      <p c="171.407 83.119"/>
+      <p c="178.040 84.774"/>
       <p c="184.672 86.429"/>
       <p c="184.922 86.429"/>
       <p c="220.160 86.429"/>
+      <p c="226.793 84.774"/>
+      <p c="233.425 83.119"/>
+      <p c="240.058 81.464"/>
+      <p c="246.690 79.809"/>
+      <p c="253.323 78.154"/>
       <p c="259.955 76.499"/>
       <p c="260.205 76.499"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 3.041"/>
-      <p c="144.877 3.041"/>
-      <p c="184.672 2.263"/>
-      <p c="184.922 2.263"/>
-      <p c="220.160 2.263"/>
-      <p c="259.955 3.041"/>
-      <p c="260.205 3.041"/>
+      <p c="1.000 3.061"/>
+      <p c="144.877 3.061"/>
+      <p c="151.510 2.875"/>
+      <p c="158.142 2.690"/>
+      <p c="164.775 2.505"/>
+      <p c="171.407 2.320"/>
+      <p c="178.040 2.283"/>
+      <p c="184.672 2.283"/>
+      <p c="184.922 2.283"/>
+      <p c="220.160 2.283"/>
+      <p c="226.793 2.283"/>
+      <p c="233.425 2.320"/>
+      <p c="240.058 2.505"/>
+      <p c="246.690 2.690"/>
+      <p c="253.323 2.875"/>
+      <p c="259.955 3.061"/>
+      <p c="260.205 3.061"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 -83.241"/>
       <p c="144.877 -83.241"/>
+      <p c="151.510 -83.241"/>
+      <p c="158.142 -83.241"/>
+      <p c="164.775 -83.241"/>
+      <p c="171.407 -83.241"/>
+      <p c="178.040 -83.241"/>
       <p c="184.672 -83.241"/>
       <p c="184.922 -83.241"/>
       <p c="220.160 -83.241"/>
+      <p c="226.793 -83.241"/>
+      <p c="233.425 -83.241"/>
+      <p c="240.058 -83.241"/>
+      <p c="246.690 -83.241"/>
+      <p c="253.323 -83.241"/>
       <p c="259.955 -83.241"/>
       <p c="260.205 -83.241"/>
     </curve>
   </object>
-  <object id="cruce_4" type="animation" xyz="-131.07 0.11 129.05" hpr="0.0 96.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_auto_3.spm" skeletal-animation="false">
+  <object id="cruce_4" type="animation" xyz="-131.07 0.13 129.05" hpr="0.0 96.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_auto_3.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 -131.066"/>
       <p c="183.727 -131.066"/>
+      <p c="191.196 -131.248"/>
+      <p c="198.664 -131.430"/>
+      <p c="206.133 -131.612"/>
+      <p c="213.602 -131.794"/>
+      <p c="221.070 -131.976"/>
       <p c="228.539 -132.157"/>
       <p c="228.789 -132.157"/>
       <p c="283.908 -132.157"/>
+      <p c="291.376 -131.976"/>
+      <p c="298.845 -131.794"/>
+      <p c="306.313 -131.612"/>
+      <p c="313.782 -131.430"/>
+      <p c="321.251 -131.248"/>
       <p c="328.719 -131.066"/>
       <p c="328.969 -131.066"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 129.053"/>
       <p c="183.727 129.053"/>
+      <p c="191.196 127.506"/>
+      <p c="198.664 125.959"/>
+      <p c="206.133 124.413"/>
+      <p c="213.602 122.866"/>
+      <p c="221.070 121.319"/>
       <p c="228.539 119.772"/>
       <p c="228.789 119.772"/>
       <p c="283.908 119.772"/>
+      <p c="291.376 121.319"/>
+      <p c="298.845 122.866"/>
+      <p c="306.313 124.413"/>
+      <p c="313.782 125.959"/>
+      <p c="321.251 127.506"/>
       <p c="328.719 129.053"/>
       <p c="328.969 129.053"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 0.109"/>
-      <p c="183.727 0.109"/>
-      <p c="228.539 0.109"/>
-      <p c="228.789 0.109"/>
-      <p c="283.908 0.109"/>
-      <p c="328.719 0.109"/>
-      <p c="328.969 0.109"/>
+      <p c="1.000 0.135"/>
+      <p c="183.727 0.135"/>
+      <p c="191.196 0.135"/>
+      <p c="198.664 0.135"/>
+      <p c="206.133 0.135"/>
+      <p c="213.602 0.135"/>
+      <p c="221.070 0.133"/>
+      <p c="228.539 0.133"/>
+      <p c="228.789 0.133"/>
+      <p c="283.908 0.133"/>
+      <p c="291.376 0.133"/>
+      <p c="298.845 0.135"/>
+      <p c="306.313 0.135"/>
+      <p c="313.782 0.135"/>
+      <p c="321.251 0.135"/>
+      <p c="328.719 0.135"/>
+      <p c="328.969 0.135"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 96.707"/>
       <p c="183.727 96.707"/>
+      <p c="191.196 96.707"/>
+      <p c="198.664 96.707"/>
+      <p c="206.133 96.707"/>
+      <p c="213.602 96.707"/>
+      <p c="221.070 96.707"/>
       <p c="228.539 96.707"/>
       <p c="228.789 96.707"/>
       <p c="283.908 96.707"/>
+      <p c="291.376 96.707"/>
+      <p c="298.845 96.707"/>
+      <p c="306.313 96.707"/>
+      <p c="313.782 96.707"/>
+      <p c="321.251 96.707"/>
       <p c="328.719 96.707"/>
       <p c="328.969 96.707"/>
     </curve>
   </object>
-  <object id="cruce_5" type="animation" xyz="-64.57 5.84 -171.21" hpr="0.0 -60.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_1.spm" skeletal-animation="false">
+  <object id="cruce_5" type="animation" xyz="-64.57 5.86 -171.21" hpr="0.0 -60.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_1.spm" skeletal-animation="false">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 -64.570"/>
       <p c="254.913 -64.570"/>
+      <p c="258.093 -63.826"/>
+      <p c="261.273 -63.083"/>
+      <p c="264.453 -62.340"/>
+      <p c="267.633 -61.597"/>
+      <p c="270.813 -60.854"/>
+      <p c="273.993 -60.111"/>
+      <p c="277.173 -59.367"/>
+      <p c="280.353 -58.624"/>
+      <p c="283.533 -57.881"/>
+      <p c="286.713 -57.138"/>
+      <p c="289.893 -56.395"/>
+      <p c="293.073 -55.652"/>
+      <p c="296.253 -54.908"/>
+      <p c="299.433 -54.165"/>
+      <p c="302.613 -53.422"/>
+      <p c="305.793 -52.679"/>
+      <p c="308.973 -51.936"/>
+      <p c="312.153 -51.193"/>
+      <p c="315.333 -50.449"/>
+      <p c="318.513 -49.706"/>
       <p c="321.692 -48.963"/>
       <p c="321.942 -48.963"/>
       <p c="612.555 -48.963"/>
+      <p c="615.735 -49.706"/>
+      <p c="618.915 -50.449"/>
+      <p c="622.095 -51.193"/>
+      <p c="625.275 -51.936"/>
+      <p c="628.455 -52.679"/>
+      <p c="631.635 -53.422"/>
+      <p c="634.815 -54.165"/>
+      <p c="637.995 -54.908"/>
+      <p c="641.174 -55.652"/>
+      <p c="644.354 -56.395"/>
+      <p c="647.534 -57.138"/>
+      <p c="650.714 -57.881"/>
+      <p c="653.894 -58.624"/>
+      <p c="657.074 -59.367"/>
+      <p c="660.254 -60.111"/>
+      <p c="663.434 -60.854"/>
+      <p c="666.614 -61.597"/>
+      <p c="669.794 -62.340"/>
+      <p c="672.974 -63.083"/>
+      <p c="676.154 -63.826"/>
       <p c="679.334 -64.570"/>
       <p c="679.584 -64.570"/>
     </curve>
     <curve channel="LocZ" interpolation="linear" extend="cyclic">
       <p c="1.000 -171.206"/>
       <p c="254.913 -171.206"/>
+      <p c="258.093 -169.876"/>
+      <p c="261.273 -168.546"/>
+      <p c="264.453 -167.215"/>
+      <p c="267.633 -165.885"/>
+      <p c="270.813 -164.555"/>
+      <p c="273.993 -163.225"/>
+      <p c="277.173 -161.894"/>
+      <p c="280.353 -160.564"/>
+      <p c="283.533 -159.234"/>
+      <p c="286.713 -157.903"/>
+      <p c="289.893 -156.573"/>
+      <p c="293.073 -155.243"/>
+      <p c="296.253 -153.912"/>
+      <p c="299.433 -152.582"/>
+      <p c="302.613 -151.252"/>
+      <p c="305.793 -149.922"/>
+      <p c="308.973 -148.591"/>
+      <p c="312.153 -147.261"/>
+      <p c="315.333 -145.931"/>
+      <p c="318.513 -144.600"/>
       <p c="321.692 -143.270"/>
       <p c="321.942 -143.270"/>
       <p c="612.555 -143.270"/>
+      <p c="615.735 -144.600"/>
+      <p c="618.915 -145.931"/>
+      <p c="622.095 -147.261"/>
+      <p c="625.275 -148.591"/>
+      <p c="628.455 -149.922"/>
+      <p c="631.635 -151.252"/>
+      <p c="634.815 -152.582"/>
+      <p c="637.995 -153.912"/>
+      <p c="641.174 -155.243"/>
+      <p c="644.354 -156.573"/>
+      <p c="647.534 -157.903"/>
+      <p c="650.714 -159.234"/>
+      <p c="653.894 -160.564"/>
+      <p c="657.074 -161.894"/>
+      <p c="660.254 -163.225"/>
+      <p c="663.434 -164.555"/>
+      <p c="666.614 -165.885"/>
+      <p c="669.794 -167.215"/>
+      <p c="672.974 -168.546"/>
+      <p c="676.154 -169.876"/>
       <p c="679.334 -171.206"/>
       <p c="679.584 -171.206"/>
     </curve>
     <curve channel="LocY" interpolation="linear" extend="cyclic">
-      <p c="1.000 5.842"/>
-      <p c="254.913 5.842"/>
-      <p c="321.692 7.420"/>
-      <p c="321.942 7.420"/>
-      <p c="612.555 7.420"/>
-      <p c="679.334 5.842"/>
-      <p c="679.584 5.842"/>
+      <p c="1.000 5.862"/>
+      <p c="254.913 5.862"/>
+      <p c="258.093 6.022"/>
+      <p c="261.273 6.183"/>
+      <p c="264.453 6.343"/>
+      <p c="267.633 6.504"/>
+      <p c="270.813 6.664"/>
+      <p c="273.993 6.825"/>
+      <p c="277.173 6.914"/>
+      <p c="280.353 6.914"/>
+      <p c="283.533 6.914"/>
+      <p c="286.713 6.914"/>
+      <p c="289.893 6.914"/>
+      <p c="293.073 6.914"/>
+      <p c="296.253 6.914"/>
+      <p c="299.433 6.914"/>
+      <p c="302.613 6.959"/>
+      <p c="305.793 7.039"/>
+      <p c="308.973 7.119"/>
+      <p c="312.153 7.199"/>
+      <p c="315.333 7.280"/>
+      <p c="318.513 7.360"/>
+      <p c="321.692 7.440"/>
+      <p c="321.942 7.440"/>
+      <p c="612.555 7.440"/>
+      <p c="615.735 7.360"/>
+      <p c="618.915 7.280"/>
+      <p c="622.095 7.199"/>
+      <p c="625.275 7.119"/>
+      <p c="628.455 7.039"/>
+      <p c="631.635 6.959"/>
+      <p c="634.815 6.914"/>
+      <p c="637.995 6.914"/>
+      <p c="641.174 6.914"/>
+      <p c="644.354 6.914"/>
+      <p c="647.534 6.914"/>
+      <p c="650.714 6.914"/>
+      <p c="653.894 6.914"/>
+      <p c="657.074 6.914"/>
+      <p c="660.254 6.825"/>
+      <p c="663.434 6.664"/>
+      <p c="666.614 6.504"/>
+      <p c="669.794 6.343"/>
+      <p c="672.974 6.183"/>
+      <p c="676.154 6.022"/>
+      <p c="679.334 5.862"/>
+      <p c="679.584 5.862"/>
     </curve>
     <curve channel="RotY" interpolation="const" extend="cyclic">
       <p c="1.000 -60.810"/>
       <p c="254.913 -60.810"/>
+      <p c="258.093 -60.810"/>
+      <p c="261.273 -60.810"/>
+      <p c="264.453 -60.810"/>
+      <p c="267.633 -60.810"/>
+      <p c="270.813 -60.810"/>
+      <p c="273.993 -60.810"/>
+      <p c="277.173 -60.810"/>
+      <p c="280.353 -60.810"/>
+      <p c="283.533 -60.810"/>
+      <p c="286.713 -60.810"/>
+      <p c="289.893 -60.810"/>
+      <p c="293.073 -60.810"/>
+      <p c="296.253 -60.810"/>
+      <p c="299.433 -60.810"/>
+      <p c="302.613 -60.810"/>
+      <p c="305.793 -60.810"/>
+      <p c="308.973 -60.810"/>
+      <p c="312.153 -60.810"/>
+      <p c="315.333 -60.810"/>
+      <p c="318.513 -60.810"/>
       <p c="321.692 -60.810"/>
       <p c="321.942 -240.810"/>
       <p c="612.555 -240.810"/>
+      <p c="615.735 -240.810"/>
+      <p c="618.915 -240.810"/>
+      <p c="622.095 -240.810"/>
+      <p c="625.275 -240.810"/>
+      <p c="628.455 -240.810"/>
+      <p c="631.635 -240.810"/>
+      <p c="634.815 -240.810"/>
+      <p c="637.995 -240.810"/>
+      <p c="641.174 -240.810"/>
+      <p c="644.354 -240.810"/>
+      <p c="647.534 -240.810"/>
+      <p c="650.714 -240.810"/>
+      <p c="653.894 -240.810"/>
+      <p c="657.074 -240.810"/>
+      <p c="660.254 -240.810"/>
+      <p c="663.434 -240.810"/>
+      <p c="666.614 -240.810"/>
+      <p c="669.794 -240.810"/>
+      <p c="672.974 -240.810"/>
+      <p c="676.154 -240.810"/>
       <p c="679.334 -240.810"/>
       <p c="679.584 -60.810"/>
     </curve>
   </object>
-  <object id="perro_0" atropellable="Y" type="animation" xyz="174.05 5.49 -53.89" hpr="0.0 -3.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false">
+  <object id="perro_0" type="animation" xyz="174.05 5.49 -53.89" hpr="0.0 -3.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 174.053"/>
       <p c="81.227 174.053"/>
@@ -615,7 +1079,7 @@
       <p c="475.154 -3.128"/>
     </curve>
   </object>
-  <object id="perro_1" atropellable="Y" type="animation" xyz="12.96 8.68 -183.21" hpr="0.0 115.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false">
+  <object id="perro_1" type="animation" xyz="12.96 8.68 -183.21" hpr="0.0 115.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_perro_1.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 12.957"/>
       <p c="166.302 12.957"/>
@@ -653,7 +1117,7 @@
       <p c="484.162 115.573"/>
     </curve>
   </object>
-  <object id="peaton_0" atropellable="Y" type="animation" xyz="21.32 8.91 -203.03" hpr="0.0 -74.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false">
+  <object id="peaton_0" type="animation" xyz="21.32 8.91 -203.03" hpr="0.0 -74.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 21.324"/>
       <p c="216.163 21.324"/>
@@ -691,7 +1155,7 @@
       <p c="1016.618 -74.371"/>
     </curve>
   </object>
-  <object id="peaton_1" atropellable="Y" type="animation" xyz="77.75 9.70 -119.22" hpr="0.0 48.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false">
+  <object id="peaton_1" type="animation" xyz="77.75 9.70 -119.22" hpr="0.0 48.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 77.751"/>
       <p c="106.393 77.751"/>
@@ -729,7 +1193,7 @@
       <p c="745.417 48.819"/>
     </curve>
   </object>
-  <object id="peaton_2" atropellable="Y" type="animation" xyz="154.54 7.44 -153.95" hpr="0.0 -83.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false">
+  <object id="peaton_2" type="animation" xyz="154.54 7.44 -153.95" hpr="0.0 -83.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 154.541"/>
       <p c="127.078 154.541"/>
@@ -767,7 +1231,7 @@
       <p c="810.480 -83.392"/>
     </curve>
   </object>
-  <object id="peaton_3" atropellable="Y" type="animation" xyz="192.82 3.22 68.32" hpr="0.0 -2.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_1.spm" skeletal-animation="false">
+  <object id="peaton_3" type="animation" xyz="192.82 3.22 68.32" hpr="0.0 -2.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_1.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 192.818"/>
       <p c="177.540 192.818"/>
@@ -805,7 +1269,7 @@
       <p c="892.711 -2.514"/>
     </curve>
   </object>
-  <object id="peaton_4" atropellable="Y" type="animation" xyz="207.26 3.21 70.43" hpr="0.0 173.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false">
+  <object id="peaton_4" type="animation" xyz="207.26 3.21 70.43" hpr="0.0 173.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_4.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 207.261"/>
       <p c="119.825 207.261"/>
@@ -843,7 +1307,7 @@
       <p c="811.969 173.711"/>
     </curve>
   </object>
-  <object id="peaton_5" atropellable="Y" type="animation" xyz="-222.82 1.15 -62.11" hpr="0.0 -166.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false">
+  <object id="peaton_5" type="animation" xyz="-222.82 1.15 -62.11" hpr="0.0 -166.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 -222.821"/>
       <p c="194.096 -222.821"/>
@@ -881,7 +1345,7 @@
       <p c="917.297 -166.188"/>
     </curve>
   </object>
-  <object id="peaton_6" atropellable="Y" type="animation" xyz="-156.99 3.52 -116.05" hpr="0.0 -63.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false">
+  <object id="peaton_6" type="animation" xyz="-156.99 3.52 -116.05" hpr="0.0 -63.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_peaton_3.spm" skeletal-animation="false" atropellable="Y">
     <curve channel="LocX" interpolation="linear" extend="cyclic">
       <p c="1.000 -156.992"/>
       <p c="244.098 -156.992"/>
@@ -8526,6 +8990,108 @@
       <p c="2280.854 167.721"/>
       <p c="2293.884 167.721"/>
     </curve>
+  </object>
+  <object id="vereda_0" type="animation" xyz="-55.37 0.82 99.48" hpr="0.0 -174.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_1" type="animation" xyz="-76.25 0.62 101.83" hpr="0.0 -262.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_2" type="animation" xyz="-107.08 0.37 105.29" hpr="0.0 -162.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_3" type="animation" xyz="-145.42 0.32 79.35" hpr="0.0 134.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_4" type="animation" xyz="-174.95 0.64 24.78" hpr="0.0 36.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_5" type="animation" xyz="-192.46 0.82 -4.43" hpr="0.0 -151.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_6" type="animation" xyz="-189.64 2.21 -82.64" hpr="0.0 25.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_7" type="animation" xyz="-120.47 4.68 -116.60" hpr="0.0 30.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_8" type="animation" xyz="-96.22 5.57 -128.51" hpr="0.0 34.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_9" type="animation" xyz="-36.03 7.56 -158.11" hpr="0.0 -67.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_10" type="animation" xyz="-2.84 8.43 -174.51" hpr="0.0 11.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_11" type="animation" xyz="15.34 8.80 -185.17" hpr="0.0 116.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_12" type="animation" xyz="105.39 9.36 -117.56" hpr="0.0 40.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_13" type="animation" xyz="118.09 8.94 -123.48" hpr="0.0 -54.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_14" type="animation" xyz="146.21 7.89 -136.58" hpr="0.0 38.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_15" type="animation" xyz="161.56 6.98 -129.94" hpr="0.0 -77.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_16" type="animation" xyz="166.27 6.46 -99.27" hpr="0.0 -80.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_17" type="animation" xyz="189.52 3.52 52.06" hpr="0.0 -81.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_18" type="animation" xyz="190.28 3.20 71.01" hpr="0.0 -233.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_19" type="animation" xyz="183.31 3.08 72.69" hpr="0.0 -260.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_20" type="animation" xyz="165.41 2.93 74.70" hpr="0.0 -274.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_21" type="animation" xyz="137.56 2.69 77.82" hpr="0.0 -168.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_22" type="animation" xyz="91.98 2.25 84.45" hpr="0.0 -83.6 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_23" type="animation" xyz="60.99 1.95 86.42" hpr="0.0 -185.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_24" type="animation" xyz="44.08 1.79 88.32" hpr="0.0 -164.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_25" type="animation" xyz="-76.14 0.60 120.74" hpr="0.0 -180.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_26" type="animation" xyz="-102.00 0.39 123.64" hpr="0.0 -171.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_27" type="animation" xyz="-178.88 0.53 49.67" hpr="0.0 28.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_28" type="animation" xyz="-214.11 1.73 -89.34" hpr="0.0 27.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_29" type="animation" xyz="-196.15 2.24 -98.16" hpr="0.0 19.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_30" type="animation" xyz="-181.78 2.72 -105.22" hpr="0.0 -71.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_31" type="animation" xyz="-165.61 3.30 -113.16" hpr="0.0 9.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_32" type="animation" xyz="-122.49 4.88 -134.33" hpr="0.0 10.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_33" type="animation" xyz="-99.13 5.73 -145.79" hpr="0.0 11.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_34" type="animation" xyz="-9.38 8.45 -190.02" hpr="0.0 16.2 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_sombrilla_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_35" type="animation" xyz="56.34 9.47 -176.37" hpr="0.0 -62.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_36" type="animation" xyz="64.93 9.65 -162.86" hpr="0.0 -48.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_37" type="animation" xyz="79.96 9.84 -139.21" hpr="0.0 -64.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_38" type="animation" xyz="86.71 9.77 -129.45" hpr="0.0 -55.8 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_39" type="animation" xyz="98.23 9.39 -130.55" hpr="0.0 18.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_40" type="animation" xyz="118.19 8.70 -139.85" hpr="0.0 -49.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_41" type="animation" xyz="130.89 8.21 -145.77" hpr="0.0 37.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_42" type="animation" xyz="176.84 6.96 -131.27" hpr="0.0 -171.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_parada.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_43" type="animation" xyz="185.01 6.20 -87.98" hpr="0.0 -78.4 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_44" type="animation" xyz="199.59 4.28 6.98" hpr="0.0 -81.3 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_cajones_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_45" type="animation" xyz="206.12 3.52 49.51" hpr="0.0 -96.1 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_46" type="animation" xyz="182.42 3.05 91.70" hpr="0.0 -163.5 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_basura.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_47" type="animation" xyz="160.54 2.87 94.16" hpr="0.0 -278.9 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_48" type="animation" xyz="79.99 2.11 103.20" hpr="0.0 -159.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_2.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_49" type="animation" xyz="57.12 1.89 105.77" hpr="0.0 -178.0 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_terere_1.spm" skeletal-animation="false">
+  </object>
+  <object id="vereda_50" type="animation" xyz="36.23 1.69 108.12" hpr="0.0 -270.7 0.0" scale="1.00 1.00 1.00" interaction="static" shape="box" model="gtasu_moto_estacionada_0.spm" skeletal-animation="false">
   </object>
   <object id="gtasu_cables" type="animation" xyz="0.00 0.00 0.00" hpr="0.0 0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="gtasu_cables.spm" skeletal-animation="false">
   </object>
